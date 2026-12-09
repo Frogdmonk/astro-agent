@@ -1,0 +1,107 @@
+{
+  "video_metadata": {
+    "sequence_number": 84,
+    "video_id": "qyPtIGTSQxA",
+    "title": "Ninth House in Astrology/Vedic Astrology Classes - 83",
+    "url": "https://www.youtube.com/watch?v=qyPtIGTSQxA",
+    "duration_seconds": 125,
+    "duration_formatted": "00:02:05",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 5600,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 29,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Ninth House in Vedic Astrology",
+  "subtopics": [
+    "Sun in Ninth House"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Sun in Ninth House",
+      "domain": "Vedic Astrology",
+      "definition": "The placement of the Sun in the ninth house of a birth chart.",
+      "detailed_explanation": "When the Sun is present in the ninth house, it influences the individual's characteristics and professional inclinations.",
+      "fundamental_principles": [
+        "Sun represents authority and leadership.",
+        "Ninth house relates to higher learning, religion, and philosophy."
+      ],
+      "rules_and_conditions": [
+        "Individuals with Sun in the ninth house are courageous and determined.",
+        "They have a strong sense of ego and do not like to take orders from others."
+      ],
+      "astrological_significance": "This placement indicates a strong influence from the father and a tendency to follow his teachings.",
+      "practical_applications": [
+        "These individuals may excel in professions such as law, teaching, or any role that requires leadership."
+      ],
+      "related_concepts": [
+        "Authority",
+        "Leadership",
+        "Father's Influence"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Individuals with this placement can achieve professional success by following their father's career path."
+      ],
+      "important_observations": "They strictly adhere to rules and guidelines and prefer to share knowledge in its original form.",
+      "common_mistakes": "Assuming that all individuals with Sun in the ninth house will have the same professional success.",
+      "timestamp": "00:00:10"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the Sun in the ninth house.",
+      "first_factors_examined": [
+        "Characteristics of the Sun",
+        "Influence of the ninth house"
+      ],
+      "relationships_considered": [
+        "Sun's authority and leadership qualities",
+        "Ninth house's association with higher learning"
+      ],
+      "factor_combination_logic": "Combining the traits of the Sun with the attributes of the ninth house.",
+      "conclusion_derivation": "Individuals with Sun in the ninth house exhibit specific personality traits and professional inclinations.",
+      "interpretation_modifiers": "Consider the influence of the father's personality and teachings.",
+      "exceptions_to_check": "None specified.",
+      "timestamp": "00:00:10"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents authority, leadership, and fatherly figures.",
+        "timestamp": "00:00:25"
+      },
+      {
+        "name": "Ninth House",
+        "category": "House",
+        "description": "Associated with higher learning, religion, and philosophy.",
+        "timestamp": "00:00:10"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "signifies",
+        "target_name": "Ninth House",
+        "conditions": [
+          "Sun is placed in the ninth house"
+        ],
+        "timestamp": "00:00:10"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

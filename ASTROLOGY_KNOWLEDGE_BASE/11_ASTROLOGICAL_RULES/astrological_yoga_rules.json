@@ -1,0 +1,29 @@
+[
+  {
+    "rule_id": "ASTROL-008",
+    "rule_name": "Formation of Rajyoga",
+    "domain": "Astrological Yoga",
+    "description": "Rajyoga is formed through specific relationships between center and trine house lords.",
+    "conditions": [
+      "1st lord must relate to 4th, 7th, 10th, 5th, or 9th lords.",
+      "The relationship can be through conjunction, exchange, aspect, or placement."
+    ],
+    "interpretation": "Indicates potential for authority and recognition.",
+    "exceptions": [
+      "If both involved lords are center house lords without a trine lord."
+    ],
+    "dependencies": [
+      "Strength of planets",
+      "Timing of Rajyoga"
+    ],
+    "source": {
+      "sequence_number": 129,
+      "video_id": "_-_Czfl-tQI",
+      "video_title": "Rajyoga in a birth chart, Vedic Astrology Classes -128, #rajyoga #horoscope #astrology",
+      "video_url": "https://www.youtube.com/watch?v=_-_Czfl-tQI",
+      "timestamp": "00:00:04"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

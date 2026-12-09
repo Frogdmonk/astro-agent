@@ -1,0 +1,278 @@
+{
+  "video_metadata": {
+    "sequence_number": 4,
+    "video_id": "8Ehj81bqKdM",
+    "title": "Vedic Astrology Classes - 4",
+    "url": "https://www.youtube.com/watch?v=8Ehj81bqKdM",
+    "duration_seconds": 241,
+    "duration_formatted": "00:04:01",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 140000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 55,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Vedic Astrology Class - Planetary Assignments and Elements",
+  "subtopics": [
+    "Planetary Assignments to Varna",
+    "Planetary Genders",
+    "Elements in Vedic Astrology",
+    "Tridosha and Planetary Associations"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Medical Astrology",
+    "Planetary Characteristics"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Planetary Assignments to Varna",
+      "domain": "Vedic Astrology",
+      "definition": "The classification of planets into four Varnas based on their characteristics.",
+      "detailed_explanation": "In Vedic Astrology, planets are assigned to four Varnas: Brahman, Kshatriya, Vaishya, and Shudra, which correspond to different societal roles.",
+      "fundamental_principles": [
+        "Planets represent different societal roles.",
+        "Each Varna is associated with specific planets."
+      ],
+      "rules_and_conditions": [
+        "Sun and Mars are considered Kshatriyas.",
+        "Moon and Mercury are considered Vaishyas.",
+        "Jupiter and Venus are considered Brahmans.",
+        "Saturn is associated with Shudras."
+      ],
+      "astrological_significance": "Understanding the Varna assignments helps in interpreting the roles and characteristics of individuals in society.",
+      "practical_applications": [
+        "Used in analyzing personality traits based on planetary positions."
+      ],
+      "related_concepts": [
+        "Societal roles in Vedic culture."
+      ],
+      "exceptions_and_limitations": "No Varna is assigned to Rahu and Ketu.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:18"
+    },
+    {
+      "concept_name": "Planetary Genders",
+      "domain": "Vedic Astrology",
+      "definition": "The classification of planets into male, female, and neuter categories.",
+      "detailed_explanation": "In Vedic Astrology, planets are categorized by gender: Sun, Mars, and Jupiter are male; Moon, Venus, Rahu, and Ketu are female; Mercury and Saturn are neuter.",
+      "fundamental_principles": [
+        "Gender influences the characteristics and behaviors associated with planets."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Gender classification aids in understanding the dynamics of planetary interactions.",
+      "practical_applications": [
+        "Used in compatibility analysis and relationship astrology."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:33"
+    },
+    {
+      "concept_name": "Elements in Vedic Astrology",
+      "domain": "Vedic Astrology",
+      "definition": "The five elements that compose the human body according to Hindu religion.",
+      "detailed_explanation": "The human body is composed of five elements: Earth, Water, Fire, Air, and Sky. Each planet is associated with one or more of these elements.",
+      "fundamental_principles": [
+        "Elements influence health and personality traits."
+      ],
+      "rules_and_conditions": [
+        "Sun and Mars represent Fire.",
+        "Moon and Venus represent Water.",
+        "Mercury signifies Earth.",
+        "Jupiter represents Sky.",
+        "Saturn represents Air.",
+        "Rahu and Ketu are not related to any of the five elements."
+      ],
+      "astrological_significance": "Understanding elemental associations helps in medical astrology and personality analysis.",
+      "practical_applications": [
+        "Used in diagnosing health issues based on planetary positions."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:01"
+    },
+    {
+      "concept_name": "Tridosha and Planetary Associations",
+      "domain": "Medical Astrology",
+      "definition": "The classification of planets based on the three doshas: Vata, Pitta, and Kapha.",
+      "detailed_explanation": "Each planet is associated with one of the three doshas, which are fundamental to Ayurvedic medicine.",
+      "fundamental_principles": [
+        "Planets influence the balance of doshas in an individual."
+      ],
+      "rules_and_conditions": [
+        "Sun and Mars have Pitta dosha.",
+        "Moon and Jupiter have Kapha dosha.",
+        "Saturn has Vata dosha.",
+        "Venus is a combination of Vata and Kapha.",
+        "Mercury is a mix of all three doshas."
+      ],
+      "astrological_significance": "This classification is crucial for understanding health and temperament.",
+      "practical_applications": [
+        "Used in medical astrology to assess health conditions."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:03:01"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Discussion of planetary assignments and their characteristics.",
+      "first_factors_examined": [
+        "Planetary assignments to Varna",
+        "Planetary genders",
+        "Elements associated with planets"
+      ],
+      "relationships_considered": [
+        "How planets relate to societal roles and health."
+      ],
+      "factor_combination_logic": "Combining planetary characteristics with elemental associations and dosha classifications.",
+      "conclusion_derivation": "Understanding these classifications aids in both personality analysis and medical astrology.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:11"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents Fire and is associated with Kshatriya Varna.",
+        "timestamp": "00:01:01"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Represents Fire and is associated with Kshatriya Varna.",
+        "timestamp": "00:01:01"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Represents Water and is associated with Vaishya Varna.",
+        "timestamp": "00:01:11"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Represents Water and is associated with Brahman Varna.",
+        "timestamp": "00:01:15"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Signifies Earth and is neuter.",
+        "timestamp": "00:01:56"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Represents Sky and is associated with Brahman Varna.",
+        "timestamp": "00:02:38"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Represents Air and is neuter.",
+        "timestamp": "00:02:43"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Not associated with any of the five elements.",
+        "timestamp": "00:02:48"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "Not associated with any of the five elements.",
+        "timestamp": "00:02:48"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "signifies",
+        "target_name": "Fire",
+        "conditions": [],
+        "timestamp": "00:02:16"
+      },
+      {
+        "source_name": "Mars",
+        "relationship_type": "signifies",
+        "target_name": "Fire",
+        "conditions": [],
+        "timestamp": "00:02:16"
+      },
+      {
+        "source_name": "Moon",
+        "relationship_type": "signifies",
+        "target_name": "Water",
+        "conditions": [],
+        "timestamp": "00:02:25"
+      },
+      {
+        "source_name": "Venus",
+        "relationship_type": "signifies",
+        "target_name": "Water",
+        "conditions": [],
+        "timestamp": "00:02:25"
+      },
+      {
+        "source_name": "Mercury",
+        "relationship_type": "signifies",
+        "target_name": "Earth",
+        "conditions": [],
+        "timestamp": "00:02:34"
+      },
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "signifies",
+        "target_name": "Sky",
+        "conditions": [],
+        "timestamp": "00:02:38"
+      },
+      {
+        "source_name": "Saturn",
+        "relationship_type": "signifies",
+        "target_name": "Air",
+        "conditions": [],
+        "timestamp": "00:02:43"
+      },
+      {
+        "source_name": "Rahu",
+        "relationship_type": "not_related_to",
+        "target_name": "Five Elements",
+        "conditions": [],
+        "timestamp": "00:02:48"
+      },
+      {
+        "source_name": "Ketu",
+        "relationship_type": "not_related_to",
+        "target_name": "Five Elements",
+        "conditions": [],
+        "timestamp": "00:02:48"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

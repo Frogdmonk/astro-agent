@@ -1,0 +1,27 @@
+[
+  {
+    "rule_id": "HOUSES-001",
+    "rule_name": "Favorable Occupation of Third House",
+    "domain": "House Significance",
+    "description": "The third house is considered favorable if occupied by a male planet.",
+    "conditions": [
+      "Occupied by a male planet"
+    ],
+    "interpretation": "Leads to better results in the areas governed by the third house.",
+    "exceptions": [
+      "Jupiter's presence is less impactful."
+    ],
+    "dependencies": [
+      "Type of planet occupying the house"
+    ],
+    "source": {
+      "sequence_number": 42,
+      "video_id": "TdwdlB2n2fs",
+      "video_title": "Vedic Astrology Classes - 42",
+      "video_url": "https://www.youtube.com/watch?v=TdwdlB2n2fs",
+      "timestamp": "00:03:01"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jyotish-engine-vendored"
+version = "0.4.0+subset"
+description = "Pruned, modified subset of chethandvg/vedic-astrology-toolkit 0.4.0 (commit 93dc5897): calculation modules only. See MODIFICATIONS.md"
+requires-python = ">=3.10"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE.txt"]
+authors = [{ name = "Chethan" }]
+keywords = ["vedic astrology", "jyotish", "kundli", "panchang", "dasha", "shadbala", "ashtakavarga", "swiss ephemeris"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = ["pyswisseph==2.10.3.2", "tzdata>=2024.1"]
+
+[project.urls]
+Homepage = "https://github.com/chethandvg/vedic-astrology-toolkit"
+Issues = "https://github.com/chethandvg/vedic-astrology-toolkit/issues"
+
+[tool.setuptools]
+packages = ["vedic_toolkit"]

@@ -1,0 +1,137 @@
+{
+  "video_metadata": {
+    "sequence_number": 48,
+    "video_id": "B5Ky1_mXivc",
+    "title": "Vedic Astrology Classes - 47 Fourth House of a birth chart",
+    "url": "https://www.youtube.com/watch?v=B5Ky1_mXivc",
+    "duration_seconds": 158,
+    "duration_formatted": "00:02:38",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 12000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 29,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Fourth House of a Birth Chart",
+  "subtopics": [
+    "Mother",
+    "Happiness",
+    "Mental Peace",
+    "Property",
+    "Spiritual Pursuit"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Fourth House",
+      "domain": "Vedic Astrology",
+      "definition": "The fourth house is associated with mother, happiness, and mental peace.",
+      "detailed_explanation": "The fourth house, referred to as 'shattered path' (शतर) in Hindi, is primarily consulted for matters related to the mother and overall happiness in one's life. It provides insights into the health of the mother and the relationship with her.",
+      "fundamental_principles": [
+        "Mother's health",
+        "Happiness",
+        "Mental peace"
+      ],
+      "rules_and_conditions": [
+        "Consulted for happiness",
+        "Indicates relationship with mother"
+      ],
+      "astrological_significance": "The fourth house signifies emotional well-being and domestic happiness.",
+      "practical_applications": [
+        "Assessing mother's health",
+        "Understanding mental peace",
+        "Evaluating property ownership"
+      ],
+      "related_concepts": [
+        "Hidden wealth",
+        "Spiritual pursuits"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Consultation for property or land ownership",
+        "Insights into buildings and trusts"
+      ],
+      "important_observations": [
+        "Indicates happiness after marriage",
+        "Relates to middle-level education"
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:00:15"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction to the fourth house",
+      "first_factors_examined": [
+        "Mother",
+        "Happiness"
+      ],
+      "relationships_considered": [
+        "Health of the mother",
+        "Relationship with mother"
+      ],
+      "factor_combination_logic": "Combining insights about happiness and property ownership",
+      "conclusion_derivation": "Understanding the significance of the fourth house in personal and familial contexts",
+      "interpretation_modifiers": [
+        "Consultation for specific aspects like mental peace and hidden wealth"
+      ],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:09"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Fourth House",
+        "category": "House",
+        "description": "Represents mother, happiness, and mental peace.",
+        "timestamp": "00:00:15"
+      },
+      {
+        "name": "Mother",
+        "category": "Concept",
+        "description": "Signifies the maternal relationship and health.",
+        "timestamp": "00:00:51"
+      },
+      {
+        "name": "Happiness",
+        "category": "Concept",
+        "description": "Represents emotional well-being and contentment.",
+        "timestamp": "00:01:12"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [
+    {
+      "term": "Shattered Path",
+      "original_script_or_sanskrit": "शतर",
+      "definition": "Refers to the fourth house in Vedic Astrology.",
+      "abbreviation": "",
+      "timestamp": "00:00:23"
+    },
+    {
+      "term": "Sukh",
+      "original_script_or_sanskrit": "सुख",
+      "definition": "Happiness.",
+      "abbreviation": "",
+      "timestamp": "00:00:39"
+    },
+    {
+      "term": "Maatra",
+      "original_script_or_sanskrit": "मात्रा",
+      "definition": "Mother.",
+      "abbreviation": "",
+      "timestamp": "00:00:44"
+    }
+  ],
+  "potential_conflicts_or_exceptions": []
+}

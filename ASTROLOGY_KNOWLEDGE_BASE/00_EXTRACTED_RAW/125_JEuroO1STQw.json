@@ -1,0 +1,218 @@
+{
+  "video_metadata": {
+    "sequence_number": 125,
+    "video_id": "JEuroO1STQw",
+    "title": "Is Gajkesari Yoga Effective in your Birth Chart, Vedic Astrology Classes -124#horoscope #astrology",
+    "url": "https://www.youtube.com/watch?v=JEuroO1STQw",
+    "duration_seconds": 649,
+    "duration_formatted": "00:10:49",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 792,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 197,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Gajkesari Yoga",
+  "subtopics": [
+    "Formation",
+    "Effectiveness",
+    "Houses",
+    "Planetary Positions"
+  ],
+  "prerequisite_concepts": [
+    "Jupiter",
+    "Moon",
+    "Birth Chart",
+    "D1 Chart",
+    "D9 Chart"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Yoga Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Gajkesari Yoga",
+      "domain": "Vedic Astrology",
+      "definition": "A yoga formed when Jupiter and Moon are in conjunction from each other in a birth chart.",
+      "detailed_explanation": "Gajkesari Yoga is considered beneficial when formed in specific houses, particularly the center houses (Kendra) and trine houses (Trikona) of the birth chart.",
+      "fundamental_principles": [
+        "Jupiter and Moon must be in conjunction.",
+        "The effectiveness increases when they are in Kendra houses."
+      ],
+      "rules_and_conditions": [
+        "Closer degrees between Jupiter and Moon enhance the yoga's effectiveness.",
+        "Formation in the 5th or 9th house is also favorable."
+      ],
+      "astrological_significance": "Gajkesari Yoga is associated with prosperity, fame, and respect.",
+      "practical_applications": [
+        "Check the positions of Jupiter and Moon in the D1 and D9 charts.",
+        "Evaluate the strength of the yoga based on the houses involved."
+      ],
+      "related_concepts": [
+        "Kendra Houses",
+        "Trikona Houses",
+        "Planetary Aspects"
+      ],
+      "exceptions_and_limitations": "If either planet is debilitated or in enemy signs, the yoga's effectiveness diminishes.",
+      "instructor_examples": [
+        "Example of a strong Gajkesari Yoga when both planets are in favorable signs.",
+        "Example of a weak yoga when one planet is debilitated."
+      ],
+      "important_observations": "The yoga can yield good results in later years if the Dasha of Jupiter or Moon is favorable.",
+      "common_mistakes": "Ignoring the positions of dispositor planets and their strength.",
+      "timestamp": "00:00:08"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Formation of Gajkesari Yoga in a birth chart.",
+      "first_factors_examined": [
+        "Position of Jupiter",
+        "Position of Moon"
+      ],
+      "relationships_considered": [
+        "Conjunction between Jupiter and Moon",
+        "Houses involved"
+      ],
+      "factor_combination_logic": "Closer degrees between Jupiter and Moon enhance the yoga's effectiveness.",
+      "conclusion_derivation": "Evaluate the overall strength based on house placements and aspects.",
+      "interpretation_modifiers": [
+        "Check D1 and D9 charts for dispositor strength."
+      ],
+      "exceptions_to_check": [
+        "Debilitated planets",
+        "Positions in enemy houses"
+      ],
+      "timestamp": "00:00:26"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Effectiveness of Gajkesari Yoga",
+      "domain": "Vedic Astrology",
+      "description": "Gajkesari Yoga is more effective when formed in Kendra houses.",
+      "conditions": [
+        "Jupiter and Moon must be in conjunction.",
+        "They should be in favorable houses."
+      ],
+      "interpretation": "The closer the degrees, the better the results.",
+      "exceptions": [
+        "Debilitated planets weaken the yoga."
+      ],
+      "dependencies": [
+        "Strength of dispositor planets"
+      ],
+      "timestamp": "00:01:00"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Strong Gajkesari Yoga",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Jupiter at 9°, Moon at 11° in the 5th house.",
+      "analytical_steps": [
+        "Check the conjunction of Jupiter and Moon.",
+        "Evaluate aspects from benefic planets."
+      ],
+      "rules_applied": [
+        "Effectiveness of Gajkesari Yoga",
+        "Strength of dispositor"
+      ],
+      "conclusion": "This configuration yields strong results in life.",
+      "timestamp": "00:02:29"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "A benefic planet associated with wisdom and prosperity.",
+        "timestamp": "00:00:08"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "A benefic planet representing emotions and mind.",
+        "timestamp": "00:00:08"
+      },
+      {
+        "name": "Kendra Houses",
+        "category": "House",
+        "description": "The 1st, 4th, 7th, and 10th houses in a birth chart.",
+        "timestamp": "00:00:08"
+      },
+      {
+        "name": "Trikona Houses",
+        "category": "House",
+        "description": "The 5th and 9th houses in a birth chart.",
+        "timestamp": "00:00:08"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "forms",
+        "target_name": "Gajkesari Yoga",
+        "conditions": [
+          "In conjunction with Moon"
+        ],
+        "timestamp": "00:00:08"
+      },
+      {
+        "source_name": "Moon",
+        "relationship_type": "forms",
+        "target_name": "Gajkesari Yoga",
+        "conditions": [
+          "In conjunction with Jupiter"
+        ],
+        "timestamp": "00:00:08"
+      },
+      {
+        "source_name": "Gajkesari Yoga",
+        "relationship_type": "placed_in",
+        "target_name": "Kendra Houses",
+        "conditions": [
+          "More effective when formed here"
+        ],
+        "timestamp": "00:01:00"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Gajkesari Yoga",
+      "original_script_or_sanskrit": "गजकेसरी योगा",
+      "definition": "A yoga formed by the conjunction of Jupiter and Moon.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:08"
+    },
+    {
+      "term": "Kendra",
+      "original_script_or_sanskrit": "केंद्र",
+      "definition": "The angular houses in a birth chart.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:08"
+    },
+    {
+      "term": "Trikona",
+      "original_script_or_sanskrit": "त्रिकोण",
+      "definition": "The trine houses in a birth chart.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:08"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Debilitated Planets",
+      "statement": "Debilitated planets weaken Gajkesari Yoga.",
+      "condition_or_context": "When either Jupiter or Moon is in a debilitated position.",
+      "timestamp": "00:06:11"
+    }
+  ]
+}

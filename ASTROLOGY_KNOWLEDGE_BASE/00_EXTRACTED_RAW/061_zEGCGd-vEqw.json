@@ -1,0 +1,163 @@
+{
+  "video_metadata": {
+    "sequence_number": 61,
+    "video_id": "zEGCGd-vEqw",
+    "title": "Vedic Astrology Classes - 60 Sixth House",
+    "url": "https://www.youtube.com/watch?v=zEGCGd-vEqw",
+    "duration_seconds": 353,
+    "duration_formatted": "00:05:53",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 9000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 79,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Sixth House in Vedic Astrology",
+  "subtopics": [
+    "Jupiter in Sixth House",
+    "Venus in Sixth House"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Sixth House",
+      "domain": "Vedic Astrology",
+      "definition": "The sixth house of a birth chart is mainly consulted for diseases, conflicts, and professional challenges.",
+      "detailed_explanation": "The sixth house represents curable diseases, wounds, accidents, obstacles, enemies, litigation, debt, war, medicine, competition, and profession.",
+      "fundamental_principles": [
+        "The sixth house is associated with health and service."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The placement of planets in the sixth house can indicate how a person deals with conflicts and health issues.",
+      "practical_applications": [
+        "Analyzing health and professional challenges."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:19"
+    },
+    {
+      "concept_name": "Jupiter in Sixth House",
+      "domain": "Vedic Astrology",
+      "definition": "Jupiter in the sixth house signifies wisdom, wealth, and the ability to resolve conflicts.",
+      "detailed_explanation": "A well-placed Jupiter in the sixth house indicates that the person is wise, wealthy, and a good adviser, helping others to resolve conflicts.",
+      "fundamental_principles": [
+        "Jupiter is considered the most beneficial planet."
+      ],
+      "rules_and_conditions": [
+        "If Jupiter is not afflicted, it is considered good."
+      ],
+      "astrological_significance": "Jupiter's placement can lead to wealth accumulation and the ability to repay debts.",
+      "practical_applications": [
+        "Understanding the impact of Jupiter on health and conflict resolution."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [
+        "If Jupiter is debilitated, it can lead to conflicts and negative behaviors."
+      ],
+      "instructor_examples": [],
+      "important_observations": [
+        "Jupiter in the sixth house can lead to digestive problems and obesity."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:00:49"
+    },
+    {
+      "concept_name": "Venus in Sixth House",
+      "domain": "Vedic Astrology",
+      "definition": "Venus in the sixth house symbolizes compassion and the challenges of dealing with conflicts.",
+      "detailed_explanation": "While Venus represents prosperity and kindness, its placement in the sixth house can lead to mental stress and tension in married life.",
+      "fundamental_principles": [
+        "Venus is a benefic planet but is not comfortable in the sixth house."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Venus can indicate a person's compassion towards servants and animals.",
+      "practical_applications": [
+        "Analyzing the impact of Venus on personal relationships and service."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [
+        "Venus may lead to issues related to loans and stress."
+      ],
+      "instructor_examples": [],
+      "important_observations": [
+        "The person may suffer from problems related to the eyes or reproductive system."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:04:10"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the sixth house in a birth chart.",
+      "first_factors_examined": [
+        "Placement of Jupiter and Venus in the sixth house."
+      ],
+      "relationships_considered": [
+        "How planets influence health and conflicts."
+      ],
+      "factor_combination_logic": "Analyzing the effects of benefic planets in the sixth house.",
+      "conclusion_derivation": "The placement of planets can significantly affect a person's health and ability to handle conflicts.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [
+        "Afflictions to Jupiter and Venus."
+      ],
+      "timestamp": "00:00:19"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sixth House",
+        "category": "House",
+        "description": "Represents diseases, conflicts, and professional challenges.",
+        "timestamp": "00:00:19"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Signifies knowledge, wealth, and optimism.",
+        "timestamp": "00:00:49"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Symbolizes prosperity, love, and compassion.",
+        "timestamp": "00:04:10"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "modifies",
+        "target_name": "Sixth House",
+        "conditions": [
+          "If well-placed, it brings wealth and conflict resolution."
+        ],
+        "timestamp": "00:00:49"
+      },
+      {
+        "source_name": "Venus",
+        "relationship_type": "modifies",
+        "target_name": "Sixth House",
+        "conditions": [
+          "Indicates compassion but can lead to stress."
+        ],
+        "timestamp": "00:04:10"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

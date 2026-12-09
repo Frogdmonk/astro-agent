@@ -1,0 +1,41 @@
+/* Birthplace picker dialog. Uses the page's colour variables (--panel, --line, --accent, ...). */
+.mapdlg { width: min(780px, 94vw); max-height: 94vh; padding: 16px 18px 0; border: 1px solid var(--line); border-radius: 12px;
+          background: var(--panel); color: var(--ink); box-shadow: 0 18px 50px rgba(29, 33, 38, .28); overflow: auto; }
+.mapdlg::backdrop { background: rgba(29, 33, 38, .45); }
+.mapdlg h2 { font-family: var(--serif); font-size: 17px; margin: 0 0 10px; font-weight: 600; }
+.mapdlg h2:focus { outline: none; } /* only ever focused by script, on a touch device, to keep the keyboard down */
+
+.mapsearch label { margin-top: 0; }
+.mapsearch-row { display: flex; gap: 8px; align-items: center; }
+.mapsearch-row input { flex: 1; width: auto; min-width: 0; }
+.mapsearch-row .ghost { margin-top: 0; flex: none; }
+
+/* The results drop down over the map, so showing them never changes the height of the dialog. */
+.mapsearchbox { position: relative; }
+.mapresults { position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 1200; list-style: none; margin: 0; padding: 0;
+              background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+              box-shadow: 0 10px 24px rgba(29, 33, 38, .2); }
+.mapresults li + li { border-top: 1px solid var(--line); }
+.mapresults button { display: block; width: 100%; text-align: left; background: #fff; border: 0; padding: 8px 10px; font: inherit;
+                     color: var(--ink); cursor: pointer; }
+.mapresults button:hover, .mapresults button:focus-visible { background: var(--accent-soft); }
+.mapresults button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; } /* 3:1 against white */
+
+.mapcanvas { height: clamp(220px, 42vh, 400px); margin-top: 10px; border: 1px solid var(--line); border-radius: 8px; }
+.mapcanvas:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* Keyboard users place the pin at the centre, so show where that is while the map has focus. */
+.mapcanvas:focus-visible::after { content: ""; position: absolute; left: 50%; top: 50%; width: 18px; height: 18px;
+                                  margin: -9px 0 0 -9px; border: 2px solid var(--accent); border-radius: 50%;
+                                  box-shadow: 0 0 0 2px #fff; z-index: 1000; pointer-events: none; }
+
+.maphelp, .mapnote, .mapfine { font-size: 12px; color: var(--muted); line-height: 1.45; margin: 6px 0 0; }
+.mapnote { color: var(--accent); }
+/* The status line and the buttons stay on screen when a short window makes the dialog scroll. z-index: above Leaflet's
+   controls (1000). The dialog has no bottom padding of its own, so nothing shows through under the footer. */
+.mapfooter { position: sticky; bottom: 0; z-index: 1100; margin-top: 10px; padding-bottom: 14px; background: var(--panel);
+             border-top: 1px solid var(--line); }
+.mapreadout { margin: 10px 0 0; font-weight: 600; min-height: 1.4em; overflow-wrap: anywhere; }
+.mapactions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+.mapactions button { margin-top: 0; }
+button.primary { background: var(--ink); color: #fff; border: 0; border-radius: 6px; padding: 8px 16px; font: inherit; cursor: pointer; }
+button.primary:disabled { opacity: .45; cursor: default; }

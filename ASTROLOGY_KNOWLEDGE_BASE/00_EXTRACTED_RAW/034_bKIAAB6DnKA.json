@@ -1,0 +1,218 @@
+{
+  "video_metadata": {
+    "sequence_number": 34,
+    "video_id": "bKIAAB6DnKA",
+    "title": "Vedic Astrology Classes - 34 First House of a birth chart",
+    "url": "https://www.youtube.com/watch?v=bKIAAB6DnKA",
+    "duration_seconds": 445,
+    "duration_formatted": "00:07:25",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 39000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 119,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "First House of a Birth Chart",
+  "subtopics": [
+    "Characteristics of the First House",
+    "Significance of Lagna (Ascendant)",
+    "Effects of Different Zodiac Signs in the First House"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of the 12 Houses",
+    "Knowledge of Zodiac Signs (Rashis)",
+    "Familiarity with Planets in Astrology"
+  ],
+  "domains_covered": [
+    "Natal Astrology",
+    "Horoscope Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "First House (Pram B)",
+      "domain": "Natal Astrology",
+      "definition": "The first house of a birth chart, also known as Lagna or Ascendant, represents the physical body and outer personality.",
+      "detailed_explanation": "The first house is the starting point of a birth chart and provides insights into a person's physical appearance, character, mental ability, health, confidence level, stamina, and social status.",
+      "fundamental_principles": [
+        "The first house is determined by the date, time, and place of birth.",
+        "Each of the 12 signs can occupy the first house."
+      ],
+      "rules_and_conditions": [
+        "If signs 1, 5, or 9 (Aries, Leo, Sagittarius) are in the first house, they are considered fire signs.",
+        "If signs 2, 6, or 10 (Taurus, Virgo, Capricorn) are in the first house, they are considered earth signs.",
+        "If signs 3, 7, or 11 (Gemini, Libra, Aquarius) are in the first house, they are considered air signs.",
+        "If signs 4, 8, or 12 (Cancer, Scorpio, Pisces) are in the first house, they are considered water signs."
+      ],
+      "astrological_significance": "The first house is crucial for understanding a person's overall personality and health.",
+      "practical_applications": [
+        "Assessing physical health and appearance.",
+        "Understanding personality traits and social behavior."
+      ],
+      "related_concepts": [
+        "Lagna (Ascendant)",
+        "Zodiac Signs (Rashis)",
+        "Physical Body"
+      ],
+      "exceptions_and_limitations": "The characteristics may vary based on planetary positions and aspects.",
+      "instructor_examples": [
+        "If the Lagna is Aries, the person is energetic and confident.",
+        "If the Lagna is Taurus, the person is practical but may be slow."
+      ],
+      "important_observations": "The first house influences both inner and outer personality traits.",
+      "common_mistakes": "Assuming all individuals with the same Lagna have identical traits without considering other astrological factors.",
+      "timestamp": "00:01:45"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction to the first house and its significance in a birth chart.",
+      "first_factors_examined": [
+        "Physical appearance",
+        "Character traits",
+        "Health"
+      ],
+      "relationships_considered": [
+        "Connection between Lagna and Zodiac signs",
+        "Influence of elements (fire, earth, air, water) on personality"
+      ],
+      "factor_combination_logic": "Different signs in the first house lead to distinct personality traits and health characteristics.",
+      "conclusion_derivation": "The first house provides a comprehensive view of a person's physical and mental attributes based on their Lagna.",
+      "interpretation_modifiers": "Planetary positions and aspects can modify the traits associated with the first house.",
+      "exceptions_to_check": "Variations based on individual birth charts and planetary influences.",
+      "timestamp": "00:01:45"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Zodiac Signs in the First House",
+      "domain": "Natal Astrology",
+      "description": "Different Zodiac signs in the first house influence personality traits and health.",
+      "conditions": [
+        "Signs 1, 5, 9 indicate fire signs (Aries, Leo, Sagittarius).",
+        "Signs 2, 6, 10 indicate earth signs (Taurus, Virgo, Capricorn).",
+        "Signs 3, 7, 11 indicate air signs (Gemini, Libra, Aquarius).",
+        "Signs 4, 8, 12 indicate water signs (Cancer, Scorpio, Pisces)."
+      ],
+      "interpretation": "Each element (fire, earth, air, water) imparts specific characteristics to the individual.",
+      "exceptions": "Planetary aspects may alter the expected traits.",
+      "dependencies": [
+        "The Lagna must be determined accurately based on birth details."
+      ],
+      "timestamp": "00:01:45"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Characteristics of Lagna Aries",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Lagna in Aries",
+      "analytical_steps": [
+        "Identify the Lagna as Aries.",
+        "Analyze traits associated with fire signs."
+      ],
+      "rules_applied": [
+        "Zodiac Signs in the First House"
+      ],
+      "conclusion": "The person is energetic, confident, and possesses leadership skills.",
+      "timestamp": "00:03:39"
+    },
+    {
+      "example_title": "Characteristics of Lagna Taurus",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Lagna in Taurus",
+      "analytical_steps": [
+        "Identify the Lagna as Taurus.",
+        "Analyze traits associated with earth signs."
+      ],
+      "rules_applied": [
+        "Zodiac Signs in the First House"
+      ],
+      "conclusion": "The person is practical, systematic, and exhibits patience.",
+      "timestamp": "00:04:40"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "First House",
+        "category": "House",
+        "description": "The starting point of a birth chart representing physical body and personality.",
+        "timestamp": "00:01:45"
+      },
+      {
+        "name": "Lagna (Ascendant)",
+        "category": "Concept",
+        "description": "The sign that rises on the eastern horizon at the time of birth.",
+        "timestamp": "00:01:45"
+      },
+      {
+        "name": "Aries",
+        "category": "ZodiacSign",
+        "description": "The first sign of the zodiac, associated with fire.",
+        "timestamp": "00:03:39"
+      },
+      {
+        "name": "Taurus",
+        "category": "ZodiacSign",
+        "description": "The second sign of the zodiac, associated with earth.",
+        "timestamp": "00:04:40"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "First House",
+        "relationship_type": "signifies",
+        "target_name": "Lagna (Ascendant)",
+        "conditions": [],
+        "timestamp": "00:01:45"
+      },
+      {
+        "source_name": "Lagna (Ascendant)",
+        "relationship_type": "forms",
+        "target_name": "Aries",
+        "conditions": [
+          "If Lagna is Aries."
+        ],
+        "timestamp": "00:03:39"
+      },
+      {
+        "source_name": "Lagna (Ascendant)",
+        "relationship_type": "forms",
+        "target_name": "Taurus",
+        "conditions": [
+          "If Lagna is Taurus."
+        ],
+        "timestamp": "00:04:40"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Lagna",
+      "original_script_or_sanskrit": "लग्न",
+      "definition": "The ascendant or the sign rising on the eastern horizon at the time of birth.",
+      "abbreviation": "Asc.",
+      "timestamp": "00:01:50"
+    },
+    {
+      "term": "Pram B",
+      "original_script_or_sanskrit": "प्रम बी",
+      "definition": "First house in a birth chart.",
+      "abbreviation": "1H",
+      "timestamp": "00:01:45"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Lagna Interpretation",
+      "statement": "Traits associated with Lagna may vary based on planetary positions.",
+      "condition_or_context": "When planets in the first house influence the Lagna.",
+      "timestamp": "00:01:45"
+    }
+  ]
+}

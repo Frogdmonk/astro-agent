@@ -1,0 +1,170 @@
+{
+  "video_metadata": {
+    "sequence_number": 67,
+    "video_id": "Uw3w9fM3UJk",
+    "title": "Vedic Astrology Classes - 66 Seventh House",
+    "url": "https://www.youtube.com/watch?v=Uw3w9fM3UJk",
+    "duration_seconds": 397,
+    "duration_formatted": "00:06:37",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 8100,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 88,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Seventh House in Vedic Astrology",
+  "subtopics": [
+    "Marriage",
+    "Partnerships",
+    "Mars in Seventh House"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Marriage",
+    "Business Partnerships",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Seventh House",
+      "domain": "Vedic Astrology",
+      "definition": "The house primarily associated with marriage, partnerships, and legal agreements.",
+      "detailed_explanation": "The seventh house is consulted for matters related to marriage, love, sexual relations, business partnerships, and legal contracts. It signifies the nature of relationships and partnerships in a person's life.",
+      "fundamental_principles": [
+        "Marriage is a legal agreement.",
+        "Business partnerships are based on legal contracts."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The presence of planets in the seventh house can influence the nature of relationships and partnerships.",
+      "practical_applications": [
+        "Analyzing marriage compatibility.",
+        "Evaluating business partnership potential."
+      ],
+      "related_concepts": [
+        "Mars in Seventh House",
+        "Manglik Dosha"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:23"
+    },
+    {
+      "concept_name": "Mars in Seventh House",
+      "domain": "Vedic Astrology",
+      "definition": "The placement of Mars in the seventh house of a birth chart.",
+      "detailed_explanation": "Mars is considered a male planet and its presence in the seventh house can indicate an energetic, hot-tempered, and dominating personality. It can lead to frequent arguments in relationships but can also signify loyalty and dedication.",
+      "fundamental_principles": [
+        "Mars signifies energy, courage, and leadership.",
+        "Mars influences the nature of the spouse."
+      ],
+      "rules_and_conditions": [
+        "If both partners are Manglik, the marriage may be successful despite differences."
+      ],
+      "astrological_significance": "Mars in the seventh house can create a strong, albeit challenging, dynamic in relationships.",
+      "practical_applications": [
+        "Assessing compatibility in marriage.",
+        "Understanding potential challenges in partnerships."
+      ],
+      "related_concepts": [
+        "Manglik Dosha",
+        "Afflicted Mars"
+      ],
+      "exceptions_and_limitations": "If Mars is afflicted (debilitated or influenced by malefic planets), it can lead to disturbances in life and health issues for the spouse.",
+      "instructor_examples": [],
+      "important_observations": [
+        "Mars aspects the second house, influencing family dynamics."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:01:00"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the seventh house and the influence of Mars.",
+      "first_factors_examined": [
+        "Nature of relationships",
+        "Characteristics of Mars"
+      ],
+      "relationships_considered": [
+        "Mars's influence on marriage and partnerships"
+      ],
+      "factor_combination_logic": "Combining the characteristics of Mars with the implications of the seventh house.",
+      "conclusion_derivation": "The presence of Mars can indicate both challenges and strengths in relationships.",
+      "interpretation_modifiers": [
+        "Afflictions to Mars",
+        "Manglik status of partners"
+      ],
+      "exceptions_to_check": [
+        "Afflicted Mars",
+        "Non-Manglik spouse"
+      ],
+      "timestamp": "00:00:44"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Mars and Marriage Compatibility",
+      "domain": "Vedic Astrology",
+      "description": "The compatibility of marriage when Mars is present in the seventh house.",
+      "conditions": [
+        "Both partners should be Manglik for better understanding."
+      ],
+      "interpretation": "If both partners are Manglik, they may have differences but will care for each other's interests.",
+      "exceptions": [
+        "If one partner is Manglik and the other is not, coordination may be lacking."
+      ],
+      "dependencies": [
+        "The affliction status of Mars"
+      ],
+      "timestamp": "00:05:11"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Seventh House",
+        "category": "House",
+        "description": "The house of marriage and partnerships.",
+        "timestamp": "00:00:23"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "A planet representing energy, courage, and action.",
+        "timestamp": "00:01:00"
+      },
+      {
+        "name": "Manglik Dosha",
+        "category": "Concept",
+        "description": "A condition where Mars is placed in certain houses, affecting marriage compatibility.",
+        "timestamp": "00:05:11"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Mars",
+        "relationship_type": "modifies",
+        "target_name": "Seventh House",
+        "conditions": [
+          "Presence of Mars influences the nature of relationships."
+        ],
+        "timestamp": "00:01:00"
+      },
+      {
+        "source_name": "Seventh House",
+        "relationship_type": "signifies",
+        "target_name": "Marriage",
+        "conditions": [],
+        "timestamp": "00:00:23"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

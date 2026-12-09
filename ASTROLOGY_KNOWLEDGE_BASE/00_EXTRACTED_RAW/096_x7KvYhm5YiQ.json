@@ -1,0 +1,187 @@
+{
+  "video_metadata": {
+    "sequence_number": 96,
+    "video_id": "x7KvYhm5YiQ",
+    "title": "Mars in 10th/Tenth House: Vedic Astrology Classes - 95. Mars in tenth house in horoscope",
+    "url": "https://www.youtube.com/watch?v=x7KvYhm5YiQ",
+    "duration_seconds": 384,
+    "duration_formatted": "00:06:24",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 4300,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 160,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Mars in the Tenth House",
+  "subtopics": [
+    "Tenth House Significance",
+    "Mars Characteristics",
+    "Effects of Mars in Tenth House"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of the Tenth House",
+    "Basic characteristics of Mars"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Career Analysis",
+    "Family Dynamics"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Tenth House (Dashmoth/Karma Bhav)",
+      "domain": "Vedic Astrology",
+      "definition": "The house representing career, professional life, and public status.",
+      "detailed_explanation": "The tenth house is associated with one's professional achievements, authority, and the role of the father in the individual's life. It signifies the outside world and interactions beyond family.",
+      "fundamental_principles": [
+        "Represents career and professional life",
+        "Indicates fame, respect, and authority",
+        "Seventh from the fourth house, indicating external interactions"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The tenth house is crucial for understanding a person's career trajectory and public image.",
+      "practical_applications": [
+        "Career counseling",
+        "Professional development strategies"
+      ],
+      "related_concepts": [
+        "Fourth House",
+        "Mars"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:12"
+    },
+    {
+      "concept_name": "Mars Characteristics",
+      "domain": "Vedic Astrology",
+      "definition": "Mars is known as the commander among planets, symbolizing bravery, energy, and authority.",
+      "detailed_explanation": "Mars embodies qualities such as courage, strong willpower, and loyalty. It is characterized as tough, stubborn, and egoistic, making it a powerful influence in the tenth house.",
+      "fundamental_principles": [
+        "Represents energy and action",
+        "Associated with leadership and authority",
+        "Gains directional strength in the tenth house"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Mars in the tenth house enhances professional capabilities and leadership qualities.",
+      "practical_applications": [
+        "Career choices in leadership roles",
+        "Understanding personal drive and ambition"
+      ],
+      "related_concepts": [
+        "Tenth House",
+        "Sun"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:24"
+    },
+    {
+      "concept_name": "Effects of Mars in Tenth House",
+      "domain": "Vedic Astrology",
+      "definition": "The influence of Mars when positioned in the tenth house of a birth chart.",
+      "detailed_explanation": "Individuals with Mars in the tenth house are typically bold, energetic, and authoritative. They often excel in demanding jobs and may have a strong influence from their fathers in their professional lives.",
+      "fundamental_principles": [
+        "Indicates a strong professional drive",
+        "Can lead to conflicts due to egoistic nature",
+        "Aspects the fourth and first houses, influencing family and personality"
+      ],
+      "rules_and_conditions": [
+        "Good results expected if Mars is exalted or in a beneficial position",
+        "Poor results if Mars is debilitated or influenced negatively"
+      ],
+      "astrological_significance": "Mars enhances the potential for success and authority in one's career.",
+      "practical_applications": [
+        "Career guidance based on Mars placement",
+        "Understanding family dynamics influenced by professional life"
+      ],
+      "related_concepts": [
+        "Father's influence",
+        "Professional rivals"
+      ],
+      "exceptions_and_limitations": [
+        "Negative influences can lead to conflicts at home"
+      ],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:20"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the tenth house and Mars.",
+      "first_factors_examined": [
+        "Characteristics of the tenth house",
+        "Qualities of Mars"
+      ],
+      "relationships_considered": [
+        "Mars's influence on career and authority",
+        "Impact on family dynamics"
+      ],
+      "factor_combination_logic": "Combining the traits of Mars with the attributes of the tenth house.",
+      "conclusion_derivation": "Mars in the tenth house leads to strong professional capabilities and potential conflicts due to ego.",
+      "interpretation_modifiers": [
+        "Position of Mars (exalted or debilitated)",
+        "Influence of benefic planets"
+      ],
+      "exceptions_to_check": [
+        "Negative influences affecting Mars's potential"
+      ],
+      "timestamp": "00:01:17"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Mars's Directional Strength",
+      "domain": "Vedic Astrology",
+      "description": "Mars gains directional strength when placed in the tenth house.",
+      "conditions": [
+        "Mars must be in the tenth house"
+      ],
+      "interpretation": "Indicates enhanced authority and professional success.",
+      "exceptions": [
+        "If Mars is debilitated or negatively influenced"
+      ],
+      "dependencies": [],
+      "timestamp": "00:02:06"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Tenth House",
+        "category": "House",
+        "description": "Represents career, authority, and public status.",
+        "timestamp": "00:00:12"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Symbolizes energy, courage, and authority.",
+        "timestamp": "00:01:24"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Mars",
+        "relationship_type": "modifies",
+        "target_name": "Tenth House",
+        "conditions": [
+          "Mars is placed in the tenth house"
+        ],
+        "timestamp": "00:02:20"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

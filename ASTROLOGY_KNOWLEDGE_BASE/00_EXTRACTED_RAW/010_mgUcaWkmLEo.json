@@ -1,0 +1,165 @@
+{
+  "video_metadata": {
+    "sequence_number": 10,
+    "video_id": "mgUcaWkmLEo",
+    "title": "Vedic Astrology Classes - 10",
+    "url": "https://www.youtube.com/watch?v=mgUcaWkmLEo",
+    "duration_seconds": 458,
+    "duration_formatted": "00:07:38",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 88000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 123,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "KAG GHA in Vedic Astrology",
+  "subtopics": [
+    "Mars",
+    "Mercury",
+    "Jupiter"
+  ],
+  "prerequisite_concepts": [
+    "KARAKAS"
+  ],
+  "domains_covered": [
+    "Planetary Influence",
+    "Character Analysis",
+    "Medical Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Mars",
+      "domain": "Planetary Influence",
+      "definition": "Mars signifies energy, courage, and various aspects of life including fighting spirit and ambitions.",
+      "detailed_explanation": "Mars represents a person's independent nature, masculine traits, and impressive personality. It also signifies younger siblings, administrative positions, and various professions related to construction and engineering.",
+      "fundamental_principles": [
+        "Mars is the commander among the nine planets.",
+        "Mars influences fighting, victory, and determination."
+      ],
+      "rules_and_conditions": [
+        "Favorable placement of Mars yields positive results.",
+        "Unfavorable placement leads to negative traits such as ruthlessness."
+      ],
+      "astrological_significance": "Mars is associated with police, armed forces, and various forms of conflict and construction.",
+      "practical_applications": [
+        "Analyzing a person's career in engineering or military.",
+        "Understanding personal traits related to Mars."
+      ],
+      "related_concepts": [
+        "KARAKAS",
+        "Planetary Influence"
+      ],
+      "exceptions_and_limitations": "Negative traits may manifest if Mars is poorly placed in the horoscope.",
+      "instructor_examples": [
+        "Mars signifies police department, armed forces, and construction."
+      ],
+      "important_observations": "Mars influences both physical and emotional aspects of a person.",
+      "common_mistakes": "Overlooking the negative traits associated with poorly placed Mars.",
+      "timestamp": "00:00:39"
+    },
+    {
+      "concept_name": "Mercury",
+      "domain": "Planetary Influence",
+      "definition": "Mercury represents knowledge, communication, and various intellectual pursuits.",
+      "detailed_explanation": "A person influenced by Mercury is knowledgeable, fun-loving, and versatile. Mercury governs speech, writing skills, and education.",
+      "fundamental_principles": [
+        "Mercury signifies primary education and communication."
+      ],
+      "rules_and_conditions": [
+        "Favorable Mercury enhances writing and communication skills."
+      ],
+      "astrological_significance": "Mercury is linked to professions in trade, journalism, and education.",
+      "practical_applications": [
+        "Assessing a person's potential in writing or teaching."
+      ],
+      "related_concepts": [
+        "KARAKAS",
+        "Planetary Influence"
+      ],
+      "exceptions_and_limitations": "Negative traits may arise if Mercury is poorly placed.",
+      "instructor_examples": [
+        "Mercury signifies doctors, correspondents, and educators."
+      ],
+      "important_observations": "Mercury also influences relationships with maternal relatives.",
+      "common_mistakes": "Neglecting the impact of Mercury on skin diseases.",
+      "timestamp": "00:03:07"
+    },
+    {
+      "concept_name": "Jupiter",
+      "domain": "Planetary Influence",
+      "definition": "Jupiter is the most benefic planet, representing knowledge, kindness, and prosperity.",
+      "detailed_explanation": "A person influenced by Jupiter is kind-hearted, knowledgeable, and spiritually inclined. Jupiter governs higher education, wealth, and decision-making.",
+      "fundamental_principles": [
+        "Jupiter is associated with generosity and spirituality."
+      ],
+      "rules_and_conditions": [
+        "Favorable Jupiter leads to positive outcomes in life."
+      ],
+      "astrological_significance": "Jupiter signifies teaching, philanthropy, and various professions related to law and finance.",
+      "practical_applications": [
+        "Evaluating a person's potential in education or spirituality."
+      ],
+      "related_concepts": [
+        "KARAKAS",
+        "Planetary Influence"
+      ],
+      "exceptions_and_limitations": "Negative traits may manifest if Jupiter is poorly placed.",
+      "instructor_examples": [
+        "Jupiter signifies wealth, hospitality, and higher education."
+      ],
+      "important_observations": "Jupiter influences both physical and spiritual aspects of a person.",
+      "common_mistakes": "Underestimating the role of Jupiter in decision-making.",
+      "timestamp": "00:05:09"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Discussion of KAG GHA starting with Mars.",
+      "first_factors_examined": [
+        "Character traits influenced by Mars, Mercury, and Jupiter."
+      ],
+      "relationships_considered": [
+        "How planetary placements affect personality and profession."
+      ],
+      "factor_combination_logic": "Analyzing the favorable or unfavorable placement of planets.",
+      "conclusion_derivation": "Conclusions drawn based on the placement of planets in the horoscope.",
+      "interpretation_modifiers": [
+        "Consideration of individual traits and professions."
+      ],
+      "exceptions_to_check": [
+        "Negative traits associated with unfavorable placements."
+      ],
+      "timestamp": "00:00:39"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Represents energy, courage, and fighting spirit.",
+        "timestamp": "00:00:39"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Represents knowledge, communication, and education.",
+        "timestamp": "00:03:07"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "The most benefic planet, representing knowledge and kindness.",
+        "timestamp": "00:05:09"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

@@ -1,0 +1,213 @@
+{
+  "video_metadata": {
+    "sequence_number": 5,
+    "video_id": "zNZUAxjnNnY",
+    "title": "Vedic Astrology Classes - 5",
+    "url": "https://www.youtube.com/watch?v=zNZUAxjnNnY",
+    "duration_seconds": 238,
+    "duration_formatted": "00:03:58",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 126000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 76,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Planets and Their Associations",
+  "subtopics": [
+    "Planets and Varnas",
+    "Planets and Genders",
+    "Planets and Elements",
+    "Planets and Tridoshas",
+    "Movable and Fixed Planets",
+    "Planets and Numbers",
+    "Planets and Days of the Week",
+    "Planets and Plants"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrological Associations",
+    "Planetary Characteristics"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Movable and Fixed Planets",
+      "domain": "Astrological Associations",
+      "definition": "Planets categorized based on their movement characteristics.",
+      "detailed_explanation": "Some planets are considered movable, while others are fixed. Movable planets can change positions more frequently, while fixed planets maintain a stable position.",
+      "fundamental_principles": [
+        "Movable planets: Moon, Mars, Venus",
+        "Fixed planets: Sun, Jupiter, Saturn",
+        "Dual planet: Mercury"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Understanding the nature of planets helps in interpreting their influence in a birth chart.",
+      "practical_applications": [
+        "Analyzing personality traits based on planet characteristics.",
+        "Predicting events based on planetary movements."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:37"
+    },
+    {
+      "concept_name": "Planets and Numbers",
+      "domain": "Astrological Associations",
+      "definition": "Each planet is associated with a specific number.",
+      "detailed_explanation": "The numbers associated with planets can be used for various astrological interpretations and numerology.",
+      "fundamental_principles": [
+        "Sun - 1",
+        "Moon - 2",
+        "Mars - 9",
+        "Mercury - 5",
+        "Jupiter - 3",
+        "Venus - 6",
+        "Saturn - 8",
+        "Rahu - 4",
+        "Ketu - 7"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Numbers can influence personal traits and life events.",
+      "practical_applications": [],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:06"
+    },
+    {
+      "concept_name": "Planets and Days of the Week",
+      "domain": "Astrological Associations",
+      "definition": "Each planet governs a specific day of the week.",
+      "detailed_explanation": "The association of planets with days helps in understanding the energies present on those days.",
+      "fundamental_principles": [
+        "Sun - Sunday (Ravivar)",
+        "Moon - Monday (Somvar)",
+        "Mars - Tuesday (Mangalvar)",
+        "Mercury - Wednesday (Budhvar)",
+        "Jupiter - Thursday (Brihaspativar)",
+        "Venus - Friday (Shukravar)",
+        "Saturn - Saturday (Shanivar)"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Knowing the planetary influence on specific days can guide decision-making.",
+      "practical_applications": [],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:01"
+    },
+    {
+      "concept_name": "Planets and Plants",
+      "domain": "Astrological Associations",
+      "definition": "Each planet is associated with specific types of plants and trees.",
+      "detailed_explanation": "The characteristics of plants and trees can be linked to the planets that govern them, influencing their growth and properties.",
+      "fundamental_principles": [
+        "Sun - Timber trees (e.g., teak)",
+        "Moon - Trees producing milk or juice (e.g., rubber, coconut)",
+        "Mars - Trees with bitter juices (e.g., neem)",
+        "Mercury - Trees with sweet or scented smell (e.g., sandalwood)",
+        "Jupiter - Fruit-bearing trees and plants",
+        "Venus - Plants and trees with flowers",
+        "Saturn - Dry or thorny plants and trees"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Understanding these associations can aid in herbal medicine and gardening practices.",
+      "practical_applications": [],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:46"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Discussion of planets and their various associations.",
+      "first_factors_examined": [
+        "Movable and fixed characteristics of planets",
+        "Numerical associations of planets",
+        "Days of the week governed by planets",
+        "Types of plants and trees associated with planets"
+      ],
+      "relationships_considered": [],
+      "factor_combination_logic": "Each planet's characteristics are analyzed in relation to different domains.",
+      "conclusion_derivation": "Understanding the associations helps in astrological interpretations.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:10"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents timber trees and governs Sunday.",
+        "timestamp": "00:02:46"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Controls trees producing milk or juice and governs Monday.",
+        "timestamp": "00:02:46"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Controls trees with bitter juices and governs Tuesday.",
+        "timestamp": "00:02:46"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Controls trees with sweet or scented smell and governs Wednesday.",
+        "timestamp": "00:02:46"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Controls fruit-bearing trees and governs Thursday.",
+        "timestamp": "00:02:46"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Controls plants and trees with flowers and governs Friday.",
+        "timestamp": "00:02:46"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Represents dry or thorny plants and governs Saturday.",
+        "timestamp": "00:02:46"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Represents number four.",
+        "timestamp": "00:01:49"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "Represents number seven.",
+        "timestamp": "00:01:54"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

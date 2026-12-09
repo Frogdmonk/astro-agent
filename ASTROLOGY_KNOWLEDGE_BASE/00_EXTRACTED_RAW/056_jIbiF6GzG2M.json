@@ -1,0 +1,187 @@
+{
+  "video_metadata": {
+    "sequence_number": 56,
+    "video_id": "jIbiF6GzG2M",
+    "title": "Vedic Astrology Classes - 55 Fifth House",
+    "url": "https://www.youtube.com/watch?v=jIbiF6GzG2M",
+    "duration_seconds": 444,
+    "duration_formatted": "00:07:24",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 10000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 93,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Fifth House in Vedic Astrology",
+  "subtopics": [
+    "Higher Education",
+    "Children",
+    "Creativity",
+    "Artistic Talent",
+    "Speculative Business"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Fifth House",
+      "domain": "Astrology",
+      "definition": "The fifth house of a birth chart is primarily associated with higher education, children, creativity, artistic talent, and speculative business.",
+      "detailed_explanation": "The fifth house is influenced by male planets, which may indicate the birth of a male child, while female planets may indicate the birth of a female child. It is also linked to the deeds of past lives.",
+      "fundamental_principles": [
+        "Influence of planets on the fifth house",
+        "Connection between past deeds and present life"
+      ],
+      "rules_and_conditions": [
+        "Presence of male planets may indicate a male child",
+        "Presence of female planets may indicate a female child"
+      ],
+      "astrological_significance": "The fifth house is significant for understanding one's creativity, children, and educational pursuits.",
+      "practical_applications": [
+        "Analyzing potential for higher education",
+        "Understanding family dynamics regarding children"
+      ],
+      "related_concepts": [
+        "Jupiter",
+        "Venus"
+      ],
+      "exceptions_and_limitations": "If Jupiter or Venus is debilitated or afflicted in the fifth house, the expected positive results may not manifest.",
+      "instructor_examples": [
+        "Jupiter in the fifth house indicates wisdom and potential for higher education.",
+        "Venus in the fifth house indicates talent and success in entertainment."
+      ],
+      "important_observations": "The fifth house also relates to speculative business and politics.",
+      "common_mistakes": "Assuming all placements in the fifth house yield positive results without considering afflictions.",
+      "timestamp": "00:00:12"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Fifth house of a birth chart",
+      "first_factors_examined": [
+        "Influence of Jupiter",
+        "Influence of Venus"
+      ],
+      "relationships_considered": [
+        "Planetary influences on the fifth house",
+        "Connections to children and education"
+      ],
+      "factor_combination_logic": "Combining the influences of Jupiter and Venus to assess outcomes related to the fifth house.",
+      "conclusion_derivation": "The presence and condition of planets in the fifth house determine the outcomes related to education, children, and creativity.",
+      "interpretation_modifiers": "Debilitation or affliction of planets modifies the expected results.",
+      "exceptions_to_check": "Check for afflictions of Jupiter and Venus.",
+      "timestamp": "00:00:12"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Jupiter in Fifth House",
+      "domain": "Astrology",
+      "description": "Presence of Jupiter in the fifth house indicates positive outcomes related to education and children.",
+      "conditions": [
+        "Jupiter is in its own sign, exalted, or in Moultrie corn."
+      ],
+      "interpretation": "The person is likely to be wise, intelligent, and successful in educational pursuits.",
+      "exceptions": [
+        "If Jupiter is debilitated or afflicted."
+      ],
+      "dependencies": [
+        "Condition of Jupiter"
+      ],
+      "timestamp": "00:01:32"
+    },
+    {
+      "rule_name": "Venus in Fifth House",
+      "domain": "Astrology",
+      "description": "Presence of Venus in the fifth house indicates creativity, talent, and potential success in entertainment.",
+      "conditions": [
+        "Venus is in a favorable position."
+      ],
+      "interpretation": "The person is likely to be fun-loving, romantic, and successful in artistic endeavors.",
+      "exceptions": [
+        "If Venus is debilitated or afflicted."
+      ],
+      "dependencies": [
+        "Condition of Venus"
+      ],
+      "timestamp": "00:05:05"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Jupiter in Fifth House",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Jupiter in the fifth house.",
+      "analytical_steps": [
+        "Assess the condition of Jupiter.",
+        "Evaluate the implications for education and children."
+      ],
+      "rules_applied": [
+        "Jupiter in favorable condition yields positive results."
+      ],
+      "conclusion": "The individual is likely to pursue higher education and have wise children.",
+      "timestamp": "00:01:32"
+    },
+    {
+      "example_title": "Venus in Fifth House",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Venus in the fifth house.",
+      "analytical_steps": [
+        "Check the condition of Venus.",
+        "Determine potential for success in entertainment."
+      ],
+      "rules_applied": [
+        "Venus in favorable condition indicates talent and creativity."
+      ],
+      "conclusion": "The individual may excel in artistic fields and have a joyful family life.",
+      "timestamp": "00:05:05"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Fifth House",
+        "category": "House",
+        "description": "House associated with higher education, children, creativity, and speculative business.",
+        "timestamp": "00:00:12"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Significator of knowledge, wisdom, and education.",
+        "timestamp": "00:00:52"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Significator of love, beauty, and artistic talent.",
+        "timestamp": "00:04:47"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Fifth House",
+        "relationship_type": "modifies",
+        "target_name": "Jupiter",
+        "conditions": [],
+        "timestamp": "00:01:32"
+      },
+      {
+        "source_name": "Fifth House",
+        "relationship_type": "modifies",
+        "target_name": "Venus",
+        "conditions": [],
+        "timestamp": "00:05:05"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

@@ -1,0 +1,173 @@
+{
+  "video_metadata": {
+    "sequence_number": 90,
+    "video_id": "RZJjRQDCdN0",
+    "title": "Saturn in 9th House in Birth Chart. Vedic Astrology Classes - 89",
+    "url": "https://www.youtube.com/watch?v=RZJjRQDCdN0",
+    "duration_seconds": 429,
+    "duration_formatted": "00:07:09",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 5600,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 148,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Saturn in the 9th House",
+  "subtopics": [
+    "Ninth House Significance",
+    "Saturn's Influence",
+    "Positive and Negative Outcomes"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Vedic astrology houses",
+    "Basic characteristics of Saturn"
+  ],
+  "domains_covered": [
+    "Astrological Analysis",
+    "Planetary Influence",
+    "House Interpretation"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Ninth House",
+      "domain": "Astrological Analysis",
+      "definition": "The house of luck, fortune, religion, and high learning.",
+      "detailed_explanation": "The ninth house is primarily consulted for matters related to luck, religion, religious activities, law, father, teacher, high learning, and grandchildren.",
+      "fundamental_principles": [
+        "Represents higher education and philosophical beliefs",
+        "Influences one's luck and fortune"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates the person's relationship with luck, spirituality, and higher education.",
+      "practical_applications": [
+        "Used to assess one's fortune and religious beliefs",
+        "Guides in understanding the influence of father and teachers"
+      ],
+      "related_concepts": [
+        "Saturn's placement",
+        "Benefic planets"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:16"
+    },
+    {
+      "concept_name": "Saturn's Influence in the 9th House",
+      "domain": "Planetary Influence",
+      "definition": "Saturn's placement in the ninth house affects discipline, hard work, and relationships.",
+      "detailed_explanation": "When Saturn is in the ninth house, it can lead to a disciplined, intelligent, and hardworking individual, especially if placed strongly.",
+      "fundamental_principles": [
+        "Saturn represents discipline, order, and responsibility",
+        "Can lead to positive outcomes if well-placed"
+      ],
+      "rules_and_conditions": [
+        "Strong position includes swarashi, mooltrikon, or uchcha rashi",
+        "Benefic planets aspecting or placed with Saturn enhance positive results"
+      ],
+      "astrological_significance": "Indicates a disciplined approach to education and spirituality.",
+      "practical_applications": [
+        "Career in teaching or law",
+        "Focus on higher studies"
+      ],
+      "related_concepts": [
+        "Benefic planets",
+        "House aspects"
+      ],
+      "exceptions_and_limitations": [
+        "Afflicted Saturn leads to negative outcomes"
+      ],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:50"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the ninth house and Saturn's placement.",
+      "first_factors_examined": [
+        "Position of Saturn",
+        "Aspecting benefic planets"
+      ],
+      "relationships_considered": [
+        "Saturn's characteristics",
+        "Influence on personal and professional life"
+      ],
+      "factor_combination_logic": "Combining the strength of Saturn with the aspects and placements of benefic planets.",
+      "conclusion_derivation": "Positive results are derived from a strong Saturn in the ninth house, while afflictions lead to negative outcomes.",
+      "interpretation_modifiers": [
+        "Presence of benefic planets",
+        "Saturn's strength"
+      ],
+      "exceptions_to_check": "Afflicted Saturn leading to poor results.",
+      "timestamp": "00:00:50"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Saturn's Positive Influence",
+      "domain": "Planetary Influence",
+      "description": "Saturn in a strong position in the ninth house leads to positive outcomes.",
+      "conditions": [
+        "Saturn in swarashi, mooltrikon, or uchcha rashi",
+        "Aspected by benefic planets"
+      ],
+      "interpretation": "The individual will be disciplined, intelligent, and hardworking.",
+      "exceptions": [
+        "If Saturn is afflicted"
+      ],
+      "dependencies": [
+        "Presence of benefic planets"
+      ],
+      "timestamp": "00:01:18"
+    },
+    {
+      "rule_name": "Saturn's Negative Influence",
+      "domain": "Planetary Influence",
+      "description": "Afflicted Saturn in the ninth house leads to negative outcomes.",
+      "conditions": [
+        "Poor relations with father and siblings",
+        "Lack of faith in religion"
+      ],
+      "interpretation": "The individual may experience restricted career growth and aimless journeys.",
+      "exceptions": [],
+      "dependencies": [],
+      "timestamp": "00:05:46"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Represents discipline, order, and responsibility.",
+        "timestamp": "00:00:55"
+      },
+      {
+        "name": "Ninth House",
+        "category": "House",
+        "description": "House of luck, fortune, and higher learning.",
+        "timestamp": "00:00:16"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Saturn",
+        "relationship_type": "modifies",
+        "target_name": "Ninth House",
+        "conditions": [
+          "Strong placement leads to positive outcomes"
+        ],
+        "timestamp": "00:01:18"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

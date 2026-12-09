@@ -1,0 +1,200 @@
+{
+  "video_metadata": {
+    "sequence_number": 39,
+    "video_id": "65KeJNpSsvI",
+    "title": "Vedic Astrology Classes - 39",
+    "url": "https://www.youtube.com/watch?v=65KeJNpSsvI",
+    "duration_seconds": 407,
+    "duration_formatted": "00:06:47",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 22000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 108,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Second House Analysis in Vedic Astrology",
+  "subtopics": [
+    "Sun in Second House",
+    "Moon in Second House",
+    "Mars in Second House",
+    "Mercury in Second House"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrological Houses",
+    "Planetary Influence"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Sun in Second House",
+      "domain": "Astrological Houses",
+      "definition": "The placement of the Sun in the second house of a natal chart.",
+      "detailed_explanation": "When the Sun is in the second house, it indicates a person with an overpowering tone and a tendency to rule over others. This placement can lead to issues related to family dynamics and health, particularly concerning the eyes and face.",
+      "fundamental_principles": [
+        "Sun represents authority and leadership.",
+        "Second house relates to wealth and communication."
+      ],
+      "rules_and_conditions": [
+        "If Sun is in signs 1 or 5, the person can expect wealth and positive outcomes.",
+        "If ascendant is 5, 7, or 9, good results are likely.",
+        "If ascendant is 6, Sun is debilitated, leading to negative outcomes."
+      ],
+      "astrological_significance": "The Sun's placement affects wealth, communication style, and family relationships.",
+      "practical_applications": [
+        "Assessing wealth potential and communication style."
+      ],
+      "related_concepts": [
+        "Wealth",
+        "Family Dynamics"
+      ],
+      "exceptions_and_limitations": "Debilitation in the sixth house leads to financial struggles.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:15"
+    },
+    {
+      "concept_name": "Moon in Second House",
+      "domain": "Astrological Houses",
+      "definition": "The placement of the Moon in the second house of a natal chart.",
+      "detailed_explanation": "The Moon in the second house gives the individual an attractive appearance and a sweet voice. This placement often leads to financial gains through maternal influence.",
+      "fundamental_principles": [
+        "Moon represents emotions and nurturing.",
+        "Second house relates to wealth and communication."
+      ],
+      "rules_and_conditions": [
+        "If ascendant is 1 or 3, the person is likely to be wealthy.",
+        "If ascendant is 4, 6, or 8, good results can be expected.",
+        "If ascendant is 5 or 7, there may be issues related to wealth."
+      ],
+      "astrological_significance": "The Moon's placement influences emotional expression and financial stability.",
+      "practical_applications": [
+        "Evaluating emotional and financial well-being."
+      ],
+      "related_concepts": [
+        "Maternal Influence",
+        "Emotional Expression"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:36"
+    },
+    {
+      "concept_name": "Mars in Second House",
+      "domain": "Astrological Houses",
+      "definition": "The placement of Mars in the second house of a natal chart.",
+      "detailed_explanation": "Mars in the second house indicates a commanding tone and potential conflicts within family dynamics. This placement can lead to difficulties in saving money.",
+      "fundamental_principles": [
+        "Mars represents aggression and assertiveness.",
+        "Second house relates to wealth and communication."
+      ],
+      "rules_and_conditions": [
+        "If Mars is in signs 1, 8, or 10, wealth is likely.",
+        "If ascendant is 1, 5, 8, or 10, good results can be expected.",
+        "If ascendant is 3 or 6, there may be financial issues."
+      ],
+      "astrological_significance": "Mars' placement affects financial management and family relationships.",
+      "practical_applications": [
+        "Understanding financial challenges and family dynamics."
+      ],
+      "related_concepts": [
+        "Financial Management",
+        "Family Relationships"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:03:43"
+    },
+    {
+      "concept_name": "Mercury in Second House",
+      "domain": "Astrological Houses",
+      "definition": "The placement of Mercury in the second house of a natal chart.",
+      "detailed_explanation": "Mercury in the second house typically results in good communication skills and financial acumen. This placement is favorable unless Mercury is debilitated or combust.",
+      "fundamental_principles": [
+        "Mercury represents communication and intellect.",
+        "Second house relates to wealth and communication."
+      ],
+      "rules_and_conditions": [
+        "If Mercury is in signs 3 or 6, wealth is likely.",
+        "If ascendant is 3, 6, 7, or 10, good results can be expected.",
+        "If ascendant is 1, 4, 8, or 11, there may be issues related to wealth."
+      ],
+      "astrological_significance": "Mercury's placement influences communication style and financial success.",
+      "practical_applications": [
+        "Assessing communication effectiveness and financial strategies."
+      ],
+      "related_concepts": [
+        "Communication Skills",
+        "Financial Success"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:04:56"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Second house characteristics and planetary placements.",
+      "first_factors_examined": [
+        "Planetary placement in the second house",
+        "Ascendant sign"
+      ],
+      "relationships_considered": [
+        "Planetary influence on wealth and communication"
+      ],
+      "factor_combination_logic": "Combining planetary placements with ascendant signs to derive outcomes.",
+      "conclusion_derivation": "Assessing the overall impact of planetary placements on the second house.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:09"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Second House",
+        "category": "House",
+        "description": "Represents wealth, communication, and family.",
+        "timestamp": "00:00:15"
+      },
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents authority and leadership.",
+        "timestamp": "00:00:15"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Represents emotions and nurturing.",
+        "timestamp": "00:02:36"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Represents aggression and assertiveness.",
+        "timestamp": "00:03:43"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Represents communication and intellect.",
+        "timestamp": "00:04:56"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

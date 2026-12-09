@@ -1,0 +1,144 @@
+{
+  "video_metadata": {
+    "sequence_number": 28,
+    "video_id": "jEd06DjsIIs",
+    "title": "Vedic Astrology Classes - 28",
+    "url": "https://www.youtube.com/watch?v=jEd06DjsIIs",
+    "duration_seconds": 382,
+    "duration_formatted": "00:06:22",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 45000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 101,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Strength of Planets in Vedic Astrology",
+  "subtopics": [
+    "Strong and Weak Planets",
+    "Degrees of Planets",
+    "Odd and Even Signs"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Birth Chart",
+    "Concept of Exalted and Debilitated Planets"
+  ],
+  "domains_covered": [
+    "Planetary Strength Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Strong and Weak Planets",
+      "domain": "Planetary Strength Analysis",
+      "definition": "Planets are classified as strong or weak based on their placement in the birth chart.",
+      "detailed_explanation": "Strong planets are those that are exalted (uch ghas) or placed in their own house (sarashi ghas), while weak planets are those that are debilitated (niche ghas).",
+      "fundamental_principles": [
+        "Exalted planets give favorable results.",
+        "Debilitated planets do not possess positive power."
+      ],
+      "rules_and_conditions": [
+        "Planets in odd signs (visham Rashi) are analyzed differently than those in even signs."
+      ],
+      "astrological_significance": "The strength of a planet influences the results it can deliver in a birth chart.",
+      "practical_applications": [
+        "Assessing the potential outcomes of planetary placements."
+      ],
+      "related_concepts": [
+        "Exalted Planets",
+        "Debilitated Planets"
+      ],
+      "exceptions_and_limitations": "A strong planet will only deliver favorable results if it is a benefic planet for that particular birth chart.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [
+        "Expecting positive results from a malefic planet, even if it is strong."
+      ],
+      "timestamp": "00:00:13"
+    },
+    {
+      "concept_name": "Degrees of Planets",
+      "domain": "Planetary Strength Analysis",
+      "definition": "The degrees of planets determine their strength and stage of development.",
+      "detailed_explanation": "Each planet covers a space of 30° in a sign, divided into five stages (aasta) of 6° each.",
+      "fundamental_principles": [
+        "0-6°: Childhood stage (Bal aasta) - weak",
+        "6-12°: Young stage (Kumar aasta) - moderate strength",
+        "12-18°: Adult stage (Yua aasta) - strong",
+        "18-24°: Old stage (V aasta) - diminishing strength",
+        "24-30°: Dead stage (M aasta) - very weak"
+      ],
+      "rules_and_conditions": [
+        "Odd signs have different interpretations than even signs."
+      ],
+      "astrological_significance": "The degree of a planet affects its ability to deliver results.",
+      "practical_applications": [
+        "Evaluating the effectiveness of planets based on their degrees."
+      ],
+      "related_concepts": [
+        "Odd Signs",
+        "Even Signs"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:21"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Identifying the strength of planets based on their placement and degrees.",
+      "first_factors_examined": [
+        "Position of planets in odd or even signs",
+        "Degrees of planets"
+      ],
+      "relationships_considered": [
+        "The relationship between degrees and strength of planets."
+      ],
+      "factor_combination_logic": "Combining the position (odd/even) and degree to determine strength.",
+      "conclusion_derivation": "A planet's strength is derived from its placement and degree.",
+      "interpretation_modifiers": [
+        "Benefic or malefic nature of the planet."
+      ],
+      "exceptions_to_check": [
+        "Benefic planets delivering results only when strong."
+      ],
+      "timestamp": "00:00:09"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Exalted Planets",
+        "category": "Concept",
+        "description": "Planets that are in a position of strength and deliver favorable results.",
+        "timestamp": "00:00:44"
+      },
+      {
+        "name": "Debilitated Planets",
+        "category": "Concept",
+        "description": "Planets that are in a weak position and do not deliver positive results.",
+        "timestamp": "00:01:06"
+      },
+      {
+        "name": "Odd Signs",
+        "category": "ZodiacSign",
+        "description": "Signs that affect the strength of planets differently than even signs.",
+        "timestamp": "00:02:26"
+      },
+      {
+        "name": "Even Signs",
+        "category": "ZodiacSign",
+        "description": "Signs that have opposite interpretations compared to odd signs.",
+        "timestamp": "00:04:30"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

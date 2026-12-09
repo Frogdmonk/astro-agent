@@ -1,0 +1,28 @@
+[
+  {
+    "rule_id": "ASTROL-001",
+    "rule_name": "Sun's Transit Dates",
+    "domain": "Astrological Transits",
+    "description": "The specific dates when the Sun transitions from one zodiac sign to another.",
+    "conditions": [
+      "Dates may vary each year",
+      "Exact time of transition depends on the Hindi calendar"
+    ],
+    "interpretation": "These dates are used to predict events and understand personal characteristics based on the Sun's position.",
+    "exceptions": [
+      "Transition dates may differ in different years"
+    ],
+    "dependencies": [
+      "Consultation of a Panchang (Hindu calendar) for exact timings"
+    ],
+    "source": {
+      "sequence_number": 18,
+      "video_id": "jRl4RmREWos",
+      "video_title": "Vedic Astrology Classes - 18",
+      "video_url": "https://www.youtube.com/watch?v=jRl4RmREWos",
+      "timestamp": "00:04:10"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

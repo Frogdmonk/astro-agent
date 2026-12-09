@@ -1,0 +1,149 @@
+{
+  "video_metadata": {
+    "sequence_number": 44,
+    "video_id": "8yR4jVMu57c",
+    "title": "Vedic Astrology Classes - 43",
+    "url": "https://www.youtube.com/watch?v=8yR4jVMu57c",
+    "duration_seconds": 345,
+    "duration_formatted": "00:05:45",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 16000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 79,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Third House in Vedic Astrology",
+  "subtopics": [
+    "Courage and Determination",
+    "Communication",
+    "Influence of Sun and Moon"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrology",
+    "Personality Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Third House",
+      "domain": "Astrology",
+      "definition": "The third house represents siblings, neighbors, close relatives, journeys, courage, determination, hard work, and communication.",
+      "detailed_explanation": "The third house is associated with various aspects of life including physical strength, support, assistance, artistic talent, skills, and activities such as sports, journalism, and sales.",
+      "fundamental_principles": [
+        "Represents communication of all types",
+        "Indicates courage and determination",
+        "Associated with siblings and close relatives"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The third house is crucial for understanding a person's communication style, relationships with siblings, and their courage.",
+      "practical_applications": [
+        "Analyzing relationships with siblings",
+        "Understanding communication skills",
+        "Evaluating career paths in media and sales"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:12"
+    },
+    {
+      "concept_name": "Sun in Third House",
+      "domain": "Astrology",
+      "definition": "The presence of the Sun in the third house enhances courage, confidence, and communication skills.",
+      "detailed_explanation": "When the Sun is in the third house, it makes the individual extremely courageous and confident, but can also lead to overconfidence and a tendency to dominate others.",
+      "fundamental_principles": [
+        "Sun is the most powerful planet",
+        "Enhances intelligence and communication",
+        "Can lead to overestimation of one's abilities"
+      ],
+      "rules_and_conditions": [
+        "If debilitated, relationships with younger siblings may suffer."
+      ],
+      "astrological_significance": "The Sun's placement indicates a person's level of confidence and their ability to communicate effectively.",
+      "practical_applications": [
+        "Assessing leadership qualities",
+        "Understanding interpersonal dynamics"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:19"
+    },
+    {
+      "concept_name": "Moon in Third House",
+      "domain": "Astrology",
+      "definition": "The presence of the Moon in the third house indicates a calm personality and influences communication and creativity.",
+      "detailed_explanation": "Individuals with the Moon in the third house are soft-spoken, emotionally attached to family, and often engage in creative jobs, leading to ups and downs in their career.",
+      "fundamental_principles": [
+        "Indicates emotional sensitivity",
+        "Promotes creativity and communication",
+        "Can lead to stress due to an active mind"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The Moon's placement affects emotional connections and the ability to handle routine tasks.",
+      "practical_applications": [
+        "Evaluating creative career paths",
+        "Understanding family dynamics"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:03:10"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction to the third house and its significance.",
+      "first_factors_examined": [
+        "Courage",
+        "Communication",
+        "Relationships with siblings"
+      ],
+      "relationships_considered": [
+        "Influence of Sun and Moon",
+        "Impact on personality traits"
+      ],
+      "factor_combination_logic": "Combining the effects of different planets in the third house to derive personality traits.",
+      "conclusion_derivation": "Understanding how the third house influences various aspects of life.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:10"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Third House",
+        "category": "House",
+        "description": "Represents siblings, communication, and courage.",
+        "timestamp": "00:00:12"
+      },
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents confidence and intelligence when placed in the third house.",
+        "timestamp": "00:01:19"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Indicates emotional sensitivity and creativity when placed in the third house.",
+        "timestamp": "00:03:10"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

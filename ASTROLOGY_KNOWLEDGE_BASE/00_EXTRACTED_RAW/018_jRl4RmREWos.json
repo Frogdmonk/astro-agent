@@ -1,0 +1,179 @@
+{
+  "video_metadata": {
+    "sequence_number": 18,
+    "video_id": "jRl4RmREWos",
+    "title": "Vedic Astrology Classes - 18",
+    "url": "https://www.youtube.com/watch?v=jRl4RmREWos",
+    "duration_seconds": 283,
+    "duration_formatted": "00:04:43",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 61000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 73,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Transit of Sun in Vedic Astrology",
+  "subtopics": [
+    "Sun's Transit Dates",
+    "Importance of Sun in Astrology"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Zodiac Signs",
+    "Basic Principles of Vedic Astrology"
+  ],
+  "domains_covered": [
+    "Astrological Transits",
+    "Planetary Movements"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Transit of Sun",
+      "domain": "Astrological Transits",
+      "definition": "The movement of the Sun through the twelve zodiac signs.",
+      "detailed_explanation": "The Sun is considered the king among the nine planets in Vedic astrology and plays a significant role in astrological interpretations. It covers 1 degree in one day, moving through 30 degrees in 30 days, which means it remains in one zodiac sign for approximately one month.",
+      "fundamental_principles": [
+        "Sun covers 1 degree per day",
+        "Sun remains in one sign for one month"
+      ],
+      "rules_and_conditions": [
+        "Sun transitions through each zodiac sign at specific dates each year"
+      ],
+      "astrological_significance": "The Sun's position in a zodiac sign influences various aspects of life and personality.",
+      "practical_applications": [
+        "Understanding personal horoscopes",
+        "Timing of events based on Sun's position"
+      ],
+      "related_concepts": [
+        "Zodiac Signs",
+        "Planetary Movements"
+      ],
+      "exceptions_and_limitations": "The exact timing of transitions can vary based on the Hindi calendar.",
+      "instructor_examples": [
+        "Sun transitions to Capricorn on January 14",
+        "Sun transitions to Aquarius on February 12"
+      ],
+      "important_observations": "The transition dates can vary slightly each year, and the exact time of transition can also differ.",
+      "common_mistakes": "Assuming the transition dates are fixed without considering the Hindi calendar variations.",
+      "timestamp": "00:00:28"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the Sun in Vedic astrology.",
+      "first_factors_examined": [
+        "Sun's movement through zodiac signs",
+        "Dates of transitions"
+      ],
+      "relationships_considered": [
+        "Sun's influence on personality and events"
+      ],
+      "factor_combination_logic": "Combining the Sun's transit dates with individual horoscopes for predictions.",
+      "conclusion_derivation": "The Sun's position at the time of birth and its transits can provide insights into life events.",
+      "interpretation_modifiers": [
+        "Variations in transition times based on the Hindi calendar"
+      ],
+      "exceptions_to_check": [
+        "Yearly variations in transition dates"
+      ],
+      "timestamp": "00:00:28"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Sun's Transit Dates",
+      "domain": "Astrological Transits",
+      "description": "The specific dates when the Sun transitions from one zodiac sign to another.",
+      "conditions": [
+        "Dates may vary each year",
+        "Exact time of transition depends on the Hindi calendar"
+      ],
+      "interpretation": "These dates are used to predict events and understand personal characteristics based on the Sun's position.",
+      "exceptions": [
+        "Transition dates may differ in different years"
+      ],
+      "dependencies": [
+        "Consultation of a Panchang (Hindu calendar) for exact timings"
+      ],
+      "timestamp": "00:04:10"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Sun's Transition to Capricorn",
+      "category": "planetary_combination",
+      "origin": "video_provided",
+      "inputs": "Sun enters Capricorn on January 14.",
+      "analytical_steps": [
+        "Identify the zodiac sign",
+        "Determine the transition date"
+      ],
+      "rules_applied": [
+        "Sun's Transit Dates"
+      ],
+      "conclusion": "The Sun's entry into Capricorn influences the characteristics associated with this sign.",
+      "timestamp": "00:01:24"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "The king of planets in Vedic astrology, influencing personality and life events.",
+        "timestamp": "00:00:32"
+      },
+      {
+        "name": "Capricorn",
+        "category": "ZodiacSign",
+        "description": "The tenth sign of the zodiac, associated with discipline and responsibility.",
+        "timestamp": "00:01:24"
+      },
+      {
+        "name": "Aquarius",
+        "category": "ZodiacSign",
+        "description": "The eleventh sign of the zodiac, associated with innovation and humanitarianism.",
+        "timestamp": "00:01:29"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "transits",
+        "target_name": "Capricorn",
+        "conditions": [
+          "On January 14"
+        ],
+        "timestamp": "00:01:24"
+      },
+      {
+        "source_name": "Sun",
+        "relationship_type": "transits",
+        "target_name": "Aquarius",
+        "conditions": [
+          "On February 12"
+        ],
+        "timestamp": "00:01:29"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Panchang",
+      "original_script_or_sanskrit": "पंचांग",
+      "definition": "A Hindu calendar used to determine auspicious timings and dates.",
+      "abbreviation": "N/A",
+      "timestamp": "00:04:10"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Sun's Transit Dates",
+      "statement": "The transition dates may vary each year.",
+      "condition_or_context": "Based on the Hindi calendar.",
+      "timestamp": "00:04:10"
+    }
+  ]
+}

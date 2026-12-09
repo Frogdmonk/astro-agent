@@ -1,0 +1,173 @@
+{
+  "video_metadata": {
+    "sequence_number": 78,
+    "video_id": "_lL5qn7cwIE",
+    "title": "Jupiter in Eighth House in Astrology/Vedic Astrology Classes - 77",
+    "url": "https://www.youtube.com/watch?v=_lL5qn7cwIE",
+    "duration_seconds": 385,
+    "duration_formatted": "00:06:25",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 20000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 115,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Jupiter in Eighth House",
+  "subtopics": [
+    "Eighth House significations",
+    "Effects of Jupiter in Eighth House",
+    "Debilitated Jupiter in Eighth House"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of the Eighth House",
+    "Role of Jupiter in Vedic Astrology"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Eighth House Significations",
+      "domain": "Vedic Astrology",
+      "definition": "The Eighth House of a birth chart is consulted for various life aspects including diseases, accidents, secrets, and inherited wealth.",
+      "detailed_explanation": "The Eighth House represents age, long-term diseases, accidents, sudden ups and downs, secrets, research, inherited money, and the family of the spouse.",
+      "fundamental_principles": [
+        "Represents hidden aspects of life",
+        "Indicates financial matters related to spouse"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "It is crucial for understanding the deeper, often hidden aspects of a person's life.",
+      "practical_applications": [
+        "Analyzing health issues",
+        "Understanding financial inheritance"
+      ],
+      "related_concepts": [
+        "Second House",
+        "Twelfth House"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:16"
+    },
+    {
+      "concept_name": "Effects of Jupiter in Eighth House",
+      "domain": "Vedic Astrology",
+      "definition": "Jupiter in the Eighth House blesses the individual with knowledge, good virtues, and financial stability.",
+      "detailed_explanation": "Individuals with Jupiter in the Eighth House are often knowledgeable, articulate, and have a strong inclination towards charity and spirituality. They may inherit wealth and have good relations with family.",
+      "fundamental_principles": [
+        "Jupiter signifies knowledge and prosperity",
+        "Aspects the Second House, enhancing financial matters"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Jupiter's placement here is generally favorable, indicating a well-rounded character and financial benefits.",
+      "practical_applications": [
+        "Assessing potential for wealth inheritance",
+        "Understanding family dynamics"
+      ],
+      "related_concepts": [
+        "Second House",
+        "Fourth House"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:01"
+    },
+    {
+      "concept_name": "Debilitated Jupiter in Eighth House",
+      "domain": "Vedic Astrology",
+      "definition": "When Jupiter is debilitated in the Eighth House, it can lead to negative outcomes in relationships and health.",
+      "detailed_explanation": "A debilitated Jupiter may cause strained relations with in-laws, health issues, and unexpected financial losses. The spouse may lead a secretive life and there may be conflicts within the family.",
+      "fundamental_principles": [
+        "Debilitation leads to adverse effects",
+        "Impacts marital and family relationships"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "This placement can indicate significant challenges in personal and financial matters.",
+      "practical_applications": [
+        "Identifying potential marital issues",
+        "Assessing health risks"
+      ],
+      "related_concepts": [
+        "Eighth House",
+        "Family Dynamics"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:05:15"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the Eighth House and its significations.",
+      "first_factors_examined": [
+        "Placement of Jupiter",
+        "Significations of the Eighth House"
+      ],
+      "relationships_considered": [
+        "Aspects of Jupiter to other houses"
+      ],
+      "factor_combination_logic": "Combining the effects of Jupiter's placement with the inherent qualities of the Eighth House.",
+      "conclusion_derivation": "Evaluating the overall impact of Jupiter's placement on the individual's life.",
+      "interpretation_modifiers": [
+        "Condition of Jupiter (debilitated or strong)"
+      ],
+      "exceptions_to_check": [
+        "Debilitated Jupiter effects"
+      ],
+      "timestamp": "00:00:16"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Eighth House",
+        "category": "House",
+        "description": "Represents secrets, inherited wealth, and family of the spouse.",
+        "timestamp": "00:00:16"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Significator of knowledge, wisdom, and prosperity.",
+        "timestamp": "00:01:01"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "aspects",
+        "target_name": "Second House",
+        "conditions": [],
+        "timestamp": "00:02:12"
+      },
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "aspects",
+        "target_name": "Twelfth House",
+        "conditions": [],
+        "timestamp": "00:03:17"
+      },
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "aspects",
+        "target_name": "Fourth House",
+        "conditions": [],
+        "timestamp": "00:03:41"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

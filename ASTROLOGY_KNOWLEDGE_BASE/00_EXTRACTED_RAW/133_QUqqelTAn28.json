@@ -1,0 +1,185 @@
+{
+  "video_metadata": {
+    "sequence_number": 133,
+    "video_id": "QUqqelTAn28",
+    "title": "Neech Bhanga Rajyoga in horoscope, Vedic Astrology Classes - 132 #astrology #horoscope",
+    "url": "https://www.youtube.com/watch?v=QUqqelTAn28",
+    "duration_seconds": 972,
+    "duration_formatted": "00:16:12",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 1000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 292,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Neech Bhanga Rajyoga in Horoscope",
+  "subtopics": [
+    "Debilitation of Planets",
+    "Cancellation of Debilitation",
+    "Astrological Implications of Neech Bhanga Rajyoga"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Planetary Debilitation",
+    "Concept of Rajyoga"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Horoscope Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Neech Bhanga Rajyoga",
+      "domain": "Vedic Astrology",
+      "definition": "Cancellation of the debilitation of a planet in a birth chart.",
+      "detailed_explanation": "When a planet is debilitated in a birth chart, its ability to provide results is compromised. However, if the debilitation is canceled, the planet regains strength and starts providing good results. This phenomenon is known as Neech Bhanga Rajyoga.",
+      "fundamental_principles": [
+        "Debilitated planets can regain strength through specific conditions.",
+        "The presence of Neech Bhanga Rajyoga can lead to wealth, fame, and success."
+      ],
+      "rules_and_conditions": [
+        "A planet achieves Neech Bhanga if the lord of the house where the planet is debilitated is in a Kendra (angular house) from the Moon."
+      ],
+      "astrological_significance": "Neech Bhanga Rajyoga has the potential to significantly improve the life of an individual during the Mahadasha and Antardasha of the involved planets.",
+      "practical_applications": [
+        "Identifying and applying rules to cancel the debilitation of planets in a birth chart."
+      ],
+      "related_concepts": [
+        "Planetary Debilitation",
+        "Rajyoga"
+      ],
+      "exceptions_and_limitations": "The effectiveness of Neech Bhanga Rajyoga can vary based on the overall chart and other planetary placements.",
+      "instructor_examples": [
+        "Example of Sun being debilitated in Libra and how its debilitation can be canceled."
+      ],
+      "important_observations": "The cancellation of debilitation can lead to results akin to those of a Rajyoga.",
+      "common_mistakes": "Overlooking the importance of the lord of the house where the planet is debilitated.",
+      "timestamp": "00:00:04"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the concept of Neech Bhanga Rajyoga.",
+      "first_factors_examined": [
+        "Debilitated planets and their lords."
+      ],
+      "relationships_considered": [
+        "Relationship between the debilitated planet and its lord."
+      ],
+      "factor_combination_logic": "Combining the positions of the debilitated planet and its lord to determine cancellation.",
+      "conclusion_derivation": "If the conditions for cancellation are met, the planet will start giving good results.",
+      "interpretation_modifiers": [
+        "The placement of the Moon and its relationship with the lord of the debilitated planet."
+      ],
+      "exceptions_to_check": [
+        "Other planetary aspects and conjunctions that may affect the results."
+      ],
+      "timestamp": "00:00:04"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Cancellation of Debilitation",
+      "domain": "Vedic Astrology",
+      "description": "A debilitated planet's debilitation can be canceled if its lord is in Kendra from the Moon.",
+      "conditions": [
+        "The lord of the house where the planet is debilitated must be in Kendra from the Moon."
+      ],
+      "interpretation": "When the conditions are satisfied, the planet will start providing good results.",
+      "exceptions": [
+        "Other planetary influences may alter the effectiveness of this rule."
+      ],
+      "dependencies": [
+        "The position of the Moon and the lord of the debilitated planet."
+      ],
+      "timestamp": "00:05:04"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Cancellation of Sun's Debilitation",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Sun placed in Libra (debilitated) in the 5th house.",
+      "analytical_steps": [
+        "Identify the lord of the house where Sun is placed (Venus).",
+        "Check if Venus is in Kendra from the Moon."
+      ],
+      "rules_applied": [
+        "Cancellation of debilitation rule."
+      ],
+      "conclusion": "If Venus is in Kendra from the Moon, Sun's debilitation will be canceled, leading to good results.",
+      "timestamp": "00:05:04"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents self, ego, and authority.",
+        "timestamp": "00:00:04"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Represents love, beauty, and relationships.",
+        "timestamp": "00:00:04"
+      },
+      {
+        "name": "Libra",
+        "category": "ZodiacSign",
+        "description": "Sign where Sun is debilitated.",
+        "timestamp": "00:00:04"
+      },
+      {
+        "name": "Kendra",
+        "category": "Concept",
+        "description": "Angular houses in a birth chart.",
+        "timestamp": "00:00:04"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "is_debilitated_in",
+        "target_name": "Libra",
+        "conditions": [],
+        "timestamp": "00:00:04"
+      },
+      {
+        "source_name": "Venus",
+        "relationship_type": "rules",
+        "target_name": "Libra",
+        "conditions": [],
+        "timestamp": "00:00:04"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Neech Bhanga Rajyoga",
+      "original_script_or_sanskrit": "नीच भंग राज योगा",
+      "definition": "Cancellation of the debilitation of a planet.",
+      "abbreviation": "",
+      "timestamp": "00:00:04"
+    },
+    {
+      "term": "Kendra",
+      "original_script_or_sanskrit": "केंद्र",
+      "definition": "Angular houses in a birth chart.",
+      "abbreviation": "",
+      "timestamp": "00:00:04"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Debilitation Cancellation",
+      "statement": "Debilitation cancellation may not always yield positive results.",
+      "condition_or_context": "Depends on the overall chart and other planetary placements.",
+      "timestamp": "00:00:04"
+    }
+  ]
+}

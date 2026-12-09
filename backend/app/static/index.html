@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jyotish Agent</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/app.css">
+<link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/static/map-picker.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true">✦</span><span>Jyotish</span><span class="word sr-only">Agent</span></div>
+  <button type="button" class="who empty" id="whoChip" aria-expanded="false" aria-controls="profileMenu">
+    <span class="avatar" aria-hidden="true">+</span>
+    <span class="txt"><span class="name">Add birth details</span><span class="detail">for chart questions</span></span>
+    <span class="caret" aria-hidden="true">▾</span>
+  </button>
+  <button type="button" class="icon-btn" id="settingsBtn" aria-label="Settings" aria-haspopup="dialog">⚙</button>
+</header>
+<div class="menu" id="profileMenu" role="region" aria-label="Birth profiles" hidden></div>
+
+<div class="shell" id="shell">
+  <main class="chat">
+    <div class="log" id="log" role="log" aria-label="Conversation">
+      <section class="welcome" id="welcome" aria-labelledby="welcomeTitle">
+        <h1 id="welcomeTitle">Ask about your chart, or about Jyotish itself</h1>
+        <p class="lede">Answers come from the toolkit's calculations and a library of 148 recorded Jyotish lessons, with the
+          lessons cited so you can watch the original explanation.</p>
+        <div class="cta" id="welcomeCta">
+          <p><b>Add birth details for chart questions</b>Date, time and place of birth. They stay in this browser unless you
+            ask a chart question.</p>
+          <button type="button" class="btn accent" id="addFirst">Add birth details</button>
+        </div>
+        <p class="suggest-title" id="suggestTitle">Try asking</p>
+        <div class="suggest" id="suggest"></div>
+      </section>
+    </div>
+    <form class="composer" id="composer">
+      <p class="context" id="context"></p>
+      <div class="compose">
+        <label for="input" class="sr-only">Your question</label>
+        <textarea id="input" rows="1" placeholder="Ask a question…" enterkeyhint="send"></textarea>
+        <button class="send" id="send" type="submit" aria-label="Send">➤</button>
+      </div>
+    </form>
+  </main>
+  <aside class="drawer" id="drawer" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-head">
+      <h2 id="drawerTitle" tabindex="-1">How this answer was reached</h2>
+      <button type="button" class="icon-btn" id="drawerClose" aria-label="Close evidence">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+</div>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
+  <div class="sheet-head">
+    <p class="stepno" id="sheetStepNo">Step 1 of 3</p>
+    <h2 id="sheetTitle" tabindex="-1">When were they born?</h2>
+    <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+  </div>
+  <div class="sheet-body">
+    <section data-step="1">
+      <div class="field"><label for="pName">Name</label>
+        <input class="input" id="pName" maxlength="40" autocomplete="off" placeholder="e.g. Me, Asha">
+        <p class="hint">Only for telling profiles apart. It is not sent with your questions.</p></div>
+      <div class="grid2">
+        <div class="field"><label for="pDate">Date of birth</label><input class="input" type="date" id="pDate" min="1800-01-01" max="2100-12-31"></div>
+        <div class="field"><label for="pTime">Time of birth</label><input class="input" type="time" id="pTime" step="60"></div>
+      </div>
+      <fieldset class="field"><legend>How sure is the time?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="prec" value="exact" checked><span>Exact<small>From a birth certificate or hospital record</small></span></label>
+          <label class="choice"><input type="radio" name="prec" value="approximate"><span>Roughly<small>Within an hour or so; the rising sign and houses may differ</small></span></label>
+          <label class="choice"><input type="radio" name="prec" value="unknown"><span>I don't know the time<small>Noon is used; rising sign, houses and timing are left out</small></span></label>
+        </div>
+      </fieldset>
+      <p class="field-error" id="err1" role="alert"></p>
+    </section>
+
+    <section data-step="2" hidden>
+      <p class="privacy" id="searchPrivacy">Place search sends only the words you type to OpenStreetMap's Nominatim service.
+        Your name, date and time stay here.</p>
+      <div class="field"><label for="placeQuery">Town or city of birth</label>
+        <div class="searchrow">
+          <input class="input" id="placeQuery" type="search" maxlength="120" autocomplete="off" placeholder="e.g. Jodhpur">
+          <button type="button" class="btn" id="placeSearch">Search</button>
+        </div>
+        <p class="status" id="placeStatus" role="status"></p>
+        <ul class="results" id="placeResults" aria-label="Places found"></ul>
+      </div>
+      <div class="place-card" id="placeCard" hidden>
+        <b id="placeLabel"></b>
+        <span class="r" id="placeCoords"></span><br><span class="r" id="placeZone"></span>
+      </div>
+      <p class="status" id="placeNote" role="status"></p>
+      <div class="place-card-actions">
+        <button type="button" class="btn link" id="mapBtn" aria-haspopup="dialog">Pick the spot on a map</button>
+        <p class="hint fine">The map loads OpenStreetMap images for the area you look at, so openstreetmap.org can see
+          roughly where you are looking. Time zones are worked out on this computer.</p>
+      </div>
+      <details class="adv" id="adv">
+        <summary>Enter coordinates and time zone by hand</summary>
+        <div class="field"><label for="pLabel">Place name</label><input class="input" id="pLabel" maxlength="120" autocomplete="off"></div>
+        <div class="grid2">
+          <div class="field"><label for="pLat">Latitude (north +)</label><input class="input" id="pLat" inputmode="decimal" autocomplete="off" placeholder="26.3000"></div>
+          <div class="field"><label for="pLon">Longitude (east +)</label><input class="input" id="pLon" inputmode="decimal" autocomplete="off" placeholder="73.0667"></div>
+        </div>
+        <div class="field"><label for="pZone">Time zone</label><input class="input" id="pZone" list="zones" maxlength="64" autocomplete="off" placeholder="Asia/Kolkata">
+          <p class="hint">An IANA name such as Asia/Kolkata. The time zone sets the UTC offset, so the whole chart depends on it.</p></div>
+      </details>
+      <p class="field-error" id="err2" role="alert"></p>
+    </section>
+
+    <section data-step="3" hidden>
+      <dl class="summary" id="summary"></dl>
+      <div class="callout" id="offsetBox" role="status"></div>
+      <fieldset class="field" id="foldBox" hidden><legend>Which time was it?</legend>
+        <div class="choices" id="foldChoices"></div>
+      </fieldset>
+      <label class="switch"><input type="checkbox" id="pRemember"><span>Remember profiles on this device
+        <small>Saved in this browser only, so you don't have to enter them again. Anyone using this browser can see them. Off by default.</small></span></label>
+      <p class="field-error" id="err3" role="alert"></p>
+    </section>
+  </div>
+  <div class="sheet-foot">
+    <button type="button" class="btn" id="sheetCancel">Cancel</button>
+    <span class="spacer"></span>
+    <button type="button" class="btn" id="sheetBack" hidden>Back</button>
+    <button type="button" class="btn primary" id="sheetNext">Next</button>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="settings" aria-labelledby="settingsTitle">
+  <div class="sheet-head"><h2 id="settingsTitle" tabindex="-1">Settings</h2></div>
+  <div class="sheet-body">
+    <section class="set-section">
+      <h3>Model</h3>
+      <div class="seg" role="radiogroup" aria-label="Model">
+        <label><input type="radio" name="provider" value="groq" checked><b>Groq</b><small>Answers every question, including your chart</small></label>
+        <label><input type="radio" name="provider" value="gemini"><b>Gemini</b><small id="geminiSmall">General questions</small></label>
+      </div>
+      <p class="hint fine" id="providerNote"></p>
+    </section>
+    <section class="set-section">
+      <h3>On this device</h3>
+      <label class="switch"><input type="checkbox" id="setRemember"><span>Remember profiles on this device
+        <small>Off: profiles are forgotten when you close or reload the page.</small></span></label>
+      <button type="button" class="btn danger" id="forgetAll">Delete everything saved on this device</button>
+      <p class="status" id="forgetStatus" role="status"></p>
+    </section>
+    <section class="set-section">
+      <h3>Conversation</h3>
+      <button type="button" class="btn" id="clearChat">Start a new conversation</button>
+    </section>
+    <section class="set-section">
+      <h3>Server</h3>
+      <p class="health" id="healthText">Connecting…</p>
+    </section>
+    <section class="set-section">
+      <h3>About</h3>
+      <p class="fine">Calculations: vedic-astrology-toolkit, originally created by Chethan
+        (<a href="https://github.com/chethandvg" target="_blank" rel="noopener">github.com/chethandvg</a>), AGPL-3.0-or-later.
+        Kuja Dosha and kuta rules ported from VedAstro (MIT).
+        Maps and place search: © OpenStreetMap contributors (ODbL), shown with Leaflet (BSD-2-Clause); time zones from
+        timezonefinder (MIT) with timezone-boundary-builder data (ODbL), looked up on this machine.
+        Lecture knowledge from a 148-video playlist; 17 videos have no transcript.</p>
+      <p class="fine">Astrology is a traditional interpretive system. Nothing here is a guaranteed prediction or medical,
+        financial or legal advice.</p>
+    </section>
+  </div>
+  <div class="sheet-foot"><span class="spacer"></span><button type="button" class="btn primary" id="settingsDone">Done</button></div>
+</dialog>
+
+<datalist id="zones">
+  <option value="Asia/Kolkata"><option value="Asia/Kathmandu"><option value="Asia/Dhaka"><option value="Asia/Colombo">
+  <option value="Asia/Karachi"><option value="Asia/Dubai"><option value="Asia/Singapore"><option value="Europe/London">
+  <option value="Europe/Berlin"><option value="America/New_York"><option value="America/Chicago">
+  <option value="America/Los_Angeles"><option value="Australia/Sydney">
+</datalist>
+
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script src="/static/map-picker.js"></script>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

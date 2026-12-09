@@ -1,0 +1,41 @@
+---
+type: "concept"
+title: "Ubhayoday Zodiac Signs"
+sources: 1
+lessons: [17]
+planets: []
+houses: []
+signs: []
+nakshatras: []
+yogas: []
+themes: []
+placements: []
+---
+
+# Ubhayoday Zodiac Signs
+
+Taught in 1 lesson(s). Each section below is one lesson's teaching; they are kept separate so differences stay visible.
+
+## From lesson 17
+Source: [Lesson 17: Vedic Astrology Classes - 17](../lessons/017-pv0YxVrV27U.md) at [00:03:21](https://www.youtube.com/watch?v=pv0YxVrV27U&t=201s) | Source agreement: not scored (transcript is English speech written in Devanagari); verify against the excerpt
+
+**Definition:** Zodiac signs that can rise from either half.
+
+Ubhayoday zodiac signs refer to those that can rise from both the upper and lower halves of the zodiac.
+
+**Principles**
+- _None recorded in the source._
+
+**Rules and conditions**
+- Ubhayoday zodiac signs include 3 and 12.
+
+**Exceptions and limitations**
+- _None recorded in the source._
+
+**Instructor observations:** _none_
+
+**Common mistakes:** _none_
+
+Transcript at the cited time:
+
+> अपर हाफ फर्स्ट व्हाइल राइजिंग एंड उभयोदय रेफर्स टू दोज़ हु कैन राइज़ इदर वे पृष्ठोदय राशिज़ आर वन टू फोर न एंड 10 शीर्षोदय राशिज़ आर फाइव सिक्स से 8 एंड 11 उभयोदय राशिज़ आर थ्री एंड 12 द राशिज़ डिस्कस्ड इन दिस सेशन आर मोर यूज़फुल इन प्रश्न कुंडली। टू लर्न मोर अबाउट वैदिक एस्ट्रोलॉजी प्लीज वाच वैदिक एस्ट्रोलॉजी क्लासेस सेशन 18

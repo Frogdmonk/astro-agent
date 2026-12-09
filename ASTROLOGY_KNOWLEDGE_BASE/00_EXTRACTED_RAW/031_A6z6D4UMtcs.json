@@ -1,0 +1,256 @@
+{
+  "video_metadata": {
+    "sequence_number": 31,
+    "video_id": "A6z6D4UMtcs",
+    "title": "Vedic Astrology Classes - 31",
+    "url": "https://www.youtube.com/watch?v=A6z6D4UMtcs",
+    "duration_seconds": 353,
+    "duration_formatted": "00:05:53",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 40000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 93,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Planetary Friendship in Vedic Astrology",
+  "subtopics": [
+    "Nerik Mitra",
+    "Tkic Mitra",
+    "Shatru"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of planetary positions in a birth chart",
+    "Basic knowledge of houses in astrology"
+  ],
+  "domains_covered": [
+    "Planetary Relationships",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Nerik Mitra",
+      "domain": "Planetary Relationships",
+      "definition": "Planets that are considered friends based on their positions from the moon sign.",
+      "detailed_explanation": "The planets placed in the 2nd, 4th, 5th, 8th, 9th, and 12th houses from the moon sign of a planet are referred to as its Nerik Mitra. The lord of the sign in which a planet is exalted is always its Nerik Mitra.",
+      "fundamental_principles": [
+        "Friendship among planets is determined by their house placements.",
+        "Exalted planets have specific friendships."
+      ],
+      "rules_and_conditions": [
+        "All other planets are considered Shatru (enemies).",
+        "If a planet appears in both the Mitra and Shatru lists, it is considered neutral (some)."
+      ],
+      "astrological_significance": "A planet feels powerful when with friends and weak when with enemies.",
+      "practical_applications": [
+        "Determining the strength of planets in a birth chart.",
+        "Analyzing the impact of planetary friendships on an individual's life."
+      ],
+      "related_concepts": [
+        "Shatru",
+        "Some"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "The Nerik Mitra of the Sun includes Moon, Mars, and Jupiter.",
+        "Venus and Saturn are considered Nerik Shatru for the Sun."
+      ],
+      "important_observations": "Mercury is neutral for the Sun and Venus.",
+      "common_mistakes": "Confusing Nerik Mitra with Shatru.",
+      "timestamp": "00:00:23"
+    },
+    {
+      "concept_name": "Tkic Mitra",
+      "domain": "Planetary Relationships",
+      "definition": "Immediate friends of a planet based on their house placements.",
+      "detailed_explanation": "The Tkic Mitra of a planet are those planets which are placed in the 2nd, 3rd, 4th, 10th, 11th, and 12th houses from that planet. All other planets are considered Tkic Shatru.",
+      "fundamental_principles": [
+        "Immediate friendships are based on proximity in the horoscope."
+      ],
+      "rules_and_conditions": [
+        "Planets in specified houses are considered friends."
+      ],
+      "astrological_significance": "Tkic Mitra influences the immediate environment and interactions of a planet.",
+      "practical_applications": [
+        "Analyzing the immediate influences on a planet's energy."
+      ],
+      "related_concepts": [
+        "Shatru"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "For the Sun placed in the 7th house, its Tkic Mitra includes Venus, Mercury, Saturn, Moon, and Jupiter."
+      ],
+      "important_observations": "Mars is the Tkic Shatru of the Sun.",
+      "common_mistakes": "Misidentifying Tkic Mitra based on incorrect house placements.",
+      "timestamp": "00:03:57"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Identifying strong and weak planets in a birth chart.",
+      "first_factors_examined": [
+        "Planetary positions",
+        "House placements"
+      ],
+      "relationships_considered": [
+        "Friendship and enmity among planets"
+      ],
+      "factor_combination_logic": "Combining house placements to determine friendships.",
+      "conclusion_derivation": "Identifying which planets are friends or enemies based on their placements.",
+      "interpretation_modifiers": "Consideration of exaltation and neutrality.",
+      "exceptions_to_check": "Neutral planets that appear in both lists.",
+      "timestamp": "00:00:17"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Nerik Mitra Identification",
+      "domain": "Planetary Relationships",
+      "description": "Identifying the Nerik Mitra of a planet based on its house placements.",
+      "conditions": [
+        "Planets in the 2nd, 4th, 5th, 8th, 9th, and 12th houses from the moon sign."
+      ],
+      "interpretation": "Planets in these houses are friends.",
+      "exceptions": [
+        "If a planet is both Mitra and Shatru, it is neutral."
+      ],
+      "dependencies": [
+        "Understanding of house placements."
+      ],
+      "timestamp": "00:01:14"
+    },
+    {
+      "rule_name": "Tkic Mitra Identification",
+      "domain": "Planetary Relationships",
+      "description": "Identifying the Tkic Mitra of a planet based on its house placements.",
+      "conditions": [
+        "Planets in the 2nd, 3rd, 4th, 10th, 11th, and 12th houses from the planet."
+      ],
+      "interpretation": "Planets in these houses are immediate friends.",
+      "exceptions": [],
+      "dependencies": [
+        "Understanding of house placements."
+      ],
+      "timestamp": "00:04:00"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Tkic Mitra of Sun",
+      "category": "planetary_combination",
+      "origin": "video_provided",
+      "inputs": "Sun placed in the 7th house.",
+      "analytical_steps": [
+        "Identify the houses from the 7th house.",
+        "Determine which planets are in the 2nd, 3rd, 4th, 10th, 11th, and 12th houses."
+      ],
+      "rules_applied": [
+        "Tkic Mitra Identification"
+      ],
+      "conclusion": "Venus, Mercury, Saturn, Moon, and Jupiter are Tkic Mitra of the Sun.",
+      "timestamp": "00:04:27"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "A celestial body that represents the self and vitality.",
+        "timestamp": "00:02:26"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Represents emotions and the mind.",
+        "timestamp": "00:02:26"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Represents energy and action.",
+        "timestamp": "00:02:26"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Represents wisdom and expansion.",
+        "timestamp": "00:02:26"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Represents love and relationships.",
+        "timestamp": "00:02:26"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Represents discipline and structure.",
+        "timestamp": "00:02:26"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Represents communication and intellect.",
+        "timestamp": "00:02:26"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "signifies",
+        "target_name": "Moon",
+        "conditions": [],
+        "timestamp": "00:02:26"
+      },
+      {
+        "source_name": "Sun",
+        "relationship_type": "signifies",
+        "target_name": "Mars",
+        "conditions": [],
+        "timestamp": "00:02:26"
+      },
+      {
+        "source_name": "Sun",
+        "relationship_type": "signifies",
+        "target_name": "Jupiter",
+        "conditions": [],
+        "timestamp": "00:02:26"
+      },
+      {
+        "source_name": "Venus",
+        "relationship_type": "signifies",
+        "target_name": "Sun",
+        "conditions": [],
+        "timestamp": "00:02:26"
+      },
+      {
+        "source_name": "Venus",
+        "relationship_type": "signifies",
+        "target_name": "Saturn",
+        "conditions": [],
+        "timestamp": "00:02:26"
+      },
+      {
+        "source_name": "Mercury",
+        "relationship_type": "signifies",
+        "target_name": "Sun",
+        "conditions": [],
+        "timestamp": "00:02:26"
+      },
+      {
+        "source_name": "Mercury",
+        "relationship_type": "signifies",
+        "target_name": "Venus",
+        "conditions": [],
+        "timestamp": "00:02:26"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

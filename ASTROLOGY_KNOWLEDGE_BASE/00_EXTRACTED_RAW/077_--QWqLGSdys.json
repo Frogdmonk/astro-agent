@@ -1,0 +1,126 @@
+{
+  "video_metadata": {
+    "sequence_number": 77,
+    "video_id": "--QWqLGSdys",
+    "title": "Mercury in Eighth House in Astrology/Vedic Astrology Classes - 76",
+    "url": "https://www.youtube.com/watch?v=--QWqLGSdys",
+    "duration_seconds": 265,
+    "duration_formatted": "00:04:25",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 6700,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 73,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Mercury in Eighth House",
+  "subtopics": [],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Eighth House",
+      "domain": "Vedic Astrology",
+      "definition": "The Eighth House of a birth chart is consulted for various aspects including long-term diseases, accidents, and secrets.",
+      "detailed_explanation": "The Eighth House is associated with age-long or incurable diseases, accidents, obstacles, sudden ups and downs in life, secrets, research, mystic sciences, inherited money or property, and unearned income. It also pertains to the family of a spouse and their savings.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [],
+      "astrological_significance": "The presence of Mercury in the Eighth House influences intelligence, communication, and analytical skills.",
+      "practical_applications": [],
+      "related_concepts": [],
+      "exceptions_and_limitations": "Mercury's presence in the Eighth House is not considered favorable for marriage.",
+      "instructor_examples": [],
+      "important_observations": "Individuals with Mercury in the Eighth House tend to critically analyze events and have a strong desire for knowledge.",
+      "common_mistakes": [],
+      "timestamp": "00:00:15"
+    },
+    {
+      "concept_name": "Mercury",
+      "domain": "Vedic Astrology",
+      "definition": "Mercury signifies speech, intelligence, mathematics, commerce, and communication.",
+      "detailed_explanation": "Mercury's presence in the Eighth House makes individuals intelligent, reliable, and curious. They possess good analytical skills and a tendency to examine everything critically. They are also inclined towards research and occult sciences.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [],
+      "astrological_significance": "Mercury in the Eighth House can lead to sudden gains and unearned money, such as inheritance.",
+      "practical_applications": [],
+      "related_concepts": [],
+      "exceptions_and_limitations": "If Mercury is debilitated or afflicted, it can lead to poor relationships with family and in-laws.",
+      "instructor_examples": [],
+      "important_observations": "Debilitated Mercury can result in foul speech and strained relationships.",
+      "common_mistakes": [],
+      "timestamp": "00:00:56"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Eighth House characteristics and Mercury's influence.",
+      "first_factors_examined": [
+        "Eighth House significations",
+        "Mercury's attributes"
+      ],
+      "relationships_considered": [
+        "Mercury's impact on the Eighth House",
+        "Eighth House's influence on marriage"
+      ],
+      "factor_combination_logic": "Combining the traits of Mercury with the significations of the Eighth House.",
+      "conclusion_derivation": "Understanding how Mercury's placement affects various life aspects, especially in relation to marriage and family.",
+      "interpretation_modifiers": [
+        "Debilitation of Mercury"
+      ],
+      "exceptions_to_check": [
+        "Debilitated Mercury's effects on relationships"
+      ],
+      "timestamp": "00:00:15"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Mercury's Influence in Eighth House",
+      "domain": "Vedic Astrology",
+      "description": "Mercury's placement in the Eighth House affects intelligence, communication, and relationships.",
+      "conditions": [
+        "Mercury is in the Eighth House"
+      ],
+      "interpretation": "Individuals may inherit wealth but may struggle with marital relationships.",
+      "exceptions": [
+        "Debilitated Mercury leads to poor communication and relationships."
+      ],
+      "dependencies": [],
+      "timestamp": "00:00:56"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Eighth House",
+        "category": "House",
+        "description": "House associated with secrets, inheritance, and sudden changes.",
+        "timestamp": "00:00:15"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Planet signifying intelligence, communication, and analytical skills.",
+        "timestamp": "00:00:56"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Mercury",
+        "relationship_type": "modifies",
+        "target_name": "Eighth House",
+        "conditions": [
+          "Mercury is present in the Eighth House"
+        ],
+        "timestamp": "00:00:56"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

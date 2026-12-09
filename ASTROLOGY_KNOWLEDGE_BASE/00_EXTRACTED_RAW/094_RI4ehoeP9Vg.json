@@ -1,0 +1,161 @@
+{
+  "video_metadata": {
+    "sequence_number": 94,
+    "video_id": "RI4ehoeP9Vg",
+    "title": "Sun in 10th House in Astrology Sun in tenth house in a Birth Chart, Vedic Astrology Classes - 93",
+    "url": "https://www.youtube.com/watch?v=RI4ehoeP9Vg",
+    "duration_seconds": 354,
+    "duration_formatted": "00:05:54",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 8600,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 78,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Sun in 10th House in Vedic Astrology",
+  "subtopics": [
+    "10th House Significance",
+    "Sun's Role in Astrology",
+    "Professional Life Implications"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of the 10th house",
+    "Role of the Sun in astrology"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Career Analysis",
+    "Family Dynamics"
+  ],
+  "concepts": [
+    {
+      "concept_name": "10th House (Karma Bhava)",
+      "domain": "Vedic Astrology",
+      "definition": "The 10th house in a birth chart represents career, profession, and public life.",
+      "detailed_explanation": "The 10th house is associated with one's profession, government jobs, business, fame, respect, and the role of the father in shaping the professional life of the individual.",
+      "fundamental_principles": [
+        "Represents career and public image",
+        "Indicates professional achievements and authority"
+      ],
+      "rules_and_conditions": [
+        "Influences from benefic planets can enhance outcomes related to the 10th house."
+      ],
+      "astrological_significance": "The 10th house is crucial for understanding a person's career trajectory and public standing.",
+      "practical_applications": [
+        "Career counseling based on the 10th house placement",
+        "Identifying potential for leadership roles"
+      ],
+      "related_concepts": [
+        "Father's influence on career",
+        "Professional achievements"
+      ],
+      "exceptions_and_limitations": "If negatively influenced, the outcomes may not be favorable.",
+      "instructor_examples": [],
+      "important_observations": "The 10th house also reflects the individual's relationship with authority figures.",
+      "common_mistakes": "Overlooking the father's role in career development.",
+      "timestamp": "00:00:12"
+    },
+    {
+      "concept_name": "Sun in 10th House",
+      "domain": "Vedic Astrology",
+      "definition": "When the Sun is placed in the 10th house, it signifies a strong position in one's career.",
+      "detailed_explanation": "Individuals with the Sun in the 10th house are likely to be intelligent, professionally successful, and may hold high positions in government or organizations. They earn respect and fame in their professions.",
+      "fundamental_principles": [
+        "Sun represents authority and leadership",
+        "Strong ego and desire for control"
+      ],
+      "rules_and_conditions": [
+        "Individuals dislike being controlled by others at work.",
+        "They may experience promotions due to their strong position."
+      ],
+      "astrological_significance": "The Sun's placement indicates a person's ability to shine in their career and gain recognition.",
+      "practical_applications": [
+        "Career guidance for individuals with Sun in 10th house",
+        "Understanding family dynamics related to authority"
+      ],
+      "related_concepts": [
+        "Authority",
+        "Leadership",
+        "Father's influence"
+      ],
+      "exceptions_and_limitations": "If the Sun is negatively influenced, it may lead to conflicts with authority figures.",
+      "instructor_examples": [],
+      "important_observations": "These individuals may become frustrated if family members do not accept their authority.",
+      "common_mistakes": "Failing to manage ego can lead to conflicts.",
+      "timestamp": "00:01:19"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Discussion of the 10th house and its significance in Vedic Astrology.",
+      "first_factors_examined": [
+        "Role of the Sun in the 10th house",
+        "Influence of the father"
+      ],
+      "relationships_considered": [
+        "Connection between the Sun's placement and professional success",
+        "Impact of family dynamics on career"
+      ],
+      "factor_combination_logic": "Combining the influence of the Sun with the characteristics of the 10th house.",
+      "conclusion_derivation": "Individuals with Sun in the 10th house are likely to achieve success and recognition in their careers.",
+      "interpretation_modifiers": [
+        "Influence of benefic planets can enhance outcomes."
+      ],
+      "exceptions_to_check": [
+        "Negative influences on the Sun's placement."
+      ],
+      "timestamp": "00:00:12"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Sun's Authority in 10th House",
+      "domain": "Vedic Astrology",
+      "description": "The Sun in the 10th house signifies strong authority and leadership qualities.",
+      "conditions": [
+        "Sun is in a strong position",
+        "Influenced by benefic planets"
+      ],
+      "interpretation": "Individuals are likely to excel in their careers and gain respect.",
+      "exceptions": [
+        "Negative influences may lead to conflicts."
+      ],
+      "dependencies": [
+        "Placement of the Sun",
+        "Influence of other planets"
+      ],
+      "timestamp": "00:01:19"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "10th House",
+        "category": "House",
+        "description": "Represents career, profession, and public life.",
+        "timestamp": "00:00:12"
+      },
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents authority, leadership, and ego.",
+        "timestamp": "00:01:19"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "placed_in",
+        "target_name": "10th House",
+        "conditions": [],
+        "timestamp": "00:01:19"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

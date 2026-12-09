@@ -1,0 +1,77 @@
+[
+  {
+    "rule_id": "MARRIA-001",
+    "rule_name": "Well-Placed Venus",
+    "domain": "Marriage and Partnerships",
+    "description": "A well-placed Venus in the seventh house yields positive results in marriage and business partnerships.",
+    "conditions": [
+      "Venus must not be afflicted."
+    ],
+    "interpretation": "Indicates a fulfilling married life and successful partnerships.",
+    "exceptions": [
+      "Afflicted or debilitated Venus leads to negative outcomes."
+    ],
+    "dependencies": [
+      "The overall condition of Venus in the birth chart."
+    ],
+    "source": {
+      "sequence_number": 70,
+      "video_id": "GliChnTQMtA",
+      "video_title": "Vedic Astrology Classes - 69",
+      "video_url": "https://www.youtube.com/watch?v=GliChnTQMtA",
+      "timestamp": "00:04:16"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "MARRIA-003",
+    "rule_name": "Rahu's Influence on Marriage",
+    "domain": "Marriage and Partnerships",
+    "description": "Rahu in the seventh house can lead to dissatisfaction and potential separation.",
+    "conditions": [
+      "Presence of Rahu in the seventh house."
+    ],
+    "interpretation": "Individuals may experience tension and criticism in their marital relationships.",
+    "exceptions": [
+      "Individual experiences may vary; not all will face divorce."
+    ],
+    "dependencies": [
+      "Understanding of Rahu's characteristics."
+    ],
+    "source": {
+      "sequence_number": 72,
+      "video_id": "2UL_hEqzPdg",
+      "video_title": "Vedic Astrology Classes - 71",
+      "video_url": "https://www.youtube.com/watch?v=2UL_hEqzPdg",
+      "timestamp": "00:00:52"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "MARRIA-004",
+    "rule_name": "Ketu's Influence on Marriage",
+    "domain": "Marriage and Partnerships",
+    "description": "Ketu in the seventh house signifies high expectations and potential detachment.",
+    "conditions": [
+      "Presence of Ketu in the seventh house."
+    ],
+    "interpretation": "Individuals may struggle with connection and experience criticism in their relationships.",
+    "exceptions": [
+      "Individual experiences may vary; not all will face divorce."
+    ],
+    "dependencies": [
+      "Understanding of Ketu's characteristics."
+    ],
+    "source": {
+      "sequence_number": 72,
+      "video_id": "2UL_hEqzPdg",
+      "video_title": "Vedic Astrology Classes - 71",
+      "video_url": "https://www.youtube.com/watch?v=2UL_hEqzPdg",
+      "timestamp": "00:02:41"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

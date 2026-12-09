@@ -1,0 +1,161 @@
+{
+  "video_metadata": {
+    "sequence_number": 47,
+    "video_id": "DobDPchUcI4",
+    "title": "Vedic Astrology Classes - 46",
+    "url": "https://www.youtube.com/watch?v=DobDPchUcI4",
+    "duration_seconds": 228,
+    "duration_formatted": "00:03:48",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 12000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 57,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Third House in Vedic Astrology",
+  "subtopics": [
+    "Significance of the Third House",
+    "Effects of Rahu in the Third House",
+    "Effects of Ketu in the Third House"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Third House",
+      "domain": "Vedic Astrology",
+      "definition": "The third house represents siblings, neighbors, close relatives, journeys, courage, determination, hard work, communication, and various skills.",
+      "detailed_explanation": "The third house is associated with physical strength, support, assistance, and all forms of communication including written and verbal. It also encompasses artistic talents, sports, journalism, media, sales, and marketing.",
+      "fundamental_principles": [
+        "Represents communication and skills",
+        "Indicates relationships with siblings and neighbors",
+        "Associated with courage and determination"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The third house is crucial for understanding one's communication abilities and relationships with close relatives.",
+      "practical_applications": [
+        "Analyzing communication skills",
+        "Understanding relationships with siblings",
+        "Evaluating career paths in media and sales"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:15"
+    },
+    {
+      "concept_name": "Rahu in Third House",
+      "domain": "Vedic Astrology",
+      "definition": "Rahu in the third house indicates bravery, courage, and the ability to achieve beyond one's capacity.",
+      "detailed_explanation": "Individuals with Rahu in the third house are often confident, possess good communication skills, and can excel in writing, sales, or business. However, they may struggle with relationships and can be influenced by illusions.",
+      "fundamental_principles": [
+        "Represents intelligence and communication skills",
+        "Indicates potential for success in business and sales"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Rahu enhances the individual's ability to convince others and achieve success, but may also lead to difficulties in personal relationships.",
+      "practical_applications": [
+        "Career guidance in sales and communication fields",
+        "Understanding personal challenges in relationships"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:12"
+    },
+    {
+      "concept_name": "Ketu in Third House",
+      "domain": "Vedic Astrology",
+      "definition": "Ketu in the third house signifies intelligence, courage, and a tendency towards argumentativeness.",
+      "detailed_explanation": "Individuals with Ketu in the third house may lead a secluded life, have restricted communication with others, and possess a strong inclination towards spirituality and motivational speaking.",
+      "fundamental_principles": [
+        "Indicates a preference for solitude and spiritual pursuits",
+        "Can lead to difficulties in teamwork and communication"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Ketu enhances spiritual inclinations and the ability to defeat enemies but may limit social interactions.",
+      "practical_applications": [
+        "Exploring spiritual career paths",
+        "Understanding personal communication challenges"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:34"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Discussion of the third house and its significance in Vedic Astrology.",
+      "first_factors_examined": [
+        "General characteristics of the third house",
+        "Influence of Rahu and Ketu"
+      ],
+      "relationships_considered": [
+        "Impact of planetary placements on communication and relationships"
+      ],
+      "factor_combination_logic": "Analyzing how different planetary influences modify the characteristics of the third house.",
+      "conclusion_derivation": "Understanding the implications of Rahu and Ketu in the third house for personal and professional life.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:15"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Third House",
+        "category": "House",
+        "description": "Represents siblings, communication, courage, and various skills.",
+        "timestamp": "00:00:15"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Represents intelligence, illusion, and the ability to achieve beyond capacity.",
+        "timestamp": "00:01:12"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "Represents intelligence, spirituality, and a tendency towards solitude.",
+        "timestamp": "00:02:34"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Rahu",
+        "relationship_type": "modifies",
+        "target_name": "Third House",
+        "conditions": [
+          "Enhances communication skills and confidence"
+        ],
+        "timestamp": "00:01:12"
+      },
+      {
+        "source_name": "Ketu",
+        "relationship_type": "modifies",
+        "target_name": "Third House",
+        "conditions": [
+          "Indicates spiritual inclination and restricted communication"
+        ],
+        "timestamp": "00:02:34"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

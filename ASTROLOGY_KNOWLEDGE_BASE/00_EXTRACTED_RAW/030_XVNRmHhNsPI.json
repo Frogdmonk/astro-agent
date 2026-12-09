@@ -1,0 +1,273 @@
+{
+  "video_metadata": {
+    "sequence_number": 30,
+    "video_id": "XVNRmHhNsPI",
+    "title": "Vedic Astrology Classes - 30",
+    "url": "https://www.youtube.com/watch?v=XVNRmHhNsPI",
+    "duration_seconds": 373,
+    "duration_formatted": "00:06:13",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 41000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 105,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Retrograde Planets in Vedic Astrology",
+  "subtopics": [
+    "Definition of Retrograde Planets",
+    "Behavior of Retrograde Planets",
+    "Effects of Retrograde Planets in Horoscopes"
+  ],
+  "prerequisite_concepts": [
+    "Basic understanding of planetary motion",
+    "Knowledge of birth charts"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Medical Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Retrograde Motion (Vakri Giti)",
+      "domain": "Vedic Astrology",
+      "definition": "The backward motion of planets as observed from Earth.",
+      "detailed_explanation": "Planets are considered retrograde when they appear to move backward in their orbit, which occurs when they reach a certain distance from the Sun.",
+      "fundamental_principles": [
+        "Planets follow a natural path known as Margi.",
+        "Rahu and Ketu are always retrograde."
+      ],
+      "rules_and_conditions": [
+        "Mercury is retrograde if it is 15° or more from the Sun.",
+        "Venus is retrograde if it is 27° or more from the Sun.",
+        "Mars, Jupiter, and Saturn are retrograde if positioned between 120° to 270° from the Sun."
+      ],
+      "astrological_significance": "Retrograde planets can enhance or diminish the effects of the planets based on their benefic or malefic nature.",
+      "practical_applications": [
+        "Analyzing birth charts for retrograde planets to determine their influence."
+      ],
+      "related_concepts": [
+        "Margi",
+        "Benefic and Malefic Planets"
+      ],
+      "exceptions_and_limitations": "Sun and Moon are never retrograde.",
+      "instructor_examples": [
+        "If the Sun is in the fourth house, Mercury can be in the third, fourth, or fifth house."
+      ],
+      "important_observations": "Benefic retrograde planets become more benefic, while malefic retrograde planets become more malefic.",
+      "common_mistakes": "Assuming all planets can be retrograde without considering their specific conditions.",
+      "timestamp": "00:00:14"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the concept of retrograde planets.",
+      "first_factors_examined": [
+        "Distance of planets from the Sun",
+        "Position of planets in the horoscope"
+      ],
+      "relationships_considered": [
+        "Distance between planets and the Sun",
+        "Benefic vs. malefic nature of planets"
+      ],
+      "factor_combination_logic": "Combining the distance of planets from the Sun with their positions in the horoscope.",
+      "conclusion_derivation": "Determining if a planet is retrograde based on its distance from the Sun.",
+      "interpretation_modifiers": "The nature of the planet (benefic or malefic) modifies its effects when retrograde.",
+      "exceptions_to_check": "Sun and Moon cannot be retrograde.",
+      "timestamp": "00:00:14"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Retrograde Condition for Mercury",
+      "domain": "Vedic Astrology",
+      "description": "Mercury is considered retrograde based on its distance from the Sun.",
+      "conditions": [
+        "Mercury is retrograde if it is 15° or more from the Sun."
+      ],
+      "interpretation": "When retrograde, Mercury's influence is intensified.",
+      "exceptions": [],
+      "dependencies": [],
+      "timestamp": "00:02:46"
+    },
+    {
+      "rule_name": "Retrograde Condition for Venus",
+      "domain": "Vedic Astrology",
+      "description": "Venus is considered retrograde based on its distance from the Sun.",
+      "conditions": [
+        "Venus is retrograde if it is 27° or more from the Sun."
+      ],
+      "interpretation": "When retrograde, Venus's influence is intensified.",
+      "exceptions": [],
+      "dependencies": [],
+      "timestamp": "00:03:57"
+    },
+    {
+      "rule_name": "Retrograde Condition for Mars, Jupiter, and Saturn",
+      "domain": "Vedic Astrology",
+      "description": "Mars, Jupiter, and Saturn are considered retrograde based on their position relative to the Sun.",
+      "conditions": [
+        "Mars is retrograde if positioned between 120° to 270° from the Sun.",
+        "Jupiter is retrograde if positioned between 120° or more and 270° or less.",
+        "Saturn follows the same condition as Jupiter."
+      ],
+      "interpretation": "When retrograde, their influences are intensified.",
+      "exceptions": [],
+      "dependencies": [],
+      "timestamp": "00:04:06"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Mercury's Position Relative to the Sun",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Sun in the fourth house.",
+      "analytical_steps": [
+        "Check the position of Mercury in relation to the Sun."
+      ],
+      "rules_applied": [
+        "Retrograde Condition for Mercury"
+      ],
+      "conclusion": "Mercury can be in the third, fourth, or fifth house based on its distance from the Sun.",
+      "timestamp": "00:02:27"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "A planet that can be retrograde based on its distance from the Sun.",
+        "timestamp": "00:02:46"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "A planet that can be retrograde based on its distance from the Sun.",
+        "timestamp": "00:03:57"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "A planet that can be retrograde based on its position relative to the Sun.",
+        "timestamp": "00:04:06"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "A planet that can be retrograde based on its position relative to the Sun.",
+        "timestamp": "00:04:06"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "A planet that can be retrograde based on its position relative to the Sun.",
+        "timestamp": "00:04:06"
+      },
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "The Sun is never retrograde.",
+        "timestamp": "00:05:00"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "The Moon is never retrograde.",
+        "timestamp": "00:05:00"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Rahu is always retrograde.",
+        "timestamp": "00:05:07"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "Ketu is always retrograde.",
+        "timestamp": "00:05:07"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Mercury",
+        "relationship_type": "depends_on",
+        "target_name": "Sun",
+        "conditions": [
+          "Mercury is retrograde if it is 15° or more from the Sun."
+        ],
+        "timestamp": "00:02:46"
+      },
+      {
+        "source_name": "Venus",
+        "relationship_type": "depends_on",
+        "target_name": "Sun",
+        "conditions": [
+          "Venus is retrograde if it is 27° or more from the Sun."
+        ],
+        "timestamp": "00:03:57"
+      },
+      {
+        "source_name": "Mars",
+        "relationship_type": "depends_on",
+        "target_name": "Sun",
+        "conditions": [
+          "Mars is retrograde if positioned between 120° to 270° from the Sun."
+        ],
+        "timestamp": "00:04:06"
+      },
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "depends_on",
+        "target_name": "Sun",
+        "conditions": [
+          "Jupiter is retrograde if positioned between 120° or more and 270° or less."
+        ],
+        "timestamp": "00:04:06"
+      },
+      {
+        "source_name": "Saturn",
+        "relationship_type": "depends_on",
+        "target_name": "Sun",
+        "conditions": [
+          "Saturn is retrograde if positioned between 120° or more and 270° or less."
+        ],
+        "timestamp": "00:04:06"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Retrograde Motion",
+      "original_script_or_sanskrit": "Vakri Giti",
+      "definition": "The apparent backward motion of planets as observed from Earth.",
+      "abbreviation": "RM",
+      "timestamp": "00:01:28"
+    },
+    {
+      "term": "Margi",
+      "original_script_or_sanskrit": "मार्गी",
+      "definition": "The natural path followed by planets.",
+      "abbreviation": "M",
+      "timestamp": "00:01:06"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Retrograde Planets",
+      "statement": "Sun and Moon are never retrograde.",
+      "condition_or_context": "This is a fundamental rule in Vedic astrology.",
+      "timestamp": "00:05:00"
+    },
+    {
+      "topic": "Retrograde Planets",
+      "statement": "Rahu and Ketu are always retrograde.",
+      "condition_or_context": "This is a fundamental rule in Vedic astrology.",
+      "timestamp": "00:05:07"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "video_metadata": {
+    "sequence_number": 135,
+    "video_id": "kQk9Vlgcvvc",
+    "title": "Rahu in Lagna(I House) #horoscope",
+    "url": "https://www.youtube.com/watch?v=kQk9Vlgcvvc",
+    "duration_seconds": 67,
+    "duration_formatted": "00:01:07",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 307,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 22,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Rahu in Lagna (I House)",
+  "subtopics": [],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Rahu",
+      "domain": "Vedic Astrology",
+      "definition": "Rahu stands for intuition, high ambitions, illusion, sudden happenings, and uncertainty.",
+      "detailed_explanation": "Rahu enhances the qualities of the house it occupies. Its placement in Lagna can greatly magnify self-expression, ambition, and confidence.",
+      "fundamental_principles": [
+        "Rahu enhances qualities of the house it occupies.",
+        "Rahu in Lagna magnifies self-expression and confidence."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Individuals with Rahu in Lagna have a magnetic personality that naturally draws attention.",
+      "practical_applications": [
+        "Understanding the impact of Rahu in personal charts.",
+        "Recognizing the magnetic presence of individuals with this placement."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": "Some individuals may use their charisma wisely, while others may have hidden motives.",
+      "instructor_examples": [],
+      "important_observations": "People with Rahu in Lagna are confident, diplomatic, articulate, and know how to present themselves in a captivating manner.",
+      "common_mistakes": "Overlooking the dual nature of Rahu, which can lead to both positive and negative traits.",
+      "timestamp": "00:00:01"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Placement of Rahu in Lagna.",
+      "first_factors_examined": [
+        "Qualities of Rahu",
+        "Impact on self-expression and confidence"
+      ],
+      "relationships_considered": [
+        "Rahu's influence on personality traits"
+      ],
+      "factor_combination_logic": "Combining the qualities of Rahu with the characteristics of Lagna.",
+      "conclusion_derivation": "Individuals with Rahu in Lagna exhibit enhanced self-expression and magnetic personalities.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [
+        "Individuals using charisma wisely versus those with hidden motives."
+      ],
+      "timestamp": "00:00:01"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Represents intuition, high ambitions, illusion, sudden happenings, and uncertainty.",
+        "timestamp": "00:00:01"
+      },
+      {
+        "name": "Lagna",
+        "category": "House",
+        "description": "The first house in Vedic astrology, representing self and personality.",
+        "timestamp": "00:00:01"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Rahu",
+        "relationship_type": "modifies",
+        "target_name": "Lagna",
+        "conditions": [
+          "Rahu enhances qualities of the house it occupies."
+        ],
+        "timestamp": "00:00:01"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

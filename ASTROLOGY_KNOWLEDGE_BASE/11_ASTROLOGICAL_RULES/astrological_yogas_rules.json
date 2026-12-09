@@ -1,0 +1,80 @@
+[
+  {
+    "rule_id": "ASTROL-009",
+    "rule_name": "Formation of Harsha Vipreet Rajyoga",
+    "domain": "Astrological Yogas",
+    "description": "Harsha Vipreet Rajyoga is formed under specific conditions related to the sixth house lord.",
+    "conditions": [
+      "Sixth lord must be in the eighth or twelfth house",
+      "Must be afflicted by malefic planets"
+    ],
+    "interpretation": "This yoga leads to overcoming hardships and achieving success.",
+    "exceptions": [
+      "If the sixth lord is in the sixth house, the yoga is not formed."
+    ],
+    "dependencies": [
+      "Presence of malefic planets"
+    ],
+    "source": {
+      "sequence_number": 131,
+      "video_id": "JQPscBu7Ucg",
+      "video_title": "Harsha, Saral, Vimal-Vipreet Rajyoga in horoscope,Vedic Astrology Classes -130#astrology #horoscope",
+      "video_url": "https://www.youtube.com/watch?v=JQPscBu7Ucg",
+      "timestamp": "00:01:06"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-010",
+    "rule_name": "Formation of Saral Vipreet Rajyoga",
+    "domain": "Astrological Yogas",
+    "description": "Saral Vipreet Rajyoga is formed when the eighth house lord is afflicted in the sixth or twelfth house.",
+    "conditions": [
+      "Eighth lord must be in the sixth or twelfth house",
+      "Must be afflicted"
+    ],
+    "interpretation": "This yoga leads to a reduction in troubles.",
+    "exceptions": [
+      "If the eighth lord is in the eighth house, the yoga is not formed."
+    ],
+    "dependencies": [
+      "Affliction of the eighth lord"
+    ],
+    "source": {
+      "sequence_number": 131,
+      "video_id": "JQPscBu7Ucg",
+      "video_title": "Harsha, Saral, Vimal-Vipreet Rajyoga in horoscope,Vedic Astrology Classes -130#astrology #horoscope",
+      "video_url": "https://www.youtube.com/watch?v=JQPscBu7Ucg",
+      "timestamp": "00:05:35"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-011",
+    "rule_name": "Formation of Vimal Vipreet Rajyoga",
+    "domain": "Astrological Yogas",
+    "description": "Vimal Vipreet Rajyoga is formed when the twelfth house lord is afflicted in the sixth or eighth house.",
+    "conditions": [
+      "Twelfth lord must be in the sixth or eighth house",
+      "Must be afflicted"
+    ],
+    "interpretation": "This yoga protects from losses and brings financial gains.",
+    "exceptions": [
+      "If the twelfth lord is in the twelfth house, the yoga is not formed."
+    ],
+    "dependencies": [
+      "Affliction of the twelfth lord"
+    ],
+    "source": {
+      "sequence_number": 131,
+      "video_id": "JQPscBu7Ucg",
+      "video_title": "Harsha, Saral, Vimal-Vipreet Rajyoga in horoscope,Vedic Astrology Classes -130#astrology #horoscope",
+      "video_url": "https://www.youtube.com/watch?v=JQPscBu7Ucg",
+      "timestamp": "00:09:31"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

@@ -1,0 +1,2440 @@
+{
+ "playlist_id": "PLhW2FBQMfxKBRvThR7xqe3mwY7ZNU0Iki",
+ "playlist_title": "Astrology Classes",
+ "snapshot_utc": "2026-12-07T14:56:56+00:00",
+ "discovery_tool": "yt-dlp --flat-playlist",
+ "transcript_probe_tool": "youtube-transcript-api 1.2.6 (list only, no fetch)",
+ "videos": [
+  {
+   "playlist_position": 1,
+   "video_id": "kY0mU8ycYIU",
+   "title": "Vedic Astrology Classes - 1",
+   "duration_seconds": 525,
+   "url": "https://www.youtube.com/watch?v=kY0mU8ycYIU",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 2,
+   "video_id": "v903QcfeKgo",
+   "title": "Vedic Astrology Classes - 2",
+   "duration_seconds": 397,
+   "url": "https://www.youtube.com/watch?v=v903QcfeKgo",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 3,
+   "video_id": "C7USR_Tdaa4",
+   "title": "Vedic Astrology Classes - 3",
+   "duration_seconds": 437,
+   "url": "https://www.youtube.com/watch?v=C7USR_Tdaa4",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 4,
+   "video_id": "8Ehj81bqKdM",
+   "title": "Vedic Astrology Classes - 4",
+   "duration_seconds": 241,
+   "url": "https://www.youtube.com/watch?v=8Ehj81bqKdM",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 5,
+   "video_id": "zNZUAxjnNnY",
+   "title": "Vedic Astrology Classes - 5",
+   "duration_seconds": 238,
+   "url": "https://www.youtube.com/watch?v=zNZUAxjnNnY",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 6,
+   "video_id": "vNrL3bugOnw",
+   "title": "Vedic Astrology Classes -  6",
+   "duration_seconds": 225,
+   "url": "https://www.youtube.com/watch?v=vNrL3bugOnw",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 7,
+   "video_id": "36RT3IlLqlk",
+   "title": "Planets and Humans - Vedic Astrology Classes - 7",
+   "duration_seconds": 185,
+   "url": "https://www.youtube.com/watch?v=36RT3IlLqlk",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 8,
+   "video_id": "StOMlKOr8_k",
+   "title": "Vedic Astrology Classes - 8",
+   "duration_seconds": 364,
+   "url": "https://www.youtube.com/watch?v=StOMlKOr8_k",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 9,
+   "video_id": "pNoYXy-xgos",
+   "title": "Vedic Astrology Classes - 9",
+   "duration_seconds": 428,
+   "url": "https://www.youtube.com/watch?v=pNoYXy-xgos",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 10,
+   "video_id": "mgUcaWkmLEo",
+   "title": "Vedic Astrology Classes - 10",
+   "duration_seconds": 458,
+   "url": "https://www.youtube.com/watch?v=mgUcaWkmLEo",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 11,
+   "video_id": "7vhdfTuhAVA",
+   "title": "Vedic Astrology Classes - 11",
+   "duration_seconds": 271,
+   "url": "https://www.youtube.com/watch?v=7vhdfTuhAVA",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "de",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 12,
+   "video_id": "uggSf0K4LVc",
+   "title": "Vedic Astrology Classes  - 12",
+   "duration_seconds": 336,
+   "url": "https://www.youtube.com/watch?v=uggSf0K4LVc",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 13,
+   "video_id": "fvugtaTahbk",
+   "title": "Vedic Astrology Classes - 13",
+   "duration_seconds": 751,
+   "url": "https://www.youtube.com/watch?v=fvugtaTahbk",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 14,
+   "video_id": "SMnlUT0AZYk",
+   "title": "Vedic Astrology Classes - 14",
+   "duration_seconds": 331,
+   "url": "https://www.youtube.com/watch?v=SMnlUT0AZYk",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 15,
+   "video_id": "bhhzWug83gA",
+   "title": "Vedic Astrology Classes - 15",
+   "duration_seconds": 306,
+   "url": "https://www.youtube.com/watch?v=bhhzWug83gA",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 16,
+   "video_id": "KW9stZySe_w",
+   "title": "Vedic Astrology Classes - 16",
+   "duration_seconds": 291,
+   "url": "https://www.youtube.com/watch?v=KW9stZySe_w",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 17,
+   "video_id": "pv0YxVrV27U",
+   "title": "Vedic Astrology Classes - 17",
+   "duration_seconds": 251,
+   "url": "https://www.youtube.com/watch?v=pv0YxVrV27U",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 18,
+   "video_id": "jRl4RmREWos",
+   "title": "Vedic Astrology Classes - 18",
+   "duration_seconds": 283,
+   "url": "https://www.youtube.com/watch?v=jRl4RmREWos",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 19,
+   "video_id": "OLeDR3eCdF4",
+   "title": "Vedic Astrology Classes - 19",
+   "duration_seconds": 409,
+   "url": "https://www.youtube.com/watch?v=OLeDR3eCdF4",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 20,
+   "video_id": "mAENo-PXk5Q",
+   "title": "Vedic Astrology Classes - 20",
+   "duration_seconds": 355,
+   "url": "https://www.youtube.com/watch?v=mAENo-PXk5Q",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 21,
+   "video_id": "XxRgNYFR82w",
+   "title": "Vedic Astrology Classes - 21",
+   "duration_seconds": 232,
+   "url": "https://www.youtube.com/watch?v=XxRgNYFR82w",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 22,
+   "video_id": "SHmlLfohc_I",
+   "title": "Vedic Astrology Classes - 22",
+   "duration_seconds": 352,
+   "url": "https://www.youtube.com/watch?v=SHmlLfohc_I",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 23,
+   "video_id": "Z1ODswO3G_A",
+   "title": "Vedic Astrology Classes - 23",
+   "duration_seconds": 256,
+   "url": "https://www.youtube.com/watch?v=Z1ODswO3G_A",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 24,
+   "video_id": "PpNO8jAxnTw",
+   "title": "Vedic Astrology Classes - 24",
+   "duration_seconds": 409,
+   "url": "https://www.youtube.com/watch?v=PpNO8jAxnTw",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 25,
+   "video_id": "R0jXfm3dpwI",
+   "title": "Vedic Astrology Classes - 25",
+   "duration_seconds": 404,
+   "url": "https://www.youtube.com/watch?v=R0jXfm3dpwI",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 26,
+   "video_id": "gk5GTZ2O0L8",
+   "title": "Vedic Astrology Classes - 26",
+   "duration_seconds": 315,
+   "url": "https://www.youtube.com/watch?v=gk5GTZ2O0L8",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 27,
+   "video_id": "6S14DCj1b78",
+   "title": "Vedic Astrology Classes - 27",
+   "duration_seconds": 481,
+   "url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 28,
+   "video_id": "jEd06DjsIIs",
+   "title": "Vedic Astrology Classes - 28",
+   "duration_seconds": 382,
+   "url": "https://www.youtube.com/watch?v=jEd06DjsIIs",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 29,
+   "video_id": "d-RedDHVuTQ",
+   "title": "Vedic Astrology Classes - 29",
+   "duration_seconds": 355,
+   "url": "https://www.youtube.com/watch?v=d-RedDHVuTQ",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 30,
+   "video_id": "XVNRmHhNsPI",
+   "title": "Vedic Astrology Classes - 30",
+   "duration_seconds": 373,
+   "url": "https://www.youtube.com/watch?v=XVNRmHhNsPI",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 31,
+   "video_id": "A6z6D4UMtcs",
+   "title": "Vedic Astrology Classes - 31",
+   "duration_seconds": 353,
+   "url": "https://www.youtube.com/watch?v=A6z6D4UMtcs",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 32,
+   "video_id": "cAaR2WJfZPc",
+   "title": "Vedic Astrology Classes - 32",
+   "duration_seconds": 526,
+   "url": "https://www.youtube.com/watch?v=cAaR2WJfZPc",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 33,
+   "video_id": "EXa5fgvS3sA",
+   "title": "Vedic Astrology Classes - 33",
+   "duration_seconds": 444,
+   "url": "https://www.youtube.com/watch?v=EXa5fgvS3sA",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 34,
+   "video_id": "bKIAAB6DnKA",
+   "title": "Vedic Astrology Classes - 34 First House of a birth chart",
+   "duration_seconds": 445,
+   "url": "https://www.youtube.com/watch?v=bKIAAB6DnKA",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 35,
+   "video_id": "N1sQGCPJiBA",
+   "title": "Vedic Astrology Classes - 35 Sun in First House of a birth chart",
+   "duration_seconds": 506,
+   "url": "https://www.youtube.com/watch?v=N1sQGCPJiBA",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 36,
+   "video_id": "A8w6ZPTwY_s",
+   "title": "Vedic Astrology Classes - 36",
+   "duration_seconds": 300,
+   "url": "https://www.youtube.com/watch?v=A8w6ZPTwY_s",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 37,
+   "video_id": "7QnQEq_J5N0",
+   "title": "Vedic Astrology Classes - 37",
+   "duration_seconds": 407,
+   "url": "https://www.youtube.com/watch?v=7QnQEq_J5N0",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 38,
+   "video_id": "DRTntqD0wgA",
+   "title": "Second House in Astrology Vedic Astrology Classes - 38",
+   "duration_seconds": 243,
+   "url": "https://www.youtube.com/watch?v=DRTntqD0wgA",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 39,
+   "video_id": "65KeJNpSsvI",
+   "title": "Vedic Astrology Classes - 39",
+   "duration_seconds": 407,
+   "url": "https://www.youtube.com/watch?v=65KeJNpSsvI",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 40,
+   "video_id": "osD5LHPvth0",
+   "title": "Vedic Astrology Classes - 40",
+   "duration_seconds": 253,
+   "url": "https://www.youtube.com/watch?v=osD5LHPvth0",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 41,
+   "video_id": "bPnXGi2AggM",
+   "title": "Vedic Astrology Classes - 41",
+   "duration_seconds": 216,
+   "url": "https://www.youtube.com/watch?v=bPnXGi2AggM",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 42,
+   "video_id": "TdwdlB2n2fs",
+   "title": "Vedic Astrology Classes - 42",
+   "duration_seconds": 240,
+   "url": "https://www.youtube.com/watch?v=TdwdlB2n2fs",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 43,
+   "video_id": "EjJwno-BxRQ",
+   "title": "Learn Astrology",
+   "duration_seconds": 23,
+   "url": "https://www.youtube.com/watch?v=EjJwno-BxRQ",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 44,
+   "video_id": "8yR4jVMu57c",
+   "title": "Vedic Astrology Classes - 43",
+   "duration_seconds": 345,
+   "url": "https://www.youtube.com/watch?v=8yR4jVMu57c",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 45,
+   "video_id": "QdQr5o3D-kk",
+   "title": "Vedic Astrology Classes - 44",
+   "duration_seconds": 414,
+   "url": "https://www.youtube.com/watch?v=QdQr5o3D-kk",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 46,
+   "video_id": "Xl1vV9LUR0g",
+   "title": "Vedic Astrology Classes - 45",
+   "duration_seconds": 312,
+   "url": "https://www.youtube.com/watch?v=Xl1vV9LUR0g",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 47,
+   "video_id": "DobDPchUcI4",
+   "title": "Vedic Astrology Classes - 46",
+   "duration_seconds": 228,
+   "url": "https://www.youtube.com/watch?v=DobDPchUcI4",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 48,
+   "video_id": "B5Ky1_mXivc",
+   "title": "Vedic Astrology Classes - 47 Fourth House of a birth chart",
+   "duration_seconds": 158,
+   "url": "https://www.youtube.com/watch?v=B5Ky1_mXivc",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 49,
+   "video_id": "uAvNGFNQhz8",
+   "title": "Vedic Astrology Classes - 48 Fourth House",
+   "duration_seconds": 403,
+   "url": "https://www.youtube.com/watch?v=uAvNGFNQhz8",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 50,
+   "video_id": "kLkXRLxJNtw",
+   "title": "Vedic Astrology Classes - 49 Fourth House",
+   "duration_seconds": 327,
+   "url": "https://www.youtube.com/watch?v=kLkXRLxJNtw",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 51,
+   "video_id": "wv8ivwUl7L8",
+   "title": "Vedic Astrology Classes - 50 Fourth House",
+   "duration_seconds": 353,
+   "url": "https://www.youtube.com/watch?v=wv8ivwUl7L8",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 52,
+   "video_id": "0xCzbyQr1PM",
+   "title": "Vedic Astrology Classes - 51 Fourth House",
+   "duration_seconds": 298,
+   "url": "https://www.youtube.com/watch?v=0xCzbyQr1PM",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 53,
+   "video_id": "nbL06w-z7HE",
+   "title": "Vedic Astrology Classes - 52 Fifth House",
+   "duration_seconds": 141,
+   "url": "https://www.youtube.com/watch?v=nbL06w-z7HE",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "pt",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 54,
+   "video_id": "sTsnim1nGqg",
+   "title": "Vedic Astrology Classes - 53 Fifth House",
+   "duration_seconds": 330,
+   "url": "https://www.youtube.com/watch?v=sTsnim1nGqg",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 55,
+   "video_id": "38dZuvKvKgY",
+   "title": "Vedic Astrology Classes - 54 Fifth House",
+   "duration_seconds": 387,
+   "url": "https://www.youtube.com/watch?v=38dZuvKvKgY",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 56,
+   "video_id": "jIbiF6GzG2M",
+   "title": "Vedic Astrology Classes - 55 Fifth House",
+   "duration_seconds": 444,
+   "url": "https://www.youtube.com/watch?v=jIbiF6GzG2M",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 57,
+   "video_id": "EOu6_t-paWs",
+   "title": "Vedic Astrology Classes - 56 Fifth House",
+   "duration_seconds": 462,
+   "url": "https://www.youtube.com/watch?v=EOu6_t-paWs",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 58,
+   "video_id": "IgebOGXLrvc",
+   "title": "Vedic Astrology Classes - 57 Sixth House",
+   "duration_seconds": 193,
+   "url": "https://www.youtube.com/watch?v=IgebOGXLrvc",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 59,
+   "video_id": "UAT-xi1IgXQ",
+   "title": "Vedic Astrology Classes - 58 Sixth House",
+   "duration_seconds": 361,
+   "url": "https://www.youtube.com/watch?v=UAT-xi1IgXQ",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 60,
+   "video_id": "QNkntgfmscw",
+   "title": "Vedic Astrology Classes - 59 Sixth House",
+   "duration_seconds": 362,
+   "url": "https://www.youtube.com/watch?v=QNkntgfmscw",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 61,
+   "video_id": "zEGCGd-vEqw",
+   "title": "Vedic Astrology Classes - 60 Sixth House",
+   "duration_seconds": 353,
+   "url": "https://www.youtube.com/watch?v=zEGCGd-vEqw",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 62,
+   "video_id": "pAntMiTacNQ",
+   "title": "Vedic Astrology Classes - 61 Sixth House",
+   "duration_seconds": 326,
+   "url": "https://www.youtube.com/watch?v=pAntMiTacNQ",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 63,
+   "video_id": "WVBT3N_TbPI",
+   "title": "Vedic Astrology Classes - 62 Sixth House",
+   "duration_seconds": 339,
+   "url": "https://www.youtube.com/watch?v=WVBT3N_TbPI",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 64,
+   "video_id": "KHsEV1qAuLM",
+   "title": "Seventh House in Astrology/Vedic Astrology Classes - 63",
+   "duration_seconds": 385,
+   "url": "https://www.youtube.com/watch?v=KHsEV1qAuLM",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "de",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 65,
+   "video_id": "ermZ86HTO3s",
+   "title": "Vedic Astrology Classes - 64 Seventh House in Astrology",
+   "duration_seconds": 272,
+   "url": "https://www.youtube.com/watch?v=ermZ86HTO3s",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 66,
+   "video_id": "tPAKd8s9V4U",
+   "title": "Vedic Astrology Classes - 65 Seventh House",
+   "duration_seconds": 265,
+   "url": "https://www.youtube.com/watch?v=tPAKd8s9V4U",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 67,
+   "video_id": "Uw3w9fM3UJk",
+   "title": "Vedic Astrology Classes - 66 Seventh House",
+   "duration_seconds": 397,
+   "url": "https://www.youtube.com/watch?v=Uw3w9fM3UJk",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 68,
+   "video_id": "wFfpQSn6km8",
+   "title": "Vedic Astrology Classes - 67",
+   "duration_seconds": 325,
+   "url": "https://www.youtube.com/watch?v=wFfpQSn6km8",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 69,
+   "video_id": "hj5NkrIK3UY",
+   "title": "Vedic Astrology Classes - 68",
+   "duration_seconds": 254,
+   "url": "https://www.youtube.com/watch?v=hj5NkrIK3UY",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 70,
+   "video_id": "GliChnTQMtA",
+   "title": "Vedic Astrology Classes - 69",
+   "duration_seconds": 299,
+   "url": "https://www.youtube.com/watch?v=GliChnTQMtA",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 71,
+   "video_id": "B8lRjIghcuM",
+   "title": "Vedic Astrology Classes - 70",
+   "duration_seconds": 285,
+   "url": "https://www.youtube.com/watch?v=B8lRjIghcuM",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 72,
+   "video_id": "2UL_hEqzPdg",
+   "title": "Vedic Astrology Classes - 71",
+   "duration_seconds": 300,
+   "url": "https://www.youtube.com/watch?v=2UL_hEqzPdg",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 73,
+   "video_id": "-ya08gHSlj0",
+   "title": "Eighth House in Astrology/Vedic Astrology Classes - 72",
+   "duration_seconds": 289,
+   "url": "https://www.youtube.com/watch?v=-ya08gHSlj0",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 74,
+   "video_id": "V0qAo8TLG7Y",
+   "title": "Sun in Eighth House in Astrology/Vedic Astrology Classes - 73",
+   "duration_seconds": 194,
+   "url": "https://www.youtube.com/watch?v=V0qAo8TLG7Y",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 75,
+   "video_id": "mZNv6UUe4I4",
+   "title": "Moon in Eighth House in Astrology/Vedic Astrology Classes - 74",
+   "duration_seconds": 228,
+   "url": "https://www.youtube.com/watch?v=mZNv6UUe4I4",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 76,
+   "video_id": "9D5XGBM14jI",
+   "title": "Mars in Eighth House in Astrology/Vedic Astrology Classes - 75",
+   "duration_seconds": 422,
+   "url": "https://www.youtube.com/watch?v=9D5XGBM14jI",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 77,
+   "video_id": "--QWqLGSdys",
+   "title": "Mercury in Eighth House in Astrology/Vedic Astrology Classes - 76",
+   "duration_seconds": 265,
+   "url": "https://www.youtube.com/watch?v=--QWqLGSdys",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 78,
+   "video_id": "_lL5qn7cwIE",
+   "title": "Jupiter in Eighth House in Astrology/Vedic Astrology Classes - 77",
+   "duration_seconds": 385,
+   "url": "https://www.youtube.com/watch?v=_lL5qn7cwIE",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 79,
+   "video_id": "JgTogGO4RTU",
+   "title": "Venus in Eighth House in Astrology/Vedic Astrology Classes - 78",
+   "duration_seconds": 336,
+   "url": "https://www.youtube.com/watch?v=JgTogGO4RTU",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 80,
+   "video_id": "OOvIhXmcW3o",
+   "title": "Saturn in Eighth House in Astrology/Vedic Astrology Classes - 79",
+   "duration_seconds": 330,
+   "url": "https://www.youtube.com/watch?v=OOvIhXmcW3o",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 81,
+   "video_id": "H81uFkA3aA0",
+   "title": "Rahu in Eighth House in Astrology/Vedic Astrology Classes - 80",
+   "duration_seconds": 371,
+   "url": "https://www.youtube.com/watch?v=H81uFkA3aA0",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 82,
+   "video_id": "HoPu5ujvnKU",
+   "title": "Ketu in Eighth House in Astrology/Vedic Astrology Classes - 81",
+   "duration_seconds": 263,
+   "url": "https://www.youtube.com/watch?v=HoPu5ujvnKU",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 83,
+   "video_id": "pI1KDb9xFXE",
+   "title": "Ninth House in Astrology/Vedic Astrology Classes - 82",
+   "duration_seconds": 223,
+   "url": "https://www.youtube.com/watch?v=pI1KDb9xFXE",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "de",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 84,
+   "video_id": "qyPtIGTSQxA",
+   "title": "Ninth House in Astrology/Vedic Astrology Classes - 83",
+   "duration_seconds": 125,
+   "url": "https://www.youtube.com/watch?v=qyPtIGTSQxA",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 85,
+   "video_id": "yLclW7KjQgg",
+   "title": "Moon in Ninth House in Astrology/Vedic Astrology Classes - 84",
+   "duration_seconds": 464,
+   "url": "https://www.youtube.com/watch?v=yLclW7KjQgg",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 86,
+   "video_id": "45FQkpR-298",
+   "title": "Vedic Astrology Classes - 85 Ninth House in Astrology",
+   "duration_seconds": 379,
+   "url": "https://www.youtube.com/watch?v=45FQkpR-298",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "de",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 87,
+   "video_id": "JlfGX_53edo",
+   "title": "Vedic Astrology Classes - 86 Ninth house in Astrology",
+   "duration_seconds": 388,
+   "url": "https://www.youtube.com/watch?v=JlfGX_53edo",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 88,
+   "video_id": "_aDpo9vhWVI",
+   "title": "Vedic Astrology Classes - 87 Ninth House in Astrology",
+   "duration_seconds": 521,
+   "url": "https://www.youtube.com/watch?v=_aDpo9vhWVI",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 89,
+   "video_id": "YycyWqzHSgw",
+   "title": "Venus in 9th House in Astrology. Vedic Astrology Classes - 88/Ninth House",
+   "duration_seconds": 501,
+   "url": "https://www.youtube.com/watch?v=YycyWqzHSgw",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 90,
+   "video_id": "RZJjRQDCdN0",
+   "title": "Saturn in 9th House in Birth Chart. Vedic Astrology Classes - 89",
+   "duration_seconds": 429,
+   "url": "https://www.youtube.com/watch?v=RZJjRQDCdN0",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 91,
+   "video_id": "ag4VHwEit3M",
+   "title": "Rahu in 9th House in Astrology. Vedic Astrology Classes - 90",
+   "duration_seconds": 253,
+   "url": "https://www.youtube.com/watch?v=ag4VHwEit3M",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 92,
+   "video_id": "-2GQMSAYlmQ",
+   "title": "Ketu in 9th House in Astrology, Ninth House/Navam Bhava. Vedic Astrology Classes - 91",
+   "duration_seconds": 315,
+   "url": "https://www.youtube.com/watch?v=-2GQMSAYlmQ",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 93,
+   "video_id": "v0rmdzWeuEc",
+   "title": "10th House in Astrology(Tenth House), Dasham Bhava(Karma Bhava). Vedic Astrology Classes - 92",
+   "duration_seconds": 310,
+   "url": "https://www.youtube.com/watch?v=v0rmdzWeuEc",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 94,
+   "video_id": "RI4ehoeP9Vg",
+   "title": "Sun in 10th House in Astrology Sun in tenth house in a Birth Chart, Vedic Astrology Classes - 93",
+   "duration_seconds": 354,
+   "url": "https://www.youtube.com/watch?v=RI4ehoeP9Vg",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 95,
+   "video_id": "Kb5GASC3VU8",
+   "title": "Moon in 10th House Moon in tenth House in Astrology in a Birth Chart. Vedic Astrology Classes - 94",
+   "duration_seconds": 459,
+   "url": "https://www.youtube.com/watch?v=Kb5GASC3VU8",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 96,
+   "video_id": "x7KvYhm5YiQ",
+   "title": "Mars in 10th/Tenth House: Vedic Astrology Classes - 95. Mars in tenth house in horoscope",
+   "duration_seconds": 384,
+   "url": "https://www.youtube.com/watch?v=x7KvYhm5YiQ",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 97,
+   "video_id": "FmqS_n_6gtY",
+   "title": "Mercury in 10th House, Mercury in Tenth House in Birth Chart Vedic Astrology Classes - 96",
+   "duration_seconds": 408,
+   "url": "https://www.youtube.com/watch?v=FmqS_n_6gtY",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 98,
+   "video_id": "-YupPn8EYpE",
+   "title": "Jupiter in 10th House, Jupiter in Tenth house in Birth Chart Vedic Astrology Classes - 97",
+   "duration_seconds": 428,
+   "url": "https://www.youtube.com/watch?v=-YupPn8EYpE",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 99,
+   "video_id": "NMRbP5LrKac",
+   "title": "Venus in 10th House in Birth Chart Venus in 10th house Venus in  Vedic Astrology Classes - 98",
+   "duration_seconds": 448,
+   "url": "https://www.youtube.com/watch?v=NMRbP5LrKac",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 100,
+   "video_id": "YrKig3plEQY",
+   "title": "Saturn in10th House in Birth Chart Saturn in Tenth House Vedic Astrology Classes - 99",
+   "duration_seconds": 592,
+   "url": "https://www.youtube.com/watch?v=YrKig3plEQY",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 101,
+   "video_id": "uCuj2o9yiVI",
+   "title": "Rahu in 10th House, Rahu in tenth house Vedic Astrology Classes - 100",
+   "duration_seconds": 533,
+   "url": "https://www.youtube.com/watch?v=uCuj2o9yiVI",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 102,
+   "video_id": "v-tJ_MWU5BM",
+   "title": "Ketu in 10th House, Ketu in tenth house Vedic Astrology Classes - 101",
+   "duration_seconds": 499,
+   "url": "https://www.youtube.com/watch?v=v-tJ_MWU5BM",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 103,
+   "video_id": "mougbG_vsrQ",
+   "title": "Eleventh House in Vedic Astrology. Vedic Astrology Classes - 102",
+   "duration_seconds": 204,
+   "url": "https://www.youtube.com/watch?v=mougbG_vsrQ",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 104,
+   "video_id": "PT5aPcZsSbY",
+   "title": "Sun in Eleventh House in Vedic Astrology. Vedic Astrology Classes - 103",
+   "duration_seconds": 567,
+   "url": "https://www.youtube.com/watch?v=PT5aPcZsSbY",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 105,
+   "video_id": "3XIIldGIpSI",
+   "title": "Moon in Eleventh House in Vedic Astrology. Vedic Astrology Classes - 104#horoscope #birthchart",
+   "duration_seconds": 632,
+   "url": "https://www.youtube.com/watch?v=3XIIldGIpSI",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 106,
+   "video_id": "f5mWAMsBBM0",
+   "title": "Mars in Eleventh House in Vedic Astrology.Vedic Astrology Classes -105, Mars in 11th house Astrology",
+   "duration_seconds": 505,
+   "url": "https://www.youtube.com/watch?v=f5mWAMsBBM0",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 107,
+   "video_id": "WLKkX0Sa2Q0",
+   "title": "Mercury in Eleventh House, Mercury in Eleventh House in Vedic Astrology Vedic Astrology Classes -106",
+   "duration_seconds": 491,
+   "url": "https://www.youtube.com/watch?v=WLKkX0Sa2Q0",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 108,
+   "video_id": "8Fer6sJ5ZH0",
+   "title": "Jupiter in Eleventh House in Astrology, Jupiter in 11th House, Vedic Astrology Classes -107",
+   "duration_seconds": 841,
+   "url": "https://www.youtube.com/watch?v=8Fer6sJ5ZH0",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 109,
+   "video_id": "gV676DJQQg8",
+   "title": "Venus in Eleventh House in Astrology. #Venus in Astrology. Vedic Astrology Classes - 108 #horoscope",
+   "duration_seconds": 734,
+   "url": "https://www.youtube.com/watch?v=gV676DJQQg8",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 110,
+   "video_id": "Tkhhajyg1i8",
+   "title": "Saturn in Eleventh House in Astrology. #Saturn in Astrology. Vedic Astrology Classes- 109 #horoscope",
+   "duration_seconds": 701,
+   "url": "https://www.youtube.com/watch?v=Tkhhajyg1i8",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 111,
+   "video_id": "94hgChxb17w",
+   "title": "Rahu in Eleventh House  Astrology. Vedic Astrology Classes -110#horoscope #birthchart#lagnachrt",
+   "duration_seconds": 777,
+   "url": "https://www.youtube.com/watch?v=94hgChxb17w",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 112,
+   "video_id": "ZCQfKQZKqNg",
+   "title": "Ketu in Eleventh House. Vedic Astrology Classes -111.#astro #indianastrology #horoscope #birthchart",
+   "duration_seconds": 636,
+   "url": "https://www.youtube.com/watch?v=ZCQfKQZKqNg",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 113,
+   "video_id": "kGTjg5TYKak",
+   "title": "The 12th House in Astrology:12th House Mystery:Vedic Astrology Classes -112#birthchart",
+   "duration_seconds": 1069,
+   "url": "https://www.youtube.com/watch?v=kGTjg5TYKak",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 114,
+   "video_id": "xonO9ZJT1gE",
+   "title": "Kendras and Trikona Houses,Vedic Astrology Classes -113,Kendras-Trines in  Birth Chart#horoscope",
+   "duration_seconds": 854,
+   "url": "https://www.youtube.com/watch?v=xonO9ZJT1gE",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 115,
+   "video_id": "W9clb6Q6jQQ",
+   "title": "Yogkarak Planets in Birth Chart,Vedic Astrology Classes -114, Yogkarka#indianastrology #horoscope",
+   "duration_seconds": 848,
+   "url": "https://www.youtube.com/watch?v=W9clb6Q6jQQ",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 116,
+   "video_id": "RL40iqkKCdM",
+   "title": "Aspects of Planets in Horoscope, Vedic Astrology Classes -115,#vedicastrology #horoscope #kundli",
+   "duration_seconds": 751,
+   "url": "https://www.youtube.com/watch?v=RL40iqkKCdM",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 117,
+   "video_id": "DGyx29soh7E",
+   "title": "Trik Houses and Trik Lords in a Birth Chart, Vedic Astrology Classes -116, Trik Bhava in Horoscope",
+   "duration_seconds": 1033,
+   "url": "https://www.youtube.com/watch?v=DGyx29soh7E",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 118,
+   "video_id": "iNIPx_LzsQ4",
+   "title": "Trishadaya Houses   in Vedic Astrology Classes -117, Upachaya houses in  Birth Chart",
+   "duration_seconds": 1014,
+   "url": "https://www.youtube.com/watch?v=iNIPx_LzsQ4",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 119,
+   "video_id": "mC8y7VoUhKM",
+   "title": "Marak Graha- Marak Planet in Birth Chart, Vedic Astrology Classes -118, Rules for Marak Grahas",
+   "duration_seconds": 701,
+   "url": "https://www.youtube.com/watch?v=mC8y7VoUhKM",
+   "transcript_probe": {
+    "available": false,
+    "reason": "TranscriptsDisabled",
+    "tracks": []
+   }
+  },
+  {
+   "playlist_position": 120,
+   "video_id": "kLvypTx8o5A",
+   "title": "Kendradhipati Dosha in Birth Chart, Vedic Astrology Classes -119, Kendra Lords in Astrology",
+   "duration_seconds": 797,
+   "url": "https://www.youtube.com/watch?v=kLvypTx8o5A",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 121,
+   "video_id": "v9GvoB5KK6k",
+   "title": "Yogas in Birth Chart, Vedic Astrology classes-120",
+   "duration_seconds": 305,
+   "url": "https://www.youtube.com/watch?v=v9GvoB5KK6k",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 122,
+   "video_id": "74ZQw9ufn2M",
+   "title": "Budha Aditya Yoga in Birth Chart,Vedic Astrology Classes -121",
+   "duration_seconds": 876,
+   "url": "https://www.youtube.com/watch?v=74ZQw9ufn2M",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 123,
+   "video_id": "HEDFM4XgxpM",
+   "title": "Gaj Kesari Yoga in a Birth Chart, Vedic Astrology Classes -122#horoscope",
+   "duration_seconds": 434,
+   "url": "https://www.youtube.com/watch?v=HEDFM4XgxpM",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 124,
+   "video_id": "1zDC8xZSQ7k",
+   "title": "Conjunction of Planets in a Birth Chart,Vedic Astrology Classes -123#astrology #horoscope",
+   "duration_seconds": 542,
+   "url": "https://www.youtube.com/watch?v=1zDC8xZSQ7k",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 125,
+   "video_id": "JEuroO1STQw",
+   "title": "Is Gajkesari Yoga Effective in your Birth Chart, Vedic Astrology Classes -124#horoscope #astrology",
+   "duration_seconds": 649,
+   "url": "https://www.youtube.com/watch?v=JEuroO1STQw",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 126,
+   "video_id": "9pdG7whaQqM",
+   "title": "Learn to analyse Horoscope:Vedic Astrology Classes-125#analysis of birth chart #horoscope#astrology",
+   "duration_seconds": 887,
+   "url": "https://www.youtube.com/watch?v=9pdG7whaQqM",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 127,
+   "video_id": "u5ltbnnCQrc",
+   "title": "Birth Chart Analysis:Step by Step guide:Vedic Astrology Classes-136#horoscope #birthchart #astro",
+   "duration_seconds": 1571,
+   "url": "https://www.youtube.com/watch?v=u5ltbnnCQrc",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 128,
+   "video_id": "RrBRXzwnufY",
+   "title": "Dhana Yoga, Vedic Astrology Classes -127, Wealth giving planets , Wealth Yoga#astrology #yoga",
+   "duration_seconds": 1010,
+   "url": "https://www.youtube.com/watch?v=RrBRXzwnufY",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 129,
+   "video_id": "_-_Czfl-tQI",
+   "title": "Rajyoga in a birth chart, Vedic Astrology Classes -128, #rajyoga #horoscope #astrology",
+   "duration_seconds": 898,
+   "url": "https://www.youtube.com/watch?v=_-_Czfl-tQI",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 130,
+   "video_id": "wXtnFo7MkHU",
+   "title": "Vipreet Rajyoga in Vedic Astrology,  Vipreet Rajyoga in Birth Chart, Vedic Astrology Classes -129",
+   "duration_seconds": 557,
+   "url": "https://www.youtube.com/watch?v=wXtnFo7MkHU",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 131,
+   "video_id": "JQPscBu7Ucg",
+   "title": "Harsha, Saral, Vimal-Vipreet Rajyoga in horoscope,Vedic Astrology Classes -130#astrology #horoscope",
+   "duration_seconds": 753,
+   "url": "https://www.youtube.com/watch?v=JQPscBu7Ucg",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 132,
+   "video_id": "1ndsZVgkcmU",
+   "title": "Retrograde planets in a horoscope, Vedic Astrology Classes -131, Vakri Grahas in birth chart",
+   "duration_seconds": 1073,
+   "url": "https://www.youtube.com/watch?v=1ndsZVgkcmU",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 133,
+   "video_id": "QUqqelTAn28",
+   "title": "Neech Bhanga Rajyoga in horoscope, Vedic Astrology Classes - 132 #astrology #horoscope",
+   "duration_seconds": 972,
+   "url": "https://www.youtube.com/watch?v=QUqqelTAn28",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 134,
+   "video_id": "sDgzi94Y3HQ",
+   "title": "Gemini-Mithuna in Vedic Astrology #horoscope#shorts",
+   "duration_seconds": 114,
+   "url": "https://www.youtube.com/watch?v=sDgzi94Y3HQ",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 135,
+   "video_id": "kQk9Vlgcvvc",
+   "title": "Rahu in Lagna(I House) #horoscope",
+   "duration_seconds": 67,
+   "url": "https://www.youtube.com/watch?v=kQk9Vlgcvvc",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 136,
+   "video_id": "x1KA8gucLC4",
+   "title": "Lagna  and Lagna Lord in Birth Chart #horoscope #shorts",
+   "duration_seconds": 91,
+   "url": "https://www.youtube.com/watch?v=x1KA8gucLC4",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 137,
+   "video_id": "RLWtS_cK7IM",
+   "title": "Significance of Lagna and Lagna Lord in Birth Chart #horoscope#shorts",
+   "duration_seconds": 91,
+   "url": "https://www.youtube.com/watch?v=RLWtS_cK7IM",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 138,
+   "video_id": "ApSjEPB76oQ",
+   "title": "Rashis and Lords in Vedic Astrology#shorts  #horoscope",
+   "duration_seconds": 113,
+   "url": "https://www.youtube.com/watch?v=ApSjEPB76oQ",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 139,
+   "video_id": "-x35qwlOuRw",
+   "title": "exalted Planets-Uchcha Grahas in Vedic Astrology #horoscope#shorts",
+   "duration_seconds": 127,
+   "url": "https://www.youtube.com/watch?v=-x35qwlOuRw",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 140,
+   "video_id": "OcH0uEe7HW4",
+   "title": "Exalted and Debilitated Planets in Vedic Astrology #horoscope#shorts",
+   "duration_seconds": 133,
+   "url": "https://www.youtube.com/watch?v=OcH0uEe7HW4",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 141,
+   "video_id": "VGoo4Rc_UgM",
+   "title": "Nakshatras (Constellations)Vedic Astrology Classes -133#horoscope #astrology",
+   "duration_seconds": 1095,
+   "url": "https://www.youtube.com/watch?v=VGoo4Rc_UgM",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 142,
+   "video_id": "CXXhhIHhfaY",
+   "title": "Nakshatras (Constellations), Vedic Astrology Classes -134, Ashwini to Uttraphlguni#astrology",
+   "duration_seconds": 1063,
+   "url": "https://www.youtube.com/watch?v=CXXhhIHhfaY",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 143,
+   "video_id": "fPIOmlinpl4",
+   "title": "Nakshatras (Constellations), Vedic Astrology Classes -135, Hasta to Revati#astrology",
+   "duration_seconds": 1126,
+   "url": "https://www.youtube.com/watch?v=fPIOmlinpl4",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 144,
+   "video_id": "cFxyVftvcuE",
+   "title": "Dashas in Astrology, Vedic Astrology Classes - 136",
+   "duration_seconds": 919,
+   "url": "https://www.youtube.com/watch?v=cFxyVftvcuE",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 145,
+   "video_id": "sNsjw2I0zqk",
+   "title": "Vimshottari Mahadasha in Astrology, Vedic Astrology Classes -137:Event Timing in Astrology",
+   "duration_seconds": 1132,
+   "url": "https://www.youtube.com/watch?v=sNsjw2I0zqk",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 146,
+   "video_id": "9pBcAA724mU",
+   "title": "Antardasha in  Mahadasha in Astrology, Vedic Astrology Classes -138:Event timing in Astrology",
+   "duration_seconds": 1264,
+   "url": "https://www.youtube.com/watch?v=9pBcAA724mU",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 147,
+   "video_id": "MOwZ7-m1Mfc",
+   "title": "How to judge a mahadasha in vedic astrology(jyotish):Session 139. Vedic Astrology Classes#astrology",
+   "duration_seconds": 1930,
+   "url": "https://www.youtube.com/watch?v=MOwZ7-m1Mfc",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "hi",
+      "kind": "auto"
+     }
+    ]
+   }
+  },
+  {
+   "playlist_position": 148,
+   "video_id": "rWezB4Gzyho",
+   "title": "How to make prediction-Dasha:Vedic Astrology Classes-140: predictive technique to time events",
+   "duration_seconds": 1316,
+   "url": "https://www.youtube.com/watch?v=rWezB4Gzyho",
+   "transcript_probe": {
+    "available": true,
+    "reason": null,
+    "tracks": [
+     {
+      "language": "en",
+      "kind": "auto"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "rule_id": "HEALTH-001",
+    "rule_name": "Ketu's Impact on Health",
+    "domain": "Health Astrology",
+    "description": "Ketu in the eighth house can lead to long-term health issues and complicate diagnoses.",
+    "conditions": [
+      "Ketu is afflicted"
+    ],
+    "interpretation": "Health may be compromised, leading to difficulties in treatment.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 82,
+      "video_id": "HoPu5ujvnKU",
+      "video_title": "Ketu in Eighth House in Astrology/Vedic Astrology Classes - 81",
+      "video_url": "https://www.youtube.com/watch?v=HoPu5ujvnKU",
+      "timestamp": "00:03:40"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

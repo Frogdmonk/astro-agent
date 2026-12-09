@@ -1,0 +1,150 @@
+{
+  "video_metadata": {
+    "sequence_number": 1,
+    "video_id": "kY0mU8ycYIU",
+    "title": "Vedic Astrology Classes - 1",
+    "url": "https://www.youtube.com/watch?v=kY0mU8ycYIU",
+    "duration_seconds": 525,
+    "duration_formatted": "00:08:45",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 572000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 133,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Introduction to Vedic Astrology",
+  "subtopics": [
+    "Understanding Horoscope",
+    "Formats of Birth Chart",
+    "Zodiac and Houses"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Horoscope",
+      "domain": "Vedic Astrology",
+      "definition": "A horoscope or birth chart shows the position of stars and planets at the time of birth.",
+      "detailed_explanation": "The horoscope is created based on the exact date, time, and place of birth, which helps in predicting events in a person's life.",
+      "fundamental_principles": [
+        "Accurate birth details are essential for correct predictions."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "It is used to analyze and predict life events.",
+      "practical_applications": [
+        "Reading and interpreting personal horoscopes."
+      ],
+      "related_concepts": [
+        "Dasha",
+        "Rashi"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:42"
+    },
+    {
+      "concept_name": "Zodiac",
+      "domain": "Vedic Astrology",
+      "definition": "The zodiac is a circular path in which heavenly bodies like stars and planets move.",
+      "detailed_explanation": "It is divided into twelve equal parts of 30 degrees each, known as houses, and each house is represented by a Rashi.",
+      "fundamental_principles": [
+        "Each Rashi is ruled by a planet and associated with stars."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The zodiac is crucial for understanding the positions of planets and their influence on life.",
+      "practical_applications": [
+        "Creating and interpreting horoscopes."
+      ],
+      "related_concepts": [
+        "Rashi",
+        "Grahas",
+        "Nakshatras"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:06:30"
+    },
+    {
+      "concept_name": "Formats of Birth Chart",
+      "domain": "Vedic Astrology",
+      "definition": "There are two popular formats for representing a birth chart: North Indian and South Indian.",
+      "detailed_explanation": "Both formats represent the same horoscope but differ in presentation. The North Indian format uses a square divided differently compared to the South Indian format.",
+      "fundamental_principles": [
+        "The analysis and predictions remain the same regardless of the format."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Understanding both formats is essential for accurate horoscope reading.",
+      "practical_applications": [
+        "Interpreting horoscopes in both North and South Indian formats."
+      ],
+      "related_concepts": [
+        "Houses",
+        "Rashi"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:05:57"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction to Vedic Astrology and its significance.",
+      "first_factors_examined": [
+        "Horoscope",
+        "Zodiac"
+      ],
+      "relationships_considered": [
+        "Positions of planets and their influence."
+      ],
+      "factor_combination_logic": "Combining the positions of planets and houses to make predictions.",
+      "conclusion_derivation": "Predictions are derived from the analysis of the horoscope.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:12"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Horoscope",
+        "category": "Concept",
+        "description": "A chart showing the positions of celestial bodies at the time of birth.",
+        "timestamp": "00:01:42"
+      },
+      {
+        "name": "Zodiac",
+        "category": "Concept",
+        "description": "A circular path divided into twelve houses, each representing a Rashi.",
+        "timestamp": "00:06:30"
+      },
+      {
+        "name": "North Indian Format",
+        "category": "Format",
+        "description": "A method of representing a horoscope using a square divided in a specific manner.",
+        "timestamp": "00:05:57"
+      },
+      {
+        "name": "South Indian Format",
+        "category": "Format",
+        "description": "A method of representing a horoscope using a square divided differently from the North Indian format.",
+        "timestamp": "00:05:57"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

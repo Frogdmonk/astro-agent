@@ -1,0 +1,190 @@
+{
+  "video_metadata": {
+    "sequence_number": 121,
+    "video_id": "v9GvoB5KK6k",
+    "title": "Yogas in Birth Chart, Vedic Astrology classes-120",
+    "url": "https://www.youtube.com/watch?v=v9GvoB5KK6k",
+    "duration_seconds": 305,
+    "duration_formatted": "00:05:05",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 416,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 98,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Yogas in Birth Chart",
+  "subtopics": [
+    "Types of Yogas",
+    "Formation of Yogas",
+    "Positive and Negative Yogas",
+    "Analysis of Yogas"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Birth Chart",
+    "Basic Vedic Astrology Principles"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Yogas",
+      "domain": "Vedic Astrology",
+      "definition": "Yogas are specific combinations of planets in a birth chart that influence a person's life.",
+      "detailed_explanation": "Yogas are formed when certain specific planetary connections are established in the birth chart at the time of birth and during the transit of planets. They can be created when two or more planets are placed together in one house or aspect each other.",
+      "fundamental_principles": [
+        "Yogas add strength to the horoscope.",
+        "Some yogas can bring significant changes in life."
+      ],
+      "rules_and_conditions": [
+        "Yogas can be formed when two or more planets are in conjunction in one house.",
+        "Yogas can also be formed when planets aspect each other."
+      ],
+      "astrological_significance": "Presence of yogas indicates potential favorable results during the Mahadasha and Antardasha of the involved planets.",
+      "practical_applications": [
+        "Analyzing the presence of yogas to predict life events.",
+        "Understanding the impact of yogas on personal prosperity and challenges."
+      ],
+      "related_concepts": [
+        "Raj Yoga",
+        "Dhan Yoga",
+        "Budh-Aditya Yoga",
+        "Chandra-Mangal Yoga"
+      ],
+      "exceptions_and_limitations": "Some yogas can yield negative results, but these are less commonly analyzed.",
+      "instructor_examples": [
+        "Budh-Aditya Yoga is formed when Mercury and Sun are placed together in any house.",
+        "A highly auspicious yoga occurs when the 10th lord is in the 9th house and the 9th lord is in the 10th house."
+      ],
+      "important_observations": "Understanding negative yogas can prepare individuals for challenges.",
+      "common_mistakes": "Avoiding the analysis of negative yogas can lead to unpreparedness for challenges.",
+      "timestamp": "00:00:04"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the presence of yogas in a birth chart.",
+      "first_factors_examined": [
+        "Specific planetary combinations",
+        "Houses involved"
+      ],
+      "relationships_considered": [
+        "Conjunctions",
+        "Aspects between planets"
+      ],
+      "factor_combination_logic": "Yogas are formed through specific placements and interactions of planets.",
+      "conclusion_derivation": "The effectiveness of a yoga depends on various factors including the placement and aspects of planets.",
+      "interpretation_modifiers": [
+        "Other planetary influences",
+        "House lords' positions"
+      ],
+      "exceptions_to_check": "Negative yogas and their potential impact.",
+      "timestamp": "00:04:31"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Formation of Yogas",
+      "domain": "Vedic Astrology",
+      "description": "Yogas are formed through specific planetary placements and interactions.",
+      "conditions": [
+        "Two or more planets in conjunction in one house.",
+        "Planets aspecting each other."
+      ],
+      "interpretation": "The presence of a yoga indicates potential favorable results during the Mahadasha and Antardasha of the involved planets.",
+      "exceptions": [
+        "Negative yogas may yield unfavorable results."
+      ],
+      "dependencies": [
+        "Other planetary placements and aspects."
+      ],
+      "timestamp": "00:01:06"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Budh-Aditya Yoga",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Mercury and Sun placed together in a house.",
+      "analytical_steps": [
+        "Identify the house where Mercury and Sun are placed.",
+        "Analyze the implications of this placement."
+      ],
+      "rules_applied": [
+        "Formation of yogas through conjunction."
+      ],
+      "conclusion": "This yoga can lead to favorable outcomes in the individual's life.",
+      "timestamp": "00:01:14"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Raj Yoga",
+        "category": "Yoga",
+        "description": "A combination that brings power, prosperity, and glory.",
+        "timestamp": "00:02:02"
+      },
+      {
+        "name": "Dhan Yoga",
+        "category": "Yoga",
+        "description": "A combination that indicates wealth and financial success.",
+        "timestamp": "00:02:04"
+      },
+      {
+        "name": "Budh-Aditya Yoga",
+        "category": "Yoga",
+        "description": "Formed by the conjunction of Mercury and Sun.",
+        "timestamp": "00:01:14"
+      },
+      {
+        "name": "Chandra-Mangal Yoga",
+        "category": "Yoga",
+        "description": "A combination involving the Moon and Mars.",
+        "timestamp": "00:01:30"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Budh-Aditya Yoga",
+        "relationship_type": "forms",
+        "target_name": "Yogas",
+        "conditions": [
+          "Mercury and Sun in conjunction"
+        ],
+        "timestamp": "00:01:14"
+      },
+      {
+        "source_name": "Raj Yoga",
+        "relationship_type": "signifies",
+        "target_name": "Power and Prosperity",
+        "conditions": [
+          "Presence in birth chart"
+        ],
+        "timestamp": "00:02:02"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Yoga",
+      "original_script_or_sanskrit": "योग",
+      "definition": "Combinations of planets that influence a person's life.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:51"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Negative Yogas",
+      "statement": "Some yogas yield negative results.",
+      "condition_or_context": "These are less commonly analyzed and often avoided.",
+      "timestamp": "00:02:21"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+[
+  {
+    "rule_id": "PLANET-001",
+    "rule_name": "Positioning of Rahu and Ketu",
+    "domain": "Planetary Behavior",
+    "description": "Rahu and Ketu are always positioned 180° apart in a horoscope.",
+    "conditions": [
+      "Rahu and Ketu cannot exist together."
+    ],
+    "interpretation": "Their positions influence the interpretation of the chart.",
+    "exceptions": [
+      "None specified."
+    ],
+    "dependencies": [
+      "Understanding of lunar nodes"
+    ],
+    "source": {
+      "sequence_number": 8,
+      "video_id": "StOMlKOr8_k",
+      "video_title": "Vedic Astrology Classes - 8",
+      "video_url": "https://www.youtube.com/watch?v=StOMlKOr8_k",
+      "timestamp": "00:02:45"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-002",
+    "rule_name": "Ruling Planet Assignment",
+    "domain": "Planetary Rulership",
+    "description": "Each zodiac sign is assigned a ruling planet.",
+    "conditions": [
+      "The Sun rules only Leo.",
+      "The Moon rules only Cancer."
+    ],
+    "interpretation": "The ruling planet influences the traits of the zodiac sign.",
+    "exceptions": [
+      "Sun and Moon are unique in their rulership."
+    ],
+    "dependencies": [
+      "Understanding of zodiac signs."
+    ],
+    "source": {
+      "sequence_number": 13,
+      "video_id": "fvugtaTahbk",
+      "video_title": "Vedic Astrology Classes - 13",
+      "video_url": "https://www.youtube.com/watch?v=fvugtaTahbk",
+      "timestamp": "00:09:15"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-003",
+    "rule_name": "Exaltation Rule",
+    "domain": "Planetary Strength",
+    "description": "Planets are considered strong when exalted.",
+    "conditions": [
+      "Specific signs and degrees for each planet."
+    ],
+    "interpretation": "An exalted planet delivers favorable results.",
+    "exceptions": [
+      "None specified."
+    ],
+    "dependencies": [
+      "Understanding of planetary positions."
+    ],
+    "source": {
+      "sequence_number": 27,
+      "video_id": "6S14DCj1b78",
+      "video_title": "Vedic Astrology Classes - 27",
+      "video_url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+      "timestamp": "00:01:28"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-004",
+    "rule_name": "Debilitation Rule",
+    "domain": "Planetary Strength",
+    "description": "Planets are considered weak when debilitated.",
+    "conditions": [
+      "Specific signs and degrees for each planet."
+    ],
+    "interpretation": "A debilitated planet loses its powers and delivers unfavorable results.",
+    "exceptions": [
+      "None specified."
+    ],
+    "dependencies": [
+      "Understanding of planetary positions."
+    ],
+    "source": {
+      "sequence_number": 27,
+      "video_id": "6S14DCj1b78",
+      "video_title": "Vedic Astrology Classes - 27",
+      "video_url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+      "timestamp": "00:04:08"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-005",
+    "rule_name": "Mool Trikon Rule",
+    "domain": "Planetary Strength",
+    "description": "Planets in Mool Trikon are considered strong.",
+    "conditions": [
+      "Specific signs and degrees for each planet."
+    ],
+    "interpretation": "Planets in Mool Trikon deliver favorable results.",
+    "exceptions": [
+      "None specified."
+    ],
+    "dependencies": [
+      "Understanding of planetary positions."
+    ],
+    "source": {
+      "sequence_number": 27,
+      "video_id": "6S14DCj1b78",
+      "video_title": "Vedic Astrology Classes - 27",
+      "video_url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+      "timestamp": "00:05:20"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-006",
+    "rule_name": "Own House Rule",
+    "domain": "Planetary Strength",
+    "description": "Planets in their own house are considered strong.",
+    "conditions": [
+      "Specific signs for each planet."
+    ],
+    "interpretation": "Planets in their own house deliver favorable results.",
+    "exceptions": [
+      "None specified."
+    ],
+    "dependencies": [
+      "Understanding of planetary positions."
+    ],
+    "source": {
+      "sequence_number": 27,
+      "video_id": "6S14DCj1b78",
+      "video_title": "Vedic Astrology Classes - 27",
+      "video_url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+      "timestamp": "00:07:00"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-007",
+    "rule_name": "Combustion Distances",
+    "domain": "Planetary Strength",
+    "description": "Specific distances at which planets become combust.",
+    "conditions": [
+      "Moon: 12° or less",
+      "Mars: 17° or less",
+      "Mercury: 14° or less (normal), 12° or less (retrograde)",
+      "Jupiter: 11° or less",
+      "Venus: 10° or less (normal), 8° or less (retrograde)",
+      "Saturn: 16° or less"
+    ],
+    "interpretation": "Planets within these distances from the Sun are considered combust and weakened.",
+    "exceptions": [
+      "Rahu and Ketu do not become combust."
+    ],
+    "dependencies": [
+      "Planetary positions in the zodiac"
+    ],
+    "source": {
+      "sequence_number": 29,
+      "video_id": "d-RedDHVuTQ",
+      "video_title": "Vedic Astrology Classes - 29",
+      "video_url": "https://www.youtube.com/watch?v=d-RedDHVuTQ",
+      "timestamp": "00:01:46"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-008",
+    "rule_name": "Nerik Mitra Identification",
+    "domain": "Planetary Relationships",
+    "description": "Identifying the Nerik Mitra of a planet based on its house placements.",
+    "conditions": [
+      "Planets in the 2nd, 4th, 5th, 8th, 9th, and 12th houses from the moon sign."
+    ],
+    "interpretation": "Planets in these houses are friends.",
+    "exceptions": [
+      "If a planet is both Mitra and Shatru, it is neutral."
+    ],
+    "dependencies": [
+      "Understanding of house placements."
+    ],
+    "source": {
+      "sequence_number": 31,
+      "video_id": "A6z6D4UMtcs",
+      "video_title": "Vedic Astrology Classes - 31",
+      "video_url": "https://www.youtube.com/watch?v=A6z6D4UMtcs",
+      "timestamp": "00:01:14"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-009",
+    "rule_name": "Tkic Mitra Identification",
+    "domain": "Planetary Relationships",
+    "description": "Identifying the Tkic Mitra of a planet based on its house placements.",
+    "conditions": [
+      "Planets in the 2nd, 3rd, 4th, 10th, 11th, and 12th houses from the planet."
+    ],
+    "interpretation": "Planets in these houses are immediate friends.",
+    "exceptions": [],
+    "dependencies": [
+      "Understanding of house placements."
+    ],
+    "source": {
+      "sequence_number": 31,
+      "video_id": "A6z6D4UMtcs",
+      "video_title": "Vedic Astrology Classes - 31",
+      "video_url": "https://www.youtube.com/watch?v=A6z6D4UMtcs",
+      "timestamp": "00:04:00"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-010",
+    "rule_name": "Saturn's Positive Influence",
+    "domain": "Planetary Influence",
+    "description": "Saturn in a strong position in the ninth house leads to positive outcomes.",
+    "conditions": [
+      "Saturn in swarashi, mooltrikon, or uchcha rashi",
+      "Aspected by benefic planets"
+    ],
+    "interpretation": "The individual will be disciplined, intelligent, and hardworking.",
+    "exceptions": [
+      "If Saturn is afflicted"
+    ],
+    "dependencies": [
+      "Presence of benefic planets"
+    ],
+    "source": {
+      "sequence_number": 90,
+      "video_id": "RZJjRQDCdN0",
+      "video_title": "Saturn in 9th House in Birth Chart. Vedic Astrology Classes - 89",
+      "video_url": "https://www.youtube.com/watch?v=RZJjRQDCdN0",
+      "timestamp": "00:01:18"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-011",
+    "rule_name": "Saturn's Negative Influence",
+    "domain": "Planetary Influence",
+    "description": "Afflicted Saturn in the ninth house leads to negative outcomes.",
+    "conditions": [
+      "Poor relations with father and siblings",
+      "Lack of faith in religion"
+    ],
+    "interpretation": "The individual may experience restricted career growth and aimless journeys.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 90,
+      "video_id": "RZJjRQDCdN0",
+      "video_title": "Saturn in 9th House in Birth Chart. Vedic Astrology Classes - 89",
+      "video_url": "https://www.youtube.com/watch?v=RZJjRQDCdN0",
+      "timestamp": "00:05:46"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

@@ -1,0 +1,166 @@
+{
+  "video_metadata": {
+    "sequence_number": 105,
+    "video_id": "3XIIldGIpSI",
+    "title": "Moon in Eleventh House in Vedic Astrology. Vedic Astrology Classes - 104#horoscope #birthchart",
+    "url": "https://www.youtube.com/watch?v=3XIIldGIpSI",
+    "duration_seconds": 632,
+    "duration_formatted": "00:10:32",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 742,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 236,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Moon in 11th House in Vedic Astrology",
+  "subtopics": [
+    "Significance of Moon",
+    "Significance of 11th House",
+    "Effects of Moon Placement",
+    "Emotional Well-being",
+    "Foreign Settlement"
+  ],
+  "prerequisite_concepts": [
+    "Lagna Rashi",
+    "Moon Rashi"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Moon in 11th House",
+      "domain": "Vedic Astrology",
+      "definition": "Placement of the Moon in the 11th house of a birth chart.",
+      "detailed_explanation": "A well-placed Moon in the 11th house is associated with significant gains, social networks, and emotional fulfillment through friendships and social activities.",
+      "fundamental_principles": [
+        "Moon represents emotions and mind.",
+        "11th house signifies gains, ambitions, and social networks."
+      ],
+      "rules_and_conditions": [
+        "A well-placed Moon brings success and wealth.",
+        "Afflicted Moon can lead to emotional turmoil and instability."
+      ],
+      "astrological_significance": "Indicates potential for fame, wealth, and a supportive social network.",
+      "practical_applications": [
+        "Helps in achieving professional success.",
+        "Indicates emotional well-being linked to social interactions."
+      ],
+      "related_concepts": [
+        "Lagna Chart",
+        "Moon Chart",
+        "Fourth House"
+      ],
+      "exceptions_and_limitations": "Not all events will align with expectations; emotional vulnerability may arise.",
+      "instructor_examples": [
+        "Natives with Moon in 11th house often achieve success through social networks."
+      ],
+      "important_observations": "Emotional well-being is tied to gains and social activities.",
+      "common_mistakes": "Overconfidence and neglecting personal relationships can lead to stress.",
+      "timestamp": "00:00:12"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of Moon and 11th house placements.",
+      "first_factors_examined": [
+        "Lagna Rashi",
+        "Moon Rashi"
+      ],
+      "relationships_considered": [
+        "Moon's influence on emotional well-being and social gains."
+      ],
+      "factor_combination_logic": "Analyzing the interplay between the Moon's placement and the 11th house's significance.",
+      "conclusion_derivation": "A well-placed Moon in the 11th house leads to positive outcomes, while an afflicted Moon can cause challenges.",
+      "interpretation_modifiers": [
+        "Influence of other planets on the Moon's placement."
+      ],
+      "exceptions_to_check": "Afflictions to the Moon or 11th house can alter expected outcomes.",
+      "timestamp": "00:00:12"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Well-Placed Moon Benefits",
+      "domain": "Vedic Astrology",
+      "description": "A well-placed Moon in the 11th house brings wealth, fame, and emotional fulfillment.",
+      "conditions": [
+        "Moon is in its own sign, exalted, or free from negative influences."
+      ],
+      "interpretation": "The native experiences significant gains and social success.",
+      "exceptions": [
+        "If Moon is afflicted or debilitated, the benefits are compromised."
+      ],
+      "dependencies": [
+        "Influence of other planets on the Moon."
+      ],
+      "timestamp": "00:08:40"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Moon in 11th House with Taurus Ascendant",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Ascendant Taurus, Moon in 11th house.",
+      "analytical_steps": [
+        "Analyze the 11th house for gains and social networks.",
+        "Examine the Moon's aspects on the 5th house."
+      ],
+      "rules_applied": [
+        "Well-placed Moon benefits.",
+        "Influence of Moon on emotional well-being."
+      ],
+      "conclusion": "The native achieves success and emotional fulfillment through social networks.",
+      "timestamp": "00:05:54"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Represents emotions, mind, and mother.",
+        "timestamp": "00:00:55"
+      },
+      {
+        "name": "11th House",
+        "category": "House",
+        "description": "Signifies gains, ambitions, and social networks.",
+        "timestamp": "00:01:06"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Moon",
+        "relationship_type": "modifies",
+        "target_name": "11th House",
+        "conditions": [
+          "Well-placed Moon leads to gains and social success."
+        ],
+        "timestamp": "00:08:40"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Labhav",
+      "original_script_or_sanskrit": "लाभव",
+      "definition": "The 11th house in Vedic astrology, associated with gains and profits.",
+      "abbreviation": "N/A",
+      "timestamp": "00:01:06"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Emotional Well-being",
+      "statement": "Afflicted Moon can lead to emotional instability.",
+      "condition_or_context": "If Moon is debilitated or under negative influence.",
+      "timestamp": "00:09:02"
+    }
+  ]
+}

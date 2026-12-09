@@ -1,0 +1,213 @@
+{
+  "video_metadata": {
+    "sequence_number": 103,
+    "video_id": "mougbG_vsrQ",
+    "title": "Eleventh House in Vedic Astrology. Vedic Astrology Classes - 102",
+    "url": "https://www.youtube.com/watch?v=mougbG_vsrQ",
+    "duration_seconds": 204,
+    "duration_formatted": "00:03:24",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 4000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 86,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Eleventh House in Vedic Astrology",
+  "subtopics": [
+    "Profit and Gains",
+    "Social Recognition",
+    "Relationships with Siblings and Colleagues",
+    "Spiritual Significance"
+  ],
+  "prerequisite_concepts": [
+    "Tenth House as Karma Bhav",
+    "Third House Relationships"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Astrological Houses"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Eleventh House (Lab)",
+      "domain": "Vedic Astrology",
+      "definition": "The eleventh house of the birth chart, referred to as 'Lab', signifies profit or gains.",
+      "detailed_explanation": "The eleventh house represents the outcomes of actions taken in the tenth house, including profits in business, recognition in social and professional life, and relationships with elder siblings and colleagues.",
+      "fundamental_principles": [
+        "Represents profit and gains",
+        "Indicates social status and recognition",
+        "Connects to relationships with siblings and colleagues"
+      ],
+      "rules_and_conditions": [
+        "Eighth from the fourth house, indicating connections to the mother's beliefs and unexpected gains",
+        "Ninth from the third house, relating to younger siblings' religious beliefs"
+      ],
+      "astrological_significance": "The eleventh house is crucial for understanding social status, fame, and the recognition one receives in society.",
+      "practical_applications": [
+        "Analyzing business profits",
+        "Understanding social networks",
+        "Evaluating family reputation"
+      ],
+      "related_concepts": [
+        "Tenth House (Karma Bhav)",
+        "Third House",
+        "Fourth House"
+      ],
+      "exceptions_and_limitations": "While primarily associated with material gains, it also indicates health problems during certain planetary periods.",
+      "instructor_examples": [
+        "More planets in the eleventh house with less malefic influence indicate greater profits."
+      ],
+      "important_observations": "A strong eleventh house blesses individuals with significant benefits and recognition.",
+      "common_mistakes": "Overlooking the spiritual significance of the eleventh house as a hurdle before attaining moksha.",
+      "timestamp": "00:00:12"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the eleventh house's role in the birth chart.",
+      "first_factors_examined": [
+        "Profit and gains",
+        "Social recognition"
+      ],
+      "relationships_considered": [
+        "Connections to siblings and colleagues",
+        "Influence of the tenth house"
+      ],
+      "factor_combination_logic": "Combining the meanings of the eleventh house with its relationships to other houses.",
+      "conclusion_derivation": "The eleventh house is essential for assessing both material and spiritual aspects of life.",
+      "interpretation_modifiers": [
+        "Presence of planets in the eleventh house",
+        "Malefic influences"
+      ],
+      "exceptions_to_check": "Health issues during dasha or antar dasha periods.",
+      "timestamp": "00:00:12"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Profit and Gains from the Eleventh House",
+      "domain": "Vedic Astrology",
+      "description": "The eleventh house indicates the potential for profit and gains in various aspects of life.",
+      "conditions": [
+        "Presence of benefic planets enhances gains",
+        "Malefic planets may hinder profits"
+      ],
+      "interpretation": "A strong eleventh house leads to significant material benefits.",
+      "exceptions": [
+        "Health problems during certain planetary periods"
+      ],
+      "dependencies": [
+        "Influence of the tenth house"
+      ],
+      "timestamp": "00:00:12"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Impact of Planets in the Eleventh House",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Presence of multiple planets in the eleventh house.",
+      "analytical_steps": [
+        "Evaluate the number of planets in the eleventh house.",
+        "Assess the nature of these planets (benefic or malefic)."
+      ],
+      "rules_applied": [
+        "Profit and Gains from the Eleventh House"
+      ],
+      "conclusion": "More planets in the eleventh house with less malefic influence indicate greater profits.",
+      "timestamp": "00:03:10"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Eleventh House",
+        "category": "House",
+        "description": "Represents profit, gains, social recognition, and relationships with siblings and colleagues.",
+        "timestamp": "00:00:12"
+      },
+      {
+        "name": "Tenth House",
+        "category": "House",
+        "description": "Known as Karma Bhav, it signifies actions and duties in professional life.",
+        "timestamp": "00:00:22"
+      },
+      {
+        "name": "Third House",
+        "category": "House",
+        "description": "Relates to younger siblings and their beliefs.",
+        "timestamp": "00:01:17"
+      },
+      {
+        "name": "Fourth House",
+        "category": "House",
+        "description": "Connects to maternal influences and home life.",
+        "timestamp": "00:01:41"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Eleventh House",
+        "relationship_type": "depends_on",
+        "target_name": "Tenth House",
+        "conditions": [
+          "Influences the outcomes of actions taken in the tenth house."
+        ],
+        "timestamp": "00:00:36"
+      },
+      {
+        "source_name": "Eleventh House",
+        "relationship_type": "relates_to",
+        "target_name": "Third House",
+        "conditions": [
+          "Ninth from the third house, indicating connections to younger siblings."
+        ],
+        "timestamp": "00:01:17"
+      },
+      {
+        "source_name": "Eleventh House",
+        "relationship_type": "eighth_from",
+        "target_name": "Fourth House",
+        "conditions": [
+          "Indicates connections to the mother's beliefs and unexpected gains."
+        ],
+        "timestamp": "00:01:41"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Lab",
+      "original_script_or_sanskrit": "लभ",
+      "definition": "Profit or gains in Vedic astrology.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:14"
+    },
+    {
+      "term": "Karma Bhav",
+      "original_script_or_sanskrit": "कर्म भाव",
+      "definition": "The tenth house representing actions and duties.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:22"
+    },
+    {
+      "term": "Moksha",
+      "original_script_or_sanskrit": "मोक्ष",
+      "definition": "Salvation or liberation in spiritual context.",
+      "abbreviation": "N/A",
+      "timestamp": "00:02:39"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Health Problems",
+      "statement": "The eleventh house can indicate health problems during certain planetary periods.",
+      "condition_or_context": "During dasha or antar dasha periods.",
+      "timestamp": "00:02:55"
+    }
+  ]
+}

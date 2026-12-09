@@ -1,0 +1,221 @@
+{
+  "video_metadata": {
+    "sequence_number": 3,
+    "video_id": "C7USR_Tdaa4",
+    "title": "Vedic Astrology Classes - 3",
+    "url": "https://www.youtube.com/watch?v=C7USR_Tdaa4",
+    "duration_seconds": 437,
+    "duration_formatted": "00:07:17",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 175000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 125,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Planetary Movements and Their Significance in Vedic Astrology",
+  "subtopics": [
+    "Planetary Speeds",
+    "Planetary Ranks",
+    "Planetary Directions"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrological Timing",
+    "Planetary Characteristics"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Planetary Speeds",
+      "domain": "Astrological Timing",
+      "definition": "The time each planet takes to cover one Rashi (zodiac sign).",
+      "detailed_explanation": "Each planet moves through the zodiac at different speeds, which affects their duration in each Rashi and their overall cycle through the zodiac.",
+      "fundamental_principles": [
+        "Each Rashi is 30°.",
+        "The time taken by each planet to cover all 12 Rashis varies."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The speed of planets influences their impact on human life and the timing of events.",
+      "practical_applications": [
+        "Understanding the duration of planetary transits can help in predicting life events."
+      ],
+      "related_concepts": [
+        "Dasha",
+        "Transits"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Sun takes 30 days to cover one Rashi, thus 1 year for all 12 Rashis.",
+        "Moon covers one Rashi in 2.25 days, thus 27 days for all 12 Rashis."
+      ],
+      "important_observations": [
+        "Saturn and Jupiter are the slow-moving planets.",
+        "Moon is the fastest planet."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:00:11"
+    },
+    {
+      "concept_name": "Planetary Ranks",
+      "domain": "Planetary Characteristics",
+      "definition": "The hierarchical positions assigned to planets based on their qualities and influence.",
+      "detailed_explanation": "Planets are ranked according to their authority and characteristics, which influence their roles in astrology.",
+      "fundamental_principles": [
+        "Sun is the highest authority.",
+        "Moon is the second highest.",
+        "Mars is a commander.",
+        "Mercury is a prince.",
+        "Jupiter and Venus are ministers."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The rank of a planet affects its influence and the nature of events it governs.",
+      "practical_applications": [
+        "Understanding planetary ranks can help in interpreting their influence in a birth chart."
+      ],
+      "related_concepts": [
+        "Authority",
+        "Planetary Influence"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Sun is the king, Moon is the queen, Mars is a commander."
+      ],
+      "important_observations": [
+        "Rahu and Ketu are considered lower-level servants."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:05:02"
+    },
+    {
+      "concept_name": "Planetary Directions",
+      "domain": "Planetary Characteristics",
+      "definition": "The specific directions associated with each planet.",
+      "detailed_explanation": "Each planet has control over certain directions, which enhances their influence in those areas.",
+      "fundamental_principles": [
+        "Planets are stronger in their assigned directions."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The direction associated with a planet can indicate areas of strength or influence in a person's life.",
+      "practical_applications": [
+        "Using directional associations can aid in astrological predictions."
+      ],
+      "related_concepts": [
+        "Astrological Directions"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Sun is associated with the East, Moon with the Northwest, Mars with the South."
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:06:33"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the movement of planets and their characteristics.",
+      "first_factors_examined": [
+        "Speed of planets",
+        "Duration in each Rashi"
+      ],
+      "relationships_considered": [
+        "Planetary ranks",
+        "Planetary directions"
+      ],
+      "factor_combination_logic": "Combining the speed, rank, and direction of planets to derive their influence.",
+      "conclusion_derivation": "The motion and characteristics of planets play a decisive role in human life.",
+      "interpretation_modifiers": [
+        "Dasha and An Dasha of planets"
+      ],
+      "exceptions_to_check": [],
+      "timestamp": "00:03:30"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "The king among planets, representing authority and leadership.",
+        "timestamp": "00:05:02"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "The queen among planets, representing nurturing and emotional qualities.",
+        "timestamp": "00:05:02"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "The commander, representing aggression and energy.",
+        "timestamp": "00:05:02"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "The prince, representing intellect and communication.",
+        "timestamp": "00:05:02"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "A minister, representing wisdom and patience.",
+        "timestamp": "00:05:02"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "A minister, representing love and beauty.",
+        "timestamp": "00:05:02"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "A servant, representing discipline and structure.",
+        "timestamp": "00:05:02"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Considered a lower-level servant, representing illusion and confusion.",
+        "timestamp": "00:05:02"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "Considered a lower-level servant, representing detachment and spirituality.",
+        "timestamp": "00:05:02"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "rules",
+        "target_name": "Moon",
+        "conditions": [],
+        "timestamp": "00:05:02"
+      },
+      {
+        "source_name": "Mars",
+        "relationship_type": "modifies",
+        "target_name": "Sun",
+        "conditions": [],
+        "timestamp": "00:05:02"
+      },
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "modifies",
+        "target_name": "Venus",
+        "conditions": [],
+        "timestamp": "00:05:02"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "rule_id": "PERSON-001",
+    "rule_name": "Sun's Influence in First House",
+    "domain": "Personality Analysis",
+    "description": "The Sun's placement in the first house can lead to dominating and authoritative traits.",
+    "conditions": [
+      "Well-placed Sun enhances positive traits.",
+      "Debilitated Sun leads to negative traits."
+    ],
+    "interpretation": "A well-placed Sun indicates potential for leadership and popularity.",
+    "exceptions": [
+      "If Sun is the lord of the 6th, 8th, or 12th house, health issues may arise."
+    ],
+    "dependencies": [
+      "Position of the Sun in the horoscope."
+    ],
+    "source": {
+      "sequence_number": 35,
+      "video_id": "N1sQGCPJiBA",
+      "video_title": "Vedic Astrology Classes - 35 Sun in First House of a birth chart",
+      "video_url": "https://www.youtube.com/watch?v=N1sQGCPJiBA",
+      "timestamp": "00:03:28"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PERSON-002",
+    "rule_name": "Moon's Influence in First House",
+    "domain": "Personality Analysis",
+    "description": "The Moon's placement in the first house influences emotional traits.",
+    "conditions": [
+      "Well-placed Moon enhances positive emotional traits.",
+      "Debilitated Moon leads to negative emotional traits."
+    ],
+    "interpretation": "A well-placed Moon indicates emotional stability and creativity.",
+    "exceptions": [
+      "If Moon is the lord of the 6th, 8th, or 12th house, health issues may arise."
+    ],
+    "dependencies": [
+      "Position of the Moon in the horoscope."
+    ],
+    "source": {
+      "sequence_number": 35,
+      "video_id": "N1sQGCPJiBA",
+      "video_title": "Vedic Astrology Classes - 35 Sun in First House of a birth chart",
+      "video_url": "https://www.youtube.com/watch?v=N1sQGCPJiBA",
+      "timestamp": "00:05:55"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PERSON-003",
+    "rule_name": "Mars' Influence in First House",
+    "domain": "Personality Analysis",
+    "description": "Mars' placement in the first house influences energetic and independent traits.",
+    "conditions": [
+      "Well-placed Mars enhances positive traits.",
+      "Debilitated Mars leads to negative traits."
+    ],
+    "interpretation": "A well-placed Mars indicates leadership qualities and a fighting spirit.",
+    "exceptions": [
+      "If Mars is the lord of the 6th, 8th, or 12th house, health issues may arise."
+    ],
+    "dependencies": [
+      "Position of Mars in the horoscope."
+    ],
+    "source": {
+      "sequence_number": 35,
+      "video_id": "N1sQGCPJiBA",
+      "video_title": "Vedic Astrology Classes - 35 Sun in First House of a birth chart",
+      "video_url": "https://www.youtube.com/watch?v=N1sQGCPJiBA",
+      "timestamp": "00:07:13"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PERSON-004",
+    "rule_name": "Positive Influence of Mercury, Jupiter, and Venus",
+    "domain": "Personality Analysis",
+    "description": "Mercury, Jupiter, and Venus in the first house yield positive personality traits.",
+    "conditions": [
+      "Planet must not be debilitated.",
+      "Planet must not be the lord of the sixth, eighth, or twelfth house."
+    ],
+    "interpretation": "These planets enhance intelligence, character, and attractiveness.",
+    "exceptions": [
+      "If the planet is the lord of a malefic house."
+    ],
+    "dependencies": [
+      "Planetary placement and condition."
+    ],
+    "source": {
+      "sequence_number": 36,
+      "video_id": "A8w6ZPTwY_s",
+      "video_title": "Vedic Astrology Classes - 36",
+      "video_url": "https://www.youtube.com/watch?v=A8w6ZPTwY_s",
+      "timestamp": "00:04:06"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

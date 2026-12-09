@@ -1,0 +1,121 @@
+{
+  "video_metadata": {
+    "sequence_number": 137,
+    "video_id": "RLWtS_cK7IM",
+    "title": "Significance of Lagna and Lagna Lord in Birth Chart #horoscope#shorts",
+    "url": "https://www.youtube.com/watch?v=RLWtS_cK7IM",
+    "duration_seconds": 91,
+    "duration_formatted": "00:01:31",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 259,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 36,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Significance of Lagna and Lagna Lord in Birth Chart",
+  "subtopics": [],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Lagna (Ascendant)",
+      "domain": "Vedic Astrology",
+      "definition": "The first house in a birth chart representing self and physical personality.",
+      "detailed_explanation": "The first house, known as Lagna or Ascendant, signifies one's self, physical appearance, nature, health, and how one is perceived by others.",
+      "fundamental_principles": [
+        "Represents self and personality",
+        "Indicates physical health",
+        "Influences public perception"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The Lagna is crucial for understanding an individual's life journey and personal characteristics.",
+      "practical_applications": [
+        "Analyzing personality traits",
+        "Understanding health aspects",
+        "Evaluating public image"
+      ],
+      "related_concepts": [
+        "Lagna Lord",
+        "Houses in Astrology"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:00"
+    },
+    {
+      "concept_name": "Lagna Lord (Ascendant Lord)",
+      "domain": "Vedic Astrology",
+      "definition": "The lord of the first house, representing the individual's natural personality and approach to life.",
+      "detailed_explanation": "The Lagna Lord signifies one's confidence, vitality, and how one responds to challenges. Its placement in the chart indicates where one's focus and life experiences are directed.",
+      "fundamental_principles": [
+        "Resonates with the individual",
+        "Influences life themes based on its house placement"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The strength of the Lagna Lord affects one's ability to face challenges and navigate difficult situations.",
+      "practical_applications": [
+        "Assessing career focus",
+        "Understanding personal challenges",
+        "Evaluating resilience"
+      ],
+      "related_concepts": [
+        "Lagna",
+        "House Lords"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "If your lagna lord is in the 10th house, career achievements become a major theme."
+      ],
+      "important_observations": [
+        "A strong Lagna Lord enhances inner strength and resilience."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:00:21"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Position of Lagna and Lagna Lord",
+      "first_factors_examined": [
+        "Lagna",
+        "Lagna Lord"
+      ],
+      "relationships_considered": [
+        "Lagna Lord's placement and its influence on life themes"
+      ],
+      "factor_combination_logic": "Assessing the strength of Lagna Lord compared to other house lords.",
+      "conclusion_derivation": "A strong Lagna Lord indicates greater resilience and ability to handle challenges.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:01:10"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Lagna",
+        "category": "Concept",
+        "description": "The first house in a birth chart representing self and physical personality.",
+        "timestamp": "00:00:00"
+      },
+      {
+        "name": "Lagna Lord",
+        "category": "Concept",
+        "description": "The lord of the first house, representing the individual's natural personality and approach to life.",
+        "timestamp": "00:00:21"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

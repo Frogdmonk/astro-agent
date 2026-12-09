@@ -1,0 +1,182 @@
+{
+  "video_metadata": {
+    "sequence_number": 79,
+    "video_id": "JgTogGO4RTU",
+    "title": "Venus in Eighth House in Astrology/Vedic Astrology Classes - 78",
+    "url": "https://www.youtube.com/watch?v=JgTogGO4RTU",
+    "duration_seconds": 336,
+    "duration_formatted": "00:05:36",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 14000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 90,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Venus in Eighth House",
+  "subtopics": [
+    "Significance of Eighth House",
+    "Effects of Venus in Eighth House",
+    "Afflictions of Venus"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of birth chart",
+    "Basic significations of Venus"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Eighth House Significations",
+      "domain": "Vedic Astrology",
+      "definition": "The Eighth House in a birth chart is associated with various life aspects including secrets, inherited wealth, and health issues.",
+      "detailed_explanation": "The Eighth House is consulted for matters related to age-long diseases, accidents, sudden ups and downs in life, secrets, research, inherited money, and the spouse's savings.",
+      "fundamental_principles": [
+        "Represents inherited wealth and unearned income",
+        "Indicates family of the spouse and joint assets"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The Eighth House is crucial for understanding financial and health-related aspects of life.",
+      "practical_applications": [
+        "Analyzing health issues",
+        "Understanding financial inheritance"
+      ],
+      "related_concepts": [
+        "Second House",
+        "Spouse's financial status"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:14"
+    },
+    {
+      "concept_name": "Venus in Eighth House",
+      "domain": "Vedic Astrology",
+      "definition": "Venus in the Eighth House signifies various aspects of love, marriage, and financial stability.",
+      "detailed_explanation": "Venus represents love, marriage, spouse, luxuries, and comforts. Its placement in the Eighth House can indicate good speaking skills, financial soundness, and potential inheritance.",
+      "fundamental_principles": [
+        "Significator of spouse for males",
+        "Influences joint assets with spouse"
+      ],
+      "rules_and_conditions": [
+        "Good results expected if Venus is well-placed",
+        "Afflicted or debilitated Venus leads to negative outcomes"
+      ],
+      "astrological_significance": "A well-placed Venus can enhance relationships and financial stability, while an afflicted Venus can lead to marital issues and health problems.",
+      "practical_applications": [
+        "Assessing marital compatibility",
+        "Evaluating financial prospects"
+      ],
+      "related_concepts": [
+        "Joint assets",
+        "In-laws relationships"
+      ],
+      "exceptions_and_limitations": "Good results are contingent on Venus not being afflicted or debilitated.",
+      "instructor_examples": [],
+      "important_observations": [
+        "Spouse may also have good speaking skills and financial soundness."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:01:05"
+    },
+    {
+      "concept_name": "Afflicted Venus in Eighth House",
+      "domain": "Vedic Astrology",
+      "definition": "An afflicted or debilitated Venus in the Eighth House can lead to various negative outcomes.",
+      "detailed_explanation": "If Venus is afflicted or debilitated, it can negatively impact married life, lead to secret affairs, and cause health issues, particularly related to the reproductive system.",
+      "fundamental_principles": [
+        "Afflicted Venus is detrimental to relationships",
+        "Health problems may arise"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Afflicted Venus can indicate challenges in personal and financial relationships.",
+      "practical_applications": [
+        "Identifying potential marital issues",
+        "Health assessments related to reproductive health"
+      ],
+      "related_concepts": [
+        "Marital stability",
+        "Health issues"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:04:44"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the Eighth House and Venus.",
+      "first_factors_examined": [
+        "Position of Venus in the Eighth House",
+        "Afflictions or strengths of Venus"
+      ],
+      "relationships_considered": [
+        "Impact on marital life",
+        "Financial implications"
+      ],
+      "factor_combination_logic": "Good results depend on Venus being well-placed; afflictions lead to negative outcomes.",
+      "conclusion_derivation": "The overall impact of Venus in the Eighth House is determined by its condition.",
+      "interpretation_modifiers": [
+        "Afflicted or exalted status of Venus"
+      ],
+      "exceptions_to_check": [
+        "Afflicted or debilitated Venus"
+      ],
+      "timestamp": "00:04:00"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Good Placement of Venus",
+      "domain": "Vedic Astrology",
+      "description": "Venus must be well-placed in the Eighth House for positive outcomes.",
+      "conditions": [
+        "Venus should not be afflicted or debilitated"
+      ],
+      "interpretation": "A well-placed Venus enhances relationships and financial stability.",
+      "exceptions": [
+        "Afflicted or debilitated Venus leads to negative results"
+      ],
+      "dependencies": [],
+      "timestamp": "00:04:05"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Eighth House",
+        "category": "House",
+        "description": "Represents secrets, inherited wealth, and health issues.",
+        "timestamp": "00:00:14"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Significator of love, marriage, and luxuries.",
+        "timestamp": "00:01:05"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Venus",
+        "relationship_type": "modifies",
+        "target_name": "Eighth House",
+        "conditions": [
+          "Well-placed Venus enhances positive outcomes"
+        ],
+        "timestamp": "00:04:05"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

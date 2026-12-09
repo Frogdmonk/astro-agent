@@ -1,0 +1,27 @@
+[
+  {
+    "rule_id": "BIRTHC-001",
+    "rule_name": "House Assignment in South Indian Birth Chart",
+    "domain": "Birth Chart Preparation",
+    "description": "The first house is determined by the position of the ascendant (lagna).",
+    "conditions": [
+      "Ascendant must be identified first."
+    ],
+    "interpretation": "The house containing the ascendant is marked as the first house, with subsequent houses numbered clockwise.",
+    "exceptions": [
+      "The first house varies for each individual."
+    ],
+    "dependencies": [
+      "Accurate identification of the ascendant."
+    ],
+    "source": {
+      "sequence_number": 23,
+      "video_id": "Z1ODswO3G_A",
+      "video_title": "Vedic Astrology Classes - 23",
+      "video_url": "https://www.youtube.com/watch?v=Z1ODswO3G_A",
+      "timestamp": "00:01:19"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

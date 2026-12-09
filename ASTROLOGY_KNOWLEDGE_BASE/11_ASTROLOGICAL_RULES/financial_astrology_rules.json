@@ -1,0 +1,21 @@
+[
+  {
+    "rule_id": "FINANC-001",
+    "rule_name": "Financial Independence",
+    "domain": "Financial Astrology",
+    "description": "Individuals with Ketu in the eighth house may struggle to receive financial support from family.",
+    "conditions": [],
+    "interpretation": "They often have to earn money independently.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 82,
+      "video_id": "HoPu5ujvnKU",
+      "video_title": "Ketu in Eighth House in Astrology/Vedic Astrology Classes - 81",
+      "video_url": "https://www.youtube.com/watch?v=HoPu5ujvnKU",
+      "timestamp": "00:02:50"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

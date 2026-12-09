@@ -1,0 +1,250 @@
+{
+  "video_metadata": {
+    "sequence_number": 36,
+    "video_id": "A8w6ZPTwY_s",
+    "title": "Vedic Astrology Classes - 36",
+    "url": "https://www.youtube.com/watch?v=A8w6ZPTwY_s",
+    "duration_seconds": 300,
+    "duration_formatted": "00:05:00",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 27000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 106,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Influence of Planets in the First House",
+  "subtopics": [
+    "Mercury in the First House",
+    "Jupiter in the First House",
+    "Venus in the First House",
+    "Debilitation and Malefic Influence"
+  ],
+  "prerequisite_concepts": [
+    "Shad Bal",
+    "Dig Bali"
+  ],
+  "domains_covered": [
+    "Personality Analysis",
+    "Planetary Influence"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Mercury in the First House",
+      "domain": "Personality Analysis",
+      "definition": "The presence of Mercury in the first house indicates various positive personality traits.",
+      "detailed_explanation": "When Mercury is in the first house, it enhances knowledge, intelligence, writing skills, logical thinking, creativity, versatility, calculative abilities, business skills, friendliness, and a youthful appearance.",
+      "fundamental_principles": [
+        "Mercury is dig bali in the first house."
+      ],
+      "rules_and_conditions": [
+        "Mercury gives good results when placed in the first house."
+      ],
+      "astrological_significance": "Mercury's placement signifies a strong intellectual and communicative personality.",
+      "practical_applications": [
+        "Assessing a person's communication skills and intellect."
+      ],
+      "related_concepts": [
+        "Intelligence",
+        "Communication"
+      ],
+      "exceptions_and_limitations": "Mercury may not give good results if debilitated or poorly placed.",
+      "instructor_examples": "None provided.",
+      "important_observations": "The person is fun-loving and spends wisely.",
+      "common_mistakes": "Ignoring the effects of debilitation.",
+      "timestamp": "00:00:19"
+    },
+    {
+      "concept_name": "Jupiter in the First House",
+      "domain": "Personality Analysis",
+      "definition": "The presence of Jupiter in the first house signifies a highly benefic influence on personality.",
+      "detailed_explanation": "Jupiter's placement in the first house indicates good character, kindness, spirituality, intelligence, wealth, respect in society, generosity, simplicity, ambition, patience, and longevity.",
+      "fundamental_principles": [
+        "Jupiter is the most benefic planet and is dig bali in the first house."
+      ],
+      "rules_and_conditions": [
+        "Jupiter gives very good results when placed in the first house."
+      ],
+      "astrological_significance": "Jupiter's influence enhances moral and spiritual qualities.",
+      "practical_applications": [
+        "Evaluating a person's character and social standing."
+      ],
+      "related_concepts": [
+        "Spirituality",
+        "Generosity"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": "None provided.",
+      "important_observations": "Presence of Jupiter contributes to a long life.",
+      "common_mistakes": "Overlooking Jupiter's benefic nature.",
+      "timestamp": "00:01:55"
+    },
+    {
+      "concept_name": "Venus in the First House",
+      "domain": "Personality Analysis",
+      "definition": "The presence of Venus in the first house indicates an attractive personality.",
+      "detailed_explanation": "When Venus is in the first house, it enhances beauty, soft-spokenness, enjoyment of material pleasures, good dressing sense, and personal hygiene.",
+      "fundamental_principles": [
+        "Venus enhances attractiveness and enjoyment of life."
+      ],
+      "rules_and_conditions": [
+        "Venus gives good results when placed in the first house."
+      ],
+      "astrological_significance": "Venus's influence signifies charm and a love for aesthetics.",
+      "practical_applications": [
+        "Assessing a person's social appeal and lifestyle."
+      ],
+      "related_concepts": [
+        "Beauty",
+        "Aesthetics"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": "None provided.",
+      "important_observations": "The person indulges in cosmetics and jewelry.",
+      "common_mistakes": "Neglecting the impact of Venus's placement.",
+      "timestamp": "00:03:17"
+    },
+    {
+      "concept_name": "Debilitation and Malefic Influence",
+      "domain": "Planetary Influence",
+      "definition": "A planet may not give good results if it is debilitated or placed unfavorably.",
+      "detailed_explanation": "If a planet is the lord of the sixth, eighth, or twelfth house and is placed in the first house, it may lead to health issues.",
+      "fundamental_principles": [
+        "Debilitated planets do not yield positive results."
+      ],
+      "rules_and_conditions": [
+        "Planets in the first house that are lords of malefic houses can have negative effects."
+      ],
+      "astrological_significance": "This principle highlights the importance of house rulership in determining outcomes.",
+      "practical_applications": [
+        "Identifying potential health issues based on planetary placements."
+      ],
+      "related_concepts": [
+        "Health",
+        "House Rulership"
+      ],
+      "exceptions_and_limitations": "Specific to the lords of the sixth, eighth, or twelfth houses.",
+      "instructor_examples": "None provided.",
+      "important_observations": "Health issues may arise from certain planetary placements.",
+      "common_mistakes": "Failing to consider house rulership in analysis.",
+      "timestamp": "00:04:06"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Presence of planets in the first house.",
+      "first_factors_examined": [
+        "Mercury",
+        "Jupiter",
+        "Venus"
+      ],
+      "relationships_considered": [
+        "Planetary characteristics and personality traits."
+      ],
+      "factor_combination_logic": "Assessing the nature of the planet and its placement.",
+      "conclusion_derivation": "Determining personality traits based on planetary influence.",
+      "interpretation_modifiers": [
+        "Debilitation and house rulership."
+      ],
+      "exceptions_to_check": [
+        "Malefic house lords in the first house."
+      ],
+      "timestamp": "00:00:19"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Positive Influence of Mercury, Jupiter, and Venus",
+      "domain": "Personality Analysis",
+      "description": "Mercury, Jupiter, and Venus in the first house yield positive personality traits.",
+      "conditions": [
+        "Planet must not be debilitated.",
+        "Planet must not be the lord of the sixth, eighth, or twelfth house."
+      ],
+      "interpretation": "These planets enhance intelligence, character, and attractiveness.",
+      "exceptions": [
+        "If the planet is the lord of a malefic house."
+      ],
+      "dependencies": [
+        "Planetary placement and condition."
+      ],
+      "timestamp": "00:04:06"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Planet representing intelligence and communication.",
+        "timestamp": "00:00:19"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Most benefic planet associated with wisdom and spirituality.",
+        "timestamp": "00:01:55"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Planet of beauty and material pleasures.",
+        "timestamp": "00:03:17"
+      },
+      {
+        "name": "First House",
+        "category": "House",
+        "description": "House representing self and personality.",
+        "timestamp": "00:00:19"
+      },
+      {
+        "name": "Debilitation",
+        "category": "Concept",
+        "description": "Condition where a planet is weakened.",
+        "timestamp": "00:04:06"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Mercury",
+        "relationship_type": "signifies",
+        "target_name": "Intelligence",
+        "conditions": [],
+        "timestamp": "00:00:19"
+      },
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "signifies",
+        "target_name": "Wisdom",
+        "conditions": [],
+        "timestamp": "00:01:55"
+      },
+      {
+        "source_name": "Venus",
+        "relationship_type": "signifies",
+        "target_name": "Beauty",
+        "conditions": [],
+        "timestamp": "00:03:17"
+      },
+      {
+        "source_name": "First House",
+        "relationship_type": "modifies",
+        "target_name": "Personality",
+        "conditions": [],
+        "timestamp": "00:00:19"
+      },
+      {
+        "source_name": "Debilitation",
+        "relationship_type": "cancels",
+        "target_name": "Positive Influence",
+        "conditions": [],
+        "timestamp": "00:04:06"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

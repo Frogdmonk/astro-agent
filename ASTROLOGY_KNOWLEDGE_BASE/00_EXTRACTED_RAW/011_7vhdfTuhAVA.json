@@ -1,0 +1,119 @@
+{
+  "video_metadata": {
+    "sequence_number": 11,
+    "video_id": "7vhdfTuhAVA",
+    "title": "Vedic Astrology Classes - 11",
+    "url": "https://www.youtube.com/watch?v=7vhdfTuhAVA",
+    "duration_seconds": 271,
+    "duration_formatted": "00:04:31",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 69000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "de",
+    "segment_count": 66,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Influence of Venus in Vedic Astrology",
+  "subtopics": [
+    "Personality Traits Associated with Venus",
+    "Venus and Relationships",
+    "Venus and Material Wealth",
+    "Venus in Arts and Culture"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrological Influence",
+    "Personality Analysis",
+    "Relationship Dynamics",
+    "Material Prosperity"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Venus (शुक्र)",
+      "domain": "Astrological Influence",
+      "definition": "Venus is the planet associated with love, attraction, and beauty.",
+      "detailed_explanation": "The influence of Venus gives individuals an attractive magnetic personality, often characterized by a dark complexion, beautiful eyes, and a soft voice. Venus is crucial for marriage and represents various aspects of relationships and partnerships.",
+      "fundamental_principles": [
+        "Venus signifies love and attraction.",
+        "Venus influences personal relationships and partnerships."
+      ],
+      "rules_and_conditions": [
+        "Venus represents both romantic and business partnerships.",
+        "Venus is linked to beauty, vitality, and prosperity."
+      ],
+      "astrological_significance": "Venus plays a significant role in determining the quality of relationships and the aesthetic aspects of life.",
+      "practical_applications": [
+        "Understanding Venus can help in relationship counseling.",
+        "Venus's influence can guide choices in artistic and cultural pursuits."
+      ],
+      "related_concepts": [
+        "Mars (मंगल)",
+        "Jupiter (बृहस्पति)",
+        "Saturn (शनि)"
+      ],
+      "exceptions_and_limitations": "The effects of Venus can vary based on its placement in the natal chart.",
+      "instructor_examples": [
+        "Individuals with strong Venus influence may excel in arts and beauty-related fields."
+      ],
+      "important_observations": "Venus is also associated with material wealth, including properties and luxury items.",
+      "common_mistakes": "Overlooking Venus's influence in personal and professional relationships can lead to misunderstandings.",
+      "timestamp": "00:00:31"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "The discussion begins with the characteristics of Venus.",
+      "first_factors_examined": [
+        "Physical appearance influenced by Venus",
+        "Personality traits associated with Venus"
+      ],
+      "relationships_considered": [
+        "Venus's role in marriage and partnerships",
+        "Venus's influence on material wealth"
+      ],
+      "factor_combination_logic": "Combining the traits of Venus with other planetary influences provides a holistic view.",
+      "conclusion_derivation": "The overall impact of Venus on personality and relationships is significant.",
+      "interpretation_modifiers": [
+        "Placement of Venus in the natal chart",
+        "Aspects from other planets"
+      ],
+      "exceptions_to_check": "Consider the specific house placement of Venus for personalized interpretations.",
+      "timestamp": "00:00:11"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Venus (शुक्र)",
+        "category": "Planet",
+        "description": "The planet associated with love, beauty, and attraction.",
+        "timestamp": "00:00:31"
+      },
+      {
+        "name": "Mars (मंगल)",
+        "category": "Planet",
+        "description": "The planet associated with energy and aggression.",
+        "timestamp": "00:00:22"
+      },
+      {
+        "name": "Jupiter (बृहस्पति)",
+        "category": "Planet",
+        "description": "The planet associated with wisdom and expansion.",
+        "timestamp": "00:00:28"
+      },
+      {
+        "name": "Saturn (शनि)",
+        "category": "Planet",
+        "description": "The planet associated with discipline and structure.",
+        "timestamp": "00:03:25"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

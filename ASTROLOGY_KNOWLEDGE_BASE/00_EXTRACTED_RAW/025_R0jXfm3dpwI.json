@@ -1,0 +1,284 @@
+{
+  "video_metadata": {
+    "sequence_number": 25,
+    "video_id": "R0jXfm3dpwI",
+    "title": "Vedic Astrology Classes - 25",
+    "url": "https://www.youtube.com/watch?v=R0jXfm3dpwI",
+    "duration_seconds": 404,
+    "duration_formatted": "00:06:44",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 56000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 112,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Lords of the 12 Houses in Vedic Astrology",
+  "subtopics": [
+    "North Indian Birth Chart",
+    "South Indian Birth Chart",
+    "Identification of House Lords"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Horoscope",
+    "Knowledge of Zodiac Signs (Rashis)",
+    "Familiarity with Birth Chart Formats"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Horoscopic Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Lords of the Houses",
+      "domain": "Vedic Astrology",
+      "definition": "The planet that governs the sign (Rashi) placed in a particular house of a birth chart.",
+      "detailed_explanation": "The Lord of a house in a birth chart is determined by the sign that occupies that house. For example, if the third house is occupied by Libra (Tula Rashi), then the Lord of the third house is Venus.",
+      "fundamental_principles": [
+        "Each house in a birth chart is associated with a specific sign.",
+        "The ruling planet of that sign is considered the Lord of the house."
+      ],
+      "rules_and_conditions": [
+        "The Lords of the houses depend on the date, time, and place of birth."
+      ],
+      "astrological_significance": "The Lords of the houses influence various aspects of life represented by those houses.",
+      "practical_applications": [
+        "Identifying the Lords helps in interpreting the birth chart.",
+        "Understanding the influence of planets on different life areas."
+      ],
+      "related_concepts": [
+        "Zodiac Signs (Rashis)",
+        "Birth Chart Formats"
+      ],
+      "exceptions_and_limitations": "The Lords are fixed in South Indian charts, while they vary in North Indian charts based on birth details.",
+      "instructor_examples": [
+        "If the third house is Libra, the Lord is Venus.",
+        "In a South Indian chart, the first house is always Aries, ruled by Mars."
+      ],
+      "important_observations": "The first house in a South Indian chart is always ruled by Mars, while the Lords in North Indian charts depend on the individual's birth details.",
+      "common_mistakes": "Confusing the Lords of houses between North and South Indian formats.",
+      "timestamp": "00:00:31"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Identification of the Lords of the 12 houses in a birth chart.",
+      "first_factors_examined": [
+        "The sign occupying each house."
+      ],
+      "relationships_considered": [
+        "The relationship between signs and their ruling planets."
+      ],
+      "factor_combination_logic": "Combining the sign placements with their respective ruling planets to determine house Lords.",
+      "conclusion_derivation": "The Lords of the houses are derived based on the signs present in each house.",
+      "interpretation_modifiers": [
+        "Date, time, and place of birth."
+      ],
+      "exceptions_to_check": [
+        "Differences between North Indian and South Indian chart formats."
+      ],
+      "timestamp": "00:01:14"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Identification of House Lords",
+      "domain": "Vedic Astrology",
+      "description": "The Lord of a house is determined by the sign placed in that house.",
+      "conditions": [
+        "The sign must be identified for each house."
+      ],
+      "interpretation": "The ruling planet of the sign is the Lord of the house.",
+      "exceptions": [
+        "In South Indian charts, the Lords are fixed."
+      ],
+      "dependencies": [
+        "Date, time, and place of birth."
+      ],
+      "timestamp": "00:01:20"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Birth Chart Analysis",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Date of birth: January 28th, 1935; Time of birth: 17:11:01; Place of birth: lnno, Uttar Pradesh, India.",
+      "analytical_steps": [
+        "Identify the ascendant and the signs occupying each house.",
+        "Determine the Lords based on the signs."
+      ],
+      "rules_applied": [
+        "Identification of House Lords based on sign placements."
+      ],
+      "conclusion": "The Lords of the houses are Moon (1st), Sun (2nd), Mercury (3rd), Venus (4th), Mars (5th), Jupiter (6th), Saturn (7th & 8th), Jupiter (9th), Mars (10th), Venus (11th), Mercury (12th).",
+      "timestamp": "00:05:03"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Aries",
+        "category": "ZodiacSign",
+        "description": "The first sign of the zodiac, ruled by Mars.",
+        "timestamp": "00:02:20"
+      },
+      {
+        "name": "Taurus",
+        "category": "ZodiacSign",
+        "description": "The second sign of the zodiac, ruled by Venus.",
+        "timestamp": "00:03:07"
+      },
+      {
+        "name": "Gemini",
+        "category": "ZodiacSign",
+        "description": "The third sign of the zodiac, ruled by Mercury.",
+        "timestamp": "00:03:12"
+      },
+      {
+        "name": "Cancer",
+        "category": "ZodiacSign",
+        "description": "The fourth sign of the zodiac, ruled by the Moon.",
+        "timestamp": "00:03:21"
+      },
+      {
+        "name": "Leo",
+        "category": "ZodiacSign",
+        "description": "The fifth sign of the zodiac, ruled by the Sun.",
+        "timestamp": "00:03:27"
+      },
+      {
+        "name": "Virgo",
+        "category": "ZodiacSign",
+        "description": "The sixth sign of the zodiac, ruled by Mercury.",
+        "timestamp": "00:03:36"
+      },
+      {
+        "name": "Libra",
+        "category": "ZodiacSign",
+        "description": "The seventh sign of the zodiac, ruled by Venus.",
+        "timestamp": "00:03:44"
+      },
+      {
+        "name": "Scorpio",
+        "category": "ZodiacSign",
+        "description": "The eighth sign of the zodiac, ruled by Mars.",
+        "timestamp": "00:03:52"
+      },
+      {
+        "name": "Sagittarius",
+        "category": "ZodiacSign",
+        "description": "The ninth sign of the zodiac, ruled by Jupiter.",
+        "timestamp": "00:03:59"
+      },
+      {
+        "name": "Capricorn",
+        "category": "ZodiacSign",
+        "description": "The tenth sign of the zodiac, ruled by Saturn.",
+        "timestamp": "00:04:07"
+      },
+      {
+        "name": "Aquarius",
+        "category": "ZodiacSign",
+        "description": "The eleventh sign of the zodiac, ruled by Saturn.",
+        "timestamp": "00:04:13"
+      },
+      {
+        "name": "Pisces",
+        "category": "ZodiacSign",
+        "description": "The twelfth sign of the zodiac, ruled by Jupiter.",
+        "timestamp": "00:04:18"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Aries",
+        "relationship_type": "rules",
+        "target_name": "1st House",
+        "conditions": [],
+        "timestamp": "00:02:20"
+      },
+      {
+        "source_name": "Taurus",
+        "relationship_type": "rules",
+        "target_name": "2nd House",
+        "conditions": [],
+        "timestamp": "00:03:07"
+      },
+      {
+        "source_name": "Gemini",
+        "relationship_type": "rules",
+        "target_name": "3rd House",
+        "conditions": [],
+        "timestamp": "00:03:12"
+      },
+      {
+        "source_name": "Cancer",
+        "relationship_type": "rules",
+        "target_name": "4th House",
+        "conditions": [],
+        "timestamp": "00:03:21"
+      },
+      {
+        "source_name": "Leo",
+        "relationship_type": "rules",
+        "target_name": "5th House",
+        "conditions": [],
+        "timestamp": "00:03:27"
+      },
+      {
+        "source_name": "Virgo",
+        "relationship_type": "rules",
+        "target_name": "6th House",
+        "conditions": [],
+        "timestamp": "00:03:36"
+      },
+      {
+        "source_name": "Libra",
+        "relationship_type": "rules",
+        "target_name": "7th House",
+        "conditions": [],
+        "timestamp": "00:03:44"
+      },
+      {
+        "source_name": "Scorpio",
+        "relationship_type": "rules",
+        "target_name": "8th House",
+        "conditions": [],
+        "timestamp": "00:03:52"
+      },
+      {
+        "source_name": "Sagittarius",
+        "relationship_type": "rules",
+        "target_name": "9th House",
+        "conditions": [],
+        "timestamp": "00:03:59"
+      },
+      {
+        "source_name": "Capricorn",
+        "relationship_type": "rules",
+        "target_name": "10th House",
+        "conditions": [],
+        "timestamp": "00:04:07"
+      },
+      {
+        "source_name": "Aquarius",
+        "relationship_type": "rules",
+        "target_name": "11th House",
+        "conditions": [],
+        "timestamp": "00:04:13"
+      },
+      {
+        "source_name": "Pisces",
+        "relationship_type": "rules",
+        "target_name": "12th House",
+        "conditions": [],
+        "timestamp": "00:04:18"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

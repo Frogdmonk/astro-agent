@@ -1,0 +1,176 @@
+{
+  "video_metadata": {
+    "sequence_number": 74,
+    "video_id": "V0qAo8TLG7Y",
+    "title": "Sun in Eighth House in Astrology/Vedic Astrology Classes - 73",
+    "url": "https://www.youtube.com/watch?v=V0qAo8TLG7Y",
+    "duration_seconds": 194,
+    "duration_formatted": "00:03:14",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 9200,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 51,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Sun in Eighth House in Vedic Astrology",
+  "subtopics": [
+    "Eighth House Significance",
+    "Sun's Influence in Eighth House"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Birth Chart",
+    "Basic Planetary Significance"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Eighth House",
+      "domain": "Vedic Astrology",
+      "definition": "The eighth house of a birth chart is associated with age, diseases, accidents, secrets, and inherited wealth.",
+      "detailed_explanation": "The eighth house is consulted for various life aspects including long or incurable diseases, accidents, obstacles, sudden ups and downs, secrets, research, mystic sciences, and unearned income.",
+      "fundamental_principles": [
+        "Age",
+        "Health Issues",
+        "Inherited Wealth"
+      ],
+      "rules_and_conditions": [
+        "Consulted for spouse's family and savings"
+      ],
+      "astrological_significance": "Represents deep transformations and hidden aspects of life.",
+      "practical_applications": [
+        "Analyzing health and financial matters",
+        "Understanding family dynamics"
+      ],
+      "related_concepts": [
+        "Second House",
+        "Malefic Planets"
+      ],
+      "exceptions_and_limitations": [
+        "Depends on the strength of planets in the eighth house"
+      ],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:21"
+    },
+    {
+      "concept_name": "Sun in Eighth House",
+      "domain": "Vedic Astrology",
+      "definition": "The presence of Sun in the eighth house indicates a magnetic personality and strong leadership qualities.",
+      "detailed_explanation": "When the Sun is placed in the eighth house, it bestows the individual with a magnetic personality, good leadership qualities, and the ability to influence others. However, it also brings challenges such as potential health issues and conflicts in family matters.",
+      "fundamental_principles": [
+        "Leadership",
+        "Influence",
+        "Health Risks"
+      ],
+      "rules_and_conditions": [
+        "Aspects the second house",
+        "May lead to harsh language and family disputes"
+      ],
+      "astrological_significance": "Sun is considered a malefic in this position, which can lead to health problems and financial caution.",
+      "practical_applications": [
+        "Assessing personality traits",
+        "Understanding family relationships"
+      ],
+      "related_concepts": [
+        "Malefic Planets",
+        "Second House"
+      ],
+      "exceptions_and_limitations": [
+        "Strong position of Sun can minimize negative effects"
+      ],
+      "instructor_examples": [],
+      "important_observations": [
+        "Careful attention to money matters is advised."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:01:05"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the eighth house and the Sun's placement.",
+      "first_factors_examined": [
+        "Eighth house characteristics",
+        "Sun's qualities"
+      ],
+      "relationships_considered": [
+        "Sun's aspects on the second house"
+      ],
+      "factor_combination_logic": "Combining the traits of the Sun with the implications of the eighth house.",
+      "conclusion_derivation": "Evaluating the overall impact of Sun's placement in the eighth house.",
+      "interpretation_modifiers": [
+        "Strength of Sun's position"
+      ],
+      "exceptions_to_check": [
+        "Health issues and financial caution"
+      ],
+      "timestamp": "00:01:05"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Sun's Influence in Eighth House",
+      "domain": "Vedic Astrology",
+      "description": "The Sun in the eighth house influences personality and health.",
+      "conditions": [
+        "Sun is in the eighth house",
+        "Aspects the second house"
+      ],
+      "interpretation": "Can lead to a magnetic personality but also health issues.",
+      "exceptions": [
+        "Strong position of Sun can reduce negative effects."
+      ],
+      "dependencies": [
+        "Strength of Sun",
+        "Overall chart analysis"
+      ],
+      "timestamp": "00:01:05"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Eighth House",
+        "category": "House",
+        "description": "House associated with age, diseases, secrets, and inherited wealth.",
+        "timestamp": "00:00:21"
+      },
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents authority, leadership, and power.",
+        "timestamp": "00:01:15"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "placed_in",
+        "target_name": "Eighth House",
+        "conditions": [
+          "Influences personality and health"
+        ],
+        "timestamp": "00:01:05"
+      },
+      {
+        "source_name": "Eighth House",
+        "relationship_type": "aspects",
+        "target_name": "Second House",
+        "conditions": [
+          "May lead to conflicts and harsh language"
+        ],
+        "timestamp": "00:02:04"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

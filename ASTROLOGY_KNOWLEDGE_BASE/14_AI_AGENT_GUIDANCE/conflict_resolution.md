@@ -1,0 +1,41 @@
+# Conflicts & Exceptions
+- **Ruling Planets** (Seq 013): The Sun and Moon are the lords of only one zodiac sign each.
+- **Body Types** (Seq 016): Individuals may exhibit traits from multiple body types.
+- **Sun's Transit Dates** (Seq 018): The transition dates may vary each year.
+- **House Locations** (Seq 022): The locations of houses never change.
+- **First House Assignment** (Seq 023): The first house varies based on individual birth details.
+- **Combust Planets** (Seq 029): Rahu and Ketu do not become combust.
+- **Retrograde Planets** (Seq 030): Sun and Moon are never retrograde.
+- **Retrograde Planets** (Seq 030): Rahu and Ketu are always retrograde.
+- **Lagna Interpretation** (Seq 034): Traits associated with Lagna may vary based on planetary positions.
+- **Sun's Health Implications** (Seq 035): If Sun is the lord of the 6th, 8th, or 12th house, health issues may arise.
+- **Moon's Health Implications** (Seq 035): If Moon is the lord of the 6th, 8th, or 12th house, health issues may arise.
+- **Mars' Health Implications** (Seq 035): If Mars is the lord of the 6th, 8th, or 12th house, health issues may arise.
+- **Jupiter in Third House** (Seq 042): Jupiter is considered beneficial but less impactful in the third house.
+- **Rahu in Fourth House** (Seq 052): Not all individuals with Rahu will experience negative outcomes.
+- **Ketu in Fourth House** (Seq 052): Not all individuals with Ketu will prefer financial independence.
+- **Afflicted Mercury** (Seq 068): Afflicted Mercury can lead to poor relationship outcomes.
+- **Jupiter's Condition** (Seq 069): Afflicted or debilitated Jupiter leads to negative outcomes.
+- **Afflicted Venus** (Seq 070): Afflicted Venus may lead to negative outcomes in marriage.
+- **Saturn's Affliction** (Seq 071): Afflicted Saturn in the 7th house may lead to trust issues.
+- **Mangal Dosh** (Seq 076): Mangal Dosh is primarily significant for marriage.
+- **Moon's Influence** (Seq 085): If the Moon is afflicted, the person may not be ritualistic.
+- **Afflicted Rahu** (Seq 091): Afflicted Rahu may lead to unlawful activities.
+- **10th House Influence** (Seq 093): Malefic influences can negate the positive effects of benefic planets.
+- **Debilitated Jupiter** (Seq 098): Debilitated Jupiter leads to poor outcomes in the 10th house.
+- **Debilitated Venus** (Seq 099): Debilitated Venus leads to negative outcomes in professional life.
+- **Father-Son Relationship** (Seq 100): Saturn's influence can lead to strained relations with the father.
+- **Ketu's Influence** (Seq 102): Ketu can lead to both positive and negative outcomes in professional life.
+- **Health Problems** (Seq 103): The eleventh house can indicate health problems during certain planetary periods.
+- **Sun in Eleventh House** (Seq 104): Relations with elder siblings may be strained.
+- **Emotional Well-being** (Seq 105): Afflicted Moon can lead to emotional instability.
+- **Trik Lords** (Seq 117): Trik lords can yield positive results under certain conditions.
+- **Kendradhipati Dosha** (Seq 120): Kendradhipati Dosha is not an affliction.
+- **Negative Yogas** (Seq 121): Some yogas yield negative results.
+- **Gaj Kesari Yoga Effectiveness** (Seq 123): Not everyone with Gaj Kesari Yoga enjoys royal comforts.
+- **Debilitated Planets** (Seq 125): Debilitated planets weaken Gajkesari Yoga.
+- **Rajyoga Formation** (Seq 129): Rajyoga is not formed if both involved lords are only Kendra lords.
+- **Harsha Vipreet Rajyoga** (Seq 131): If the sixth lord is in the sixth house, the yoga is not formed.
+- **Saral Vipreet Rajyoga** (Seq 131): If the eighth lord is in the eighth house, the yoga is not formed.
+- **Vimal Vipreet Rajyoga** (Seq 131): If the twelfth lord is in the twelfth house, the yoga is not formed.
+- **Debilitation Cancellation** (Seq 133): Debilitation cancellation may not always yield positive results.

@@ -1,0 +1,176 @@
+{
+  "video_metadata": {
+    "sequence_number": 60,
+    "video_id": "QNkntgfmscw",
+    "title": "Vedic Astrology Classes - 59 Sixth House",
+    "url": "https://www.youtube.com/watch?v=QNkntgfmscw",
+    "duration_seconds": 362,
+    "duration_formatted": "00:06:02",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 9200,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 76,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Sixth House in Vedic Astrology",
+  "subtopics": [
+    "Mars in Sixth House",
+    "Mercury in Sixth House"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Sixth House",
+      "domain": "Vedic Astrology",
+      "definition": "The sixth house of a birth chart is primarily consulted for matters related to diseases, conflicts, and competition.",
+      "detailed_explanation": "The sixth house represents curable diseases, wounds, accidents, conflicts, obstacles, enemies, litigation, debt, war, medicine, and profession.",
+      "fundamental_principles": [
+        "Consultation for diseases and conflicts",
+        "Influence of planets in the sixth house"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The sixth house is significant for understanding health issues and challenges in professional life.",
+      "practical_applications": [
+        "Assessing health risks",
+        "Understanding professional challenges"
+      ],
+      "related_concepts": [
+        "Mars",
+        "Mercury"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:20"
+    },
+    {
+      "concept_name": "Mars in Sixth House",
+      "domain": "Vedic Astrology",
+      "definition": "Mars in the sixth house is associated with courage, valor, and the ability to overcome obstacles.",
+      "detailed_explanation": "Mars is comfortable in the sixth house and helps individuals win conflicts, litigation, and competition. It enhances administrative skills and a sense of justice.",
+      "fundamental_principles": [
+        "Mars represents physical energy and courage",
+        "Mars aids in overcoming enemies and obstacles"
+      ],
+      "rules_and_conditions": [
+        "Well-placed Mars (own house, Mooltrikona, or exalted) is beneficial.",
+        "Afflicted or debilitated Mars can lead to problems."
+      ],
+      "astrological_significance": "A strong Mars in the sixth house can indicate success in competitive fields and legal matters.",
+      "practical_applications": [
+        "Career in law or medicine",
+        "Sports and competition"
+      ],
+      "related_concepts": [
+        "Justice",
+        "Competition"
+      ],
+      "exceptions_and_limitations": "If Mars is afflicted, the individual should avoid litigation and violent situations.",
+      "instructor_examples": [
+        "A lawyer with Mars in the sixth house fights for justice.",
+        "A doctor with Mars in the sixth house provides the best treatment."
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:54"
+    },
+    {
+      "concept_name": "Mercury in Sixth House",
+      "domain": "Vedic Astrology",
+      "definition": "Mercury in the sixth house is associated with miscommunication and tension in relationships.",
+      "detailed_explanation": "Mercury is a benefic planet but does not feel comfortable in the sixth house, leading to potential obstacles and conflicts at work and home.",
+      "fundamental_principles": [
+        "Mercury represents intelligence and communication",
+        "Placement in the sixth house can lead to challenges"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Mercury's placement can affect educational pursuits and interpersonal relationships.",
+      "practical_applications": [
+        "Conflict resolution",
+        "Attention to detail in work"
+      ],
+      "related_concepts": [
+        "Intelligence",
+        "Communication"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [
+        "Individuals may face health issues related to skin, stomach, speech, or the nervous system."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:03:38"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the sixth house in a birth chart.",
+      "first_factors_examined": [
+        "Planets in the sixth house"
+      ],
+      "relationships_considered": [
+        "Impact of Mars and Mercury on health and profession"
+      ],
+      "factor_combination_logic": "Analyzing the effects of well-placed versus afflicted planets.",
+      "conclusion_derivation": "Determining the implications of planetary placements on health and professional life.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [
+        "Afflictions to Mars and Mercury"
+      ],
+      "timestamp": "00:00:20"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sixth House",
+        "category": "House",
+        "description": "Represents diseases, conflicts, and competition.",
+        "timestamp": "00:00:20"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Represents courage, valor, and physical energy.",
+        "timestamp": "00:00:54"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Represents intelligence and communication.",
+        "timestamp": "00:03:38"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Mars",
+        "relationship_type": "modifies",
+        "target_name": "Sixth House",
+        "conditions": [
+          "Well-placed Mars enhances success in conflicts."
+        ],
+        "timestamp": "00:00:54"
+      },
+      {
+        "source_name": "Mercury",
+        "relationship_type": "modifies",
+        "target_name": "Sixth House",
+        "conditions": [
+          "Mercury's placement can lead to miscommunication and obstacles."
+        ],
+        "timestamp": "00:03:38"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

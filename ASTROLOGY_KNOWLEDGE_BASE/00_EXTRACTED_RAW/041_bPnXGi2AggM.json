@@ -1,0 +1,180 @@
+{
+  "video_metadata": {
+    "sequence_number": 41,
+    "video_id": "bPnXGi2AggM",
+    "title": "Vedic Astrology Classes - 41",
+    "url": "https://www.youtube.com/watch?v=bPnXGi2AggM",
+    "duration_seconds": 216,
+    "duration_formatted": "00:03:36",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 16000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 50,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Second House in Vedic Astrology",
+  "subtopics": [
+    "Saturn in Second House",
+    "Rahu in Second House",
+    "Ketu in Second House"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of planetary significations",
+    "Basic knowledge of house meanings"
+  ],
+  "domains_covered": [
+    "Natal Astrology",
+    "Planetary Influence"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Saturn in Second House",
+      "domain": "Natal Astrology",
+      "definition": "Saturn's placement in the second house indicates specific personality traits and life challenges.",
+      "detailed_explanation": "When Saturn is in the second house, the individual tends to be a silent worker, often not speaking much. They may experience difficulties in accumulating savings and need to work hard for financial stability, facing ups and downs in their career and family life.",
+      "fundamental_principles": [
+        "Saturn is a natural malefic",
+        "Second house relates to wealth and family"
+      ],
+      "rules_and_conditions": [
+        "If Saturn is in signs 7, 10, or 11, the individual can expect extremely good results.",
+        "If the ascendant is 1, 2, or 3, or 7, Saturn delivers good results.",
+        "If the ascendant is 4, 5, 8, or 12, there may be numerous problems."
+      ],
+      "astrological_significance": "Saturn's placement can indicate challenges in wealth accumulation and family dynamics.",
+      "practical_applications": [
+        "Career counseling",
+        "Financial planning"
+      ],
+      "related_concepts": [
+        "Wealth",
+        "Family stress"
+      ],
+      "exceptions_and_limitations": "Good results are contingent on the ascendant and sign placement.",
+      "instructor_examples": [
+        "Saturn in second house with ascendant 1-3 or 7 yields wealth."
+      ],
+      "important_observations": "Saturn's influence can lead to a hardworking nature but also to stress.",
+      "common_mistakes": "Assuming Saturn always brings negative results without considering sign and ascendant.",
+      "timestamp": "00:00:10"
+    },
+    {
+      "concept_name": "Rahu in Second House",
+      "domain": "Natal Astrology",
+      "definition": "Rahu's placement in the second house can lead to specific behavioral traits and challenges.",
+      "detailed_explanation": "Rahu is a natural malefic, and when placed in the second house, it can result in a harsh and rude tone. The individual may resort to unfair means to earn money and could face health issues related to the face and mouth.",
+      "fundamental_principles": [
+        "Rahu is a natural malefic",
+        "Second house relates to wealth and communication"
+      ],
+      "rules_and_conditions": [
+        "If Rahu is with benefic planets, it may behave like a benefic.",
+        "Slightly better results can be expected if Rahu is in signs 2, 6, 7, 10, or 11."
+      ],
+      "astrological_significance": "Rahu's influence can lead to challenges in communication and ethical behavior.",
+      "practical_applications": [
+        "Behavioral analysis",
+        "Health counseling"
+      ],
+      "related_concepts": [
+        "Addiction",
+        "Family stress"
+      ],
+      "exceptions_and_limitations": "Rahu's behavior can change based on its conjunction with benefic planets.",
+      "instructor_examples": [
+        "Rahu in second house may lead to addiction issues."
+      ],
+      "important_observations": "Rahu can create stress in family life.",
+      "common_mistakes": "Overlooking the impact of benefic conjunctions with Rahu.",
+      "timestamp": "00:01:34"
+    },
+    {
+      "concept_name": "Ketu in Second House",
+      "domain": "Natal Astrology",
+      "definition": "Ketu's placement in the second house can influence personality and wealth.",
+      "detailed_explanation": "Ketu is also a natural malefic, and when placed in the second house, it can lead to a harsh tone and potential health issues similar to Rahu. However, Ketu can act like a benefic if placed in favorable signs.",
+      "fundamental_principles": [
+        "Ketu is a natural malefic",
+        "Second house relates to wealth and communication"
+      ],
+      "rules_and_conditions": [
+        "If Ketu is in signs 1, 3, 5, 6, 9, or 12, it can yield very good results."
+      ],
+      "astrological_significance": "Ketu's influence can lead to a soft-spoken nature and wealth accumulation.",
+      "practical_applications": [
+        "Wealth management",
+        "Communication skills training"
+      ],
+      "related_concepts": [
+        "Wealth",
+        "Social status"
+      ],
+      "exceptions_and_limitations": "Ketu's positive effects depend on its sign placement.",
+      "instructor_examples": [
+        "Ketu in second house in favorable signs leads to wealth."
+      ],
+      "important_observations": "Ketu can enhance social status and attractiveness.",
+      "common_mistakes": "Ignoring the positive potential of Ketu based on its sign placement.",
+      "timestamp": "00:02:40"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Placement of planets in the second house.",
+      "first_factors_examined": [
+        "Planetary nature (malefic or benefic)",
+        "Ascendant sign"
+      ],
+      "relationships_considered": [
+        "Planetary aspects",
+        "Sign placements"
+      ],
+      "factor_combination_logic": "Combining the nature of the planet with the ascendant and sign.",
+      "conclusion_derivation": "Determining the overall impact based on the combination of factors.",
+      "interpretation_modifiers": [
+        "Ascendant sign",
+        "Sign of the planet"
+      ],
+      "exceptions_to_check": [
+        "Benefic conjunctions with malefics"
+      ],
+      "timestamp": "00:00:10"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Natural malefic influencing hard work and savings.",
+        "timestamp": "00:00:22"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Natural malefic influencing communication and ethical behavior.",
+        "timestamp": "00:01:34"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "Natural malefic influencing wealth and social status.",
+        "timestamp": "00:02:40"
+      },
+      {
+        "name": "Second House",
+        "category": "House",
+        "description": "House of wealth, family, and communication.",
+        "timestamp": "00:00:10"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

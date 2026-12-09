@@ -1,0 +1,161 @@
+{
+  "video_metadata": {
+    "sequence_number": 88,
+    "video_id": "_aDpo9vhWVI",
+    "title": "Vedic Astrology Classes - 87 Ninth House in Astrology",
+    "url": "https://www.youtube.com/watch?v=_aDpo9vhWVI",
+    "duration_seconds": 521,
+    "duration_formatted": "00:08:41",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 5600,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 113,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Ninth House in Vedic Astrology",
+  "subtopics": [
+    "Luck",
+    "Religion",
+    "Higher Learning",
+    "Father and Teacher Influence"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrology",
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Ninth House",
+      "domain": "Vedic Astrology",
+      "definition": "The ninth house of a birth chart represents luck, religion, and higher learning.",
+      "detailed_explanation": "The ninth house is primarily consulted for matters related to luck, religion, religious activities, law, father, teacher, high learning, and grandchildren.",
+      "fundamental_principles": [
+        "House of luck",
+        "House of religion"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The presence of Jupiter in the ninth house is significant as Jupiter is considered the most beneficial planet in Vedic Astrology.",
+      "practical_applications": [
+        "Understanding one's luck and religious inclinations",
+        "Assessing relationships with father and teachers"
+      ],
+      "related_concepts": [
+        "Jupiter",
+        "Father",
+        "Teacher"
+      ],
+      "exceptions_and_limitations": "If the significative planet is present in the house itself, it may not deliver maximum good results.",
+      "instructor_examples": [],
+      "important_observations": "Individuals with Jupiter in the ninth house are often knowledgeable, kind-hearted, and have good relations with their father and teachers.",
+      "common_mistakes": "Assuming that the presence of Jupiter guarantees maximum benefits.",
+      "timestamp": "00:00:20"
+    },
+    {
+      "concept_name": "Jupiter in the Ninth House",
+      "domain": "Vedic Astrology",
+      "definition": "Jupiter's presence in the ninth house indicates intelligence, knowledge, and a strong religious inclination.",
+      "detailed_explanation": "Individuals with Jupiter in the ninth house are typically intelligent, knowledgeable, and have a strong inclination towards religion and spirituality. They are often humble and mix well with others.",
+      "fundamental_principles": [
+        "Jupiter as the significator of knowledge and wisdom",
+        "Influence on personality traits"
+      ],
+      "rules_and_conditions": [
+        "If Jupiter is exalted, expect very good results.",
+        "If Jupiter is debilitated, expect poor results."
+      ],
+      "astrological_significance": "Jupiter aspects the first, third, and fifth houses, enhancing qualities related to intelligence, relationships with siblings, and children.",
+      "practical_applications": [
+        "Assessing educational pursuits and spiritual journeys",
+        "Understanding family dynamics"
+      ],
+      "related_concepts": [
+        "Exalted Jupiter",
+        "Debilitated Jupiter"
+      ],
+      "exceptions_and_limitations": "Debilitated Jupiter may lead to following wrong practices despite knowledge.",
+      "instructor_examples": [],
+      "important_observations": "Individuals may blindly follow teachings from their father or teacher, which can lead to a stubborn mindset.",
+      "common_mistakes": "Not recognizing the influence of Jupiter's condition (exalted or debilitated) on the ninth house results.",
+      "timestamp": "00:00:50"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the ninth house in a birth chart.",
+      "first_factors_examined": [
+        "Presence of Jupiter",
+        "Influence of father and teacher"
+      ],
+      "relationships_considered": [
+        "Aspects of Jupiter on other houses"
+      ],
+      "factor_combination_logic": "Combining the effects of Jupiter's placement and aspects to derive personality traits and life outcomes.",
+      "conclusion_derivation": "Conclusions are drawn based on the presence and condition of Jupiter in the ninth house.",
+      "interpretation_modifiers": [
+        "Exalted or debilitated state of Jupiter"
+      ],
+      "exceptions_to_check": [
+        "Presence of benefic influences in the ninth house"
+      ],
+      "timestamp": "00:00:08"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Jupiter's Influence in the Ninth House",
+      "domain": "Vedic Astrology",
+      "description": "The presence of Jupiter in the ninth house influences luck and religious inclinations.",
+      "conditions": [
+        "Jupiter is present in the ninth house",
+        "Jupiter's condition (exalted or debilitated)"
+      ],
+      "interpretation": "If Jupiter is exalted, expect positive outcomes; if debilitated, expect negative outcomes.",
+      "exceptions": [
+        "Benefic influences can mitigate negative effects of a debilitated Jupiter."
+      ],
+      "dependencies": [
+        "The overall condition of the ninth house"
+      ],
+      "timestamp": "00:00:51"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Ninth House",
+        "category": "House",
+        "description": "House of luck and religion in Vedic Astrology.",
+        "timestamp": "00:00:20"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Most beneficial planet in Vedic Astrology, associated with knowledge and wisdom.",
+        "timestamp": "00:00:50"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "signifies",
+        "target_name": "Ninth House",
+        "conditions": [],
+        "timestamp": "00:00:50"
+      },
+      {
+        "source_name": "Ninth House",
+        "relationship_type": "modifies",
+        "target_name": "Luck",
+        "conditions": [],
+        "timestamp": "00:00:20"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

@@ -1,0 +1,196 @@
+{
+  "video_metadata": {
+    "sequence_number": 123,
+    "video_id": "HEDFM4XgxpM",
+    "title": "Gaj Kesari Yoga in a Birth Chart, Vedic Astrology Classes -122#horoscope",
+    "url": "https://www.youtube.com/watch?v=HEDFM4XgxpM",
+    "duration_seconds": 434,
+    "duration_formatted": "00:07:14",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 1300,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 137,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Gaj Kesari Yoga",
+  "subtopics": [
+    "Definition",
+    "Formation",
+    "Astrological Significance",
+    "Practical Applications"
+  ],
+  "prerequisite_concepts": [
+    "Jupiter (गुरु)",
+    "Moon (चंद्र)"
+  ],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Gaj Kesari Yoga",
+      "domain": "Vedic Astrology",
+      "definition": "A highly auspicious and powerful yoga formed by the connection between Jupiter and Moon.",
+      "detailed_explanation": "Gaj Kesari Yoga is formed when Jupiter and Moon are in Kendra (angular houses) from each other in a birth chart. This yoga is known to bless the native with strength, power, wisdom, intelligence, prosperity, and royal status.",
+      "fundamental_principles": [
+        "Jupiter is considered a highly auspicious planet.",
+        "Moon represents the mind and emotional strength.",
+        "Both planets should be strong and free from afflictions."
+      ],
+      "rules_and_conditions": [
+        "Jupiter and Moon must be in Kendra from each other.",
+        "Kendra houses include the 1st, 4th, 7th, and 10th houses."
+      ],
+      "astrological_significance": "Presence of Gaj Kesari Yoga brings great luck, power, prosperity, royal status, and comforts in life.",
+      "practical_applications": [
+        "To check for Gaj Kesari Yoga in a birth chart, identify the placements of Jupiter and Moon.",
+        "Evaluate the strength of both planets."
+      ],
+      "related_concepts": [
+        "Kendra Houses",
+        "Afflictions",
+        "Planetary Strength"
+      ],
+      "exceptions_and_limitations": "Presence of other planets with Moon and Jupiter does not impact the formation of Gaj Kesari Yoga, but their conjunctions and aspects can influence the results.",
+      "instructor_examples": [
+        "Example 1: Moon in the 4th house and Jupiter in the 10th house forms Gaj Kesari Yoga.",
+        "Example 2: Moon in the 2nd house and Jupiter in the 5th house also forms Gaj Kesari Yoga."
+      ],
+      "important_observations": "Gaj Kesari Yoga is common among many people due to the movement of Moon and Jupiter through the zodiac.",
+      "common_mistakes": "Not considering the strength of Jupiter and Moon when evaluating Gaj Kesari Yoga.",
+      "timestamp": "00:00:08"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the connection between Jupiter and Moon.",
+      "first_factors_examined": [
+        "Position of Jupiter",
+        "Position of Moon"
+      ],
+      "relationships_considered": [
+        "Kendra relationship between Jupiter and Moon"
+      ],
+      "factor_combination_logic": "Identifying placements in Kendra houses.",
+      "conclusion_derivation": "If both planets are in Kendra from each other, Gaj Kesari Yoga is formed.",
+      "interpretation_modifiers": "Consider the strength and aspects of other planets.",
+      "exceptions_to_check": "Presence of afflictions on Jupiter and Moon.",
+      "timestamp": "00:01:55"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Formation of Gaj Kesari Yoga",
+      "domain": "Vedic Astrology",
+      "description": "Gaj Kesari Yoga is formed when Jupiter and Moon are in Kendra from each other.",
+      "conditions": [
+        "Jupiter and Moon must be in Kendra houses.",
+        "Both planets should be strong and free from afflictions."
+      ],
+      "interpretation": "The presence of this yoga indicates auspicious results in the native's life.",
+      "exceptions": [
+        "Other planets' conjunctions and aspects may influence results."
+      ],
+      "dependencies": [
+        "Position of Jupiter",
+        "Position of Moon"
+      ],
+      "timestamp": "00:01:58"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Example of Gaj Kesari Yoga Formation",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Moon in 4th house, Jupiter in 10th house.",
+      "analytical_steps": [
+        "Identify the positions of Moon and Jupiter.",
+        "Check if they are in Kendra from each other."
+      ],
+      "rules_applied": [
+        "Formation of Gaj Kesari Yoga"
+      ],
+      "conclusion": "Gaj Kesari Yoga is formed.",
+      "timestamp": "00:04:10"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "A highly auspicious planet signifying abundance and wisdom.",
+        "timestamp": "00:00:45"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Represents the mind and emotional strength.",
+        "timestamp": "00:00:58"
+      },
+      {
+        "name": "Kendra Houses",
+        "category": "Concept",
+        "description": "The angular houses in a birth chart: 1st, 4th, 7th, and 10th.",
+        "timestamp": "00:02:05"
+      },
+      {
+        "name": "Gaj Kesari Yoga",
+        "category": "Yoga",
+        "description": "A powerful yoga formed by the connection between Jupiter and Moon.",
+        "timestamp": "00:00:11"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "signifies",
+        "target_name": "Abundance",
+        "conditions": [],
+        "timestamp": "00:00:51"
+      },
+      {
+        "source_name": "Moon",
+        "relationship_type": "represents",
+        "target_name": "Emotional Strength",
+        "conditions": [],
+        "timestamp": "00:00:58"
+      },
+      {
+        "source_name": "Gaj Kesari Yoga",
+        "relationship_type": "forms",
+        "target_name": "Jupiter and Moon in Kendra",
+        "conditions": [],
+        "timestamp": "00:01:58"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Gaj Kesari Yoga",
+      "original_script_or_sanskrit": "गजके केसरी योगा",
+      "definition": "A yoga formed by the connection between Jupiter and Moon in a birth chart.",
+      "abbreviation": "",
+      "timestamp": "00:00:11"
+    },
+    {
+      "term": "Kendra",
+      "original_script_or_sanskrit": "केंद्र",
+      "definition": "Angular houses in a birth chart.",
+      "abbreviation": "",
+      "timestamp": "00:02:05"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Gaj Kesari Yoga Effectiveness",
+      "statement": "Not everyone with Gaj Kesari Yoga enjoys royal comforts.",
+      "condition_or_context": "Presence of other planetary influences.",
+      "timestamp": "00:06:22"
+    }
+  ]
+}

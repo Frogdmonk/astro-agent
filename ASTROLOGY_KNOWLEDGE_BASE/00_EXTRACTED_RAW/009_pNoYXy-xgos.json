@@ -1,0 +1,150 @@
+{
+  "video_metadata": {
+    "sequence_number": 9,
+    "video_id": "pNoYXy-xgos",
+    "title": "Vedic Astrology Classes - 9",
+    "url": "https://www.youtube.com/watch?v=pNoYXy-xgos",
+    "duration_seconds": 428,
+    "duration_formatted": "00:07:08",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 113000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 123,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Vedic Astrology - Planetary Behavior and Significations",
+  "subtopics": [
+    "Natural Behavior of Planets",
+    "Significations of Sun and Moon"
+  ],
+  "prerequisite_concepts": [
+    "Natural benefics and malefics",
+    "Planetary aspects"
+  ],
+  "domains_covered": [
+    "Planetary Behavior",
+    "Astrological Significations"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Natural Benefics and Malefics",
+      "domain": "Planetary Behavior",
+      "definition": "Planets categorized as benefics or malefics based on their natural properties.",
+      "detailed_explanation": "Moon and Mercury are considered natural benefics, but they can lose their benefic properties or become malefic when in the company of malefics or aspected by malefics. Conversely, Rahu and Ketu can lose their malefic nature when placed with benefics or in benefic houses.",
+      "fundamental_principles": [
+        "Benefics can become malefic under certain conditions.",
+        "Malefics can become benefic under certain conditions."
+      ],
+      "rules_and_conditions": [
+        "Retrograde benefics lose their natural benefic properties.",
+        "Benefics are ineffective if aspected by malefics."
+      ],
+      "astrological_significance": "The classification of planets as benefic or malefic influences their effects on a person's horoscope.",
+      "practical_applications": [
+        "Understanding the impact of planetary placements on personality and life events."
+      ],
+      "related_concepts": [
+        "Retrograde Planets",
+        "Planetary Aspects"
+      ],
+      "exceptions_and_limitations": "The behavior of planets can change temporarily for a particular horoscope.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:50"
+    },
+    {
+      "concept_name": "Significations of Sun",
+      "domain": "Astrological Significations",
+      "definition": "The various attributes and influences associated with the Sun in Vedic astrology.",
+      "detailed_explanation": "The Sun represents the soul, authority, and high positions in government. It signifies characteristics such as energy, dominance, and leadership. The Sun also has associations with health, wealth, and various physical attributes.",
+      "fundamental_principles": [
+        "The Sun is the significator of the soul.",
+        "The Sun's influence can be positive or negative depending on its placement."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The Sun's position in a horoscope can significantly impact a person's personality and life path.",
+      "practical_applications": [
+        "Analyzing the Sun's placement to understand a person's character and potential career paths."
+      ],
+      "related_concepts": [
+        "Karak (Significator)",
+        "Planetary Influence"
+      ],
+      "exceptions_and_limitations": "Not all individuals will exhibit all characteristics associated with the Sun.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:59"
+    },
+    {
+      "concept_name": "Significations of Moon",
+      "domain": "Astrological Significations",
+      "definition": "The various attributes and influences associated with the Moon in Vedic astrology.",
+      "detailed_explanation": "The Moon signifies emotions, mental health, and various aspects of life such as travel and water. It represents the mother, imagination, and is associated with liquids and tourism.",
+      "fundamental_principles": [
+        "The Moon is the significator of emotions and mental stability.",
+        "The Moon influences physical attributes and health."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The Moon's placement can affect a person's emotional well-being and relationships.",
+      "practical_applications": [
+        "Understanding the Moon's influence can help in assessing emotional health and personal relationships."
+      ],
+      "related_concepts": [
+        "Karak (Significator)",
+        "Planetary Influence"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:05:45"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the natural behavior of planets and their significations.",
+      "first_factors_examined": [
+        "Natural benefics and malefics",
+        "Planetary aspects"
+      ],
+      "relationships_considered": [
+        "Influence of planetary placements on personality and life events."
+      ],
+      "factor_combination_logic": "Examining how planets interact with each other and their placements in a horoscope.",
+      "conclusion_derivation": "The behavior of planets can change based on their relationships with other planets.",
+      "interpretation_modifiers": [
+        "Positioning of planets in a horoscope."
+      ],
+      "exceptions_to_check": [
+        "Temporary changes in planetary behavior."
+      ],
+      "timestamp": "00:00:24"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "The ruler planet representing authority, soul, and leadership.",
+        "timestamp": "00:02:59"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "The planet representing emotions, mental health, and the mother.",
+        "timestamp": "00:05:45"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

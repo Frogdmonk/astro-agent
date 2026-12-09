@@ -1,0 +1,203 @@
+{
+  "video_metadata": {
+    "sequence_number": 58,
+    "video_id": "IgebOGXLrvc",
+    "title": "Vedic Astrology Classes - 57 Sixth House",
+    "url": "https://www.youtube.com/watch?v=IgebOGXLrvc",
+    "duration_seconds": 193,
+    "duration_formatted": "00:03:13",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 10000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 34,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Sixth House in Vedic Astrology",
+  "subtopics": [
+    "Health",
+    "Enemies",
+    "Diseases",
+    "Competition"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Sixth House (Shatru)",
+      "domain": "Vedic Astrology",
+      "definition": "The sixth house of a birth chart, known as 'Shatru' in Hindi, represents enemies, diseases, and obstacles.",
+      "detailed_explanation": "The sixth house is consulted for matters related to curable diseases, conflicts, litigation, competition, and health issues. It is also associated with maternal relatives and professional challenges.",
+      "fundamental_principles": [
+        "Represents curable diseases",
+        "Indicates conflicts and enemies",
+        "Relates to health and resistance"
+      ],
+      "rules_and_conditions": [
+        "Presence of male fix is considered good",
+        "Presence of benefics is not favorable"
+      ],
+      "astrological_significance": "The sixth house plays a crucial role in determining a person's health and ability to overcome challenges.",
+      "practical_applications": [
+        "Assessing health conditions",
+        "Understanding professional challenges",
+        "Evaluating relationships with enemies"
+      ],
+      "related_concepts": [
+        "First House",
+        "Benefics",
+        "Malefics"
+      ],
+      "exceptions_and_limitations": [
+        "If the sixth house is stronger than the first house, the person may not enjoy good health."
+      ],
+      "instructor_examples": [
+        "Presence of male fix indicates good health and resistance."
+      ],
+      "important_observations": [
+        "Benefics lose their strength in the sixth house."
+      ],
+      "common_mistakes": [
+        "Misinterpreting the presence of benefics as always positive."
+      ],
+      "timestamp": "00:00:22"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the sixth house in a birth chart.",
+      "first_factors_examined": [
+        "Presence of male fix",
+        "Presence of benefics"
+      ],
+      "relationships_considered": [
+        "Health and resistance",
+        "Impact of enemies and diseases"
+      ],
+      "factor_combination_logic": "Evaluating the strength of the sixth house in relation to the first house.",
+      "conclusion_derivation": "The overall health and ability to combat diseases depend on the sixth house's strength and the nature of its occupants.",
+      "interpretation_modifiers": [
+        "Strength of the sixth house compared to the first house"
+      ],
+      "exceptions_to_check": [
+        "If the sixth house is stronger than the first house."
+      ],
+      "timestamp": "00:00:22"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Presence of Male Fix in Sixth House",
+      "domain": "Vedic Astrology",
+      "description": "The presence of male fix in the sixth house is considered beneficial for health.",
+      "conditions": [
+        "Presence of male fix"
+      ],
+      "interpretation": "Indicates good resistance to diseases and overall good health.",
+      "exceptions": [],
+      "dependencies": [],
+      "timestamp": "00:01:55"
+    },
+    {
+      "rule_name": "Presence of Benefics in Sixth House",
+      "domain": "Vedic Astrology",
+      "description": "Benefics in the sixth house do not yield favorable results.",
+      "conditions": [
+        "Presence of benefics"
+      ],
+      "interpretation": "Benefics lose their strength and fail to deliver good results.",
+      "exceptions": [],
+      "dependencies": [],
+      "timestamp": "00:02:26"
+    },
+    {
+      "rule_name": "Strength Comparison of Sixth and First House",
+      "domain": "Vedic Astrology",
+      "description": "If the sixth house is stronger than the first house, health may be compromised.",
+      "conditions": [
+        "Sixth house stronger than first house"
+      ],
+      "interpretation": "The individual may not enjoy good health.",
+      "exceptions": [],
+      "dependencies": [],
+      "timestamp": "00:02:46"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sixth House",
+        "category": "House",
+        "description": "Represents enemies, diseases, and obstacles.",
+        "timestamp": "00:00:22"
+      },
+      {
+        "name": "Benefics",
+        "category": "Concept",
+        "description": "Planets that generally bring positive results.",
+        "timestamp": "00:02:26"
+      },
+      {
+        "name": "Male Fix",
+        "category": "Concept",
+        "description": "Planets that are considered strong and beneficial for health.",
+        "timestamp": "00:01:55"
+      },
+      {
+        "name": "First House",
+        "category": "House",
+        "description": "Represents self, health, and overall well-being.",
+        "timestamp": "00:02:46"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sixth House",
+        "relationship_type": "signifies",
+        "target_name": "Health",
+        "conditions": [],
+        "timestamp": "00:00:22"
+      },
+      {
+        "source_name": "Sixth House",
+        "relationship_type": "relates_to",
+        "target_name": "Benefics",
+        "conditions": [
+          "Presence of benefics"
+        ],
+        "timestamp": "00:02:26"
+      },
+      {
+        "source_name": "Sixth House",
+        "relationship_type": "depends_on",
+        "target_name": "First House",
+        "conditions": [
+          "Strength comparison"
+        ],
+        "timestamp": "00:02:46"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Shatru",
+      "original_script_or_sanskrit": "शत्रु",
+      "definition": "Enemy",
+      "abbreviation": "",
+      "timestamp": "00:00:35"
+    },
+    {
+      "term": "Hushed Path",
+      "original_script_or_sanskrit": "हुष्ट पथ",
+      "definition": "Sixth house in Vedic Astrology",
+      "abbreviation": "",
+      "timestamp": "00:00:22"
+    }
+  ],
+  "potential_conflicts_or_exceptions": []
+}

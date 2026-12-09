@@ -1,0 +1,198 @@
+{
+  "video_metadata": {
+    "sequence_number": 129,
+    "video_id": "_-_Czfl-tQI",
+    "title": "Rajyoga in a birth chart, Vedic Astrology Classes -128, #rajyoga #horoscope #astrology",
+    "url": "https://www.youtube.com/watch?v=_-_Czfl-tQI",
+    "duration_seconds": 898,
+    "duration_formatted": "00:14:58",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 474,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 289,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Rajyoga in Vedic Astrology",
+  "subtopics": [
+    "Definition of Rajyoga",
+    "Formation of Rajyoga",
+    "Types of Relationships",
+    "Astrological Significance",
+    "Examples of Rajyoga"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of houses in astrology",
+    "Knowledge of planetary lords"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Astrological Yoga"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Rajyoga",
+      "domain": "Astrological Yoga",
+      "definition": "A combination of planets in a birth chart that promises authority, fame, respect, power, and position.",
+      "detailed_explanation": "Rajyoga refers to specific combinations and connections between the lords of the center houses (1st, 4th, 7th, 10th) and the lords of the trine houses (1st, 5th, 9th) that indicate a royal life and significant achievements.",
+      "fundamental_principles": [
+        "Relationship between center house lords and trine house lords.",
+        "Formation through conjunction, exchange, aspect, and placement."
+      ],
+      "rules_and_conditions": [
+        "Rajyoga is formed if the 1st lord has a relationship with the 4th, 7th, 10th, 5th, and 9th lords.",
+        "The relationship can occur in any house of the birth chart."
+      ],
+      "astrological_significance": "Indicates potential for high status, power, and recognition in personal, social, and professional life.",
+      "practical_applications": [
+        "Identifying potential leaders and influential figures.",
+        "Assessing career growth and opportunities."
+      ],
+      "related_concepts": [
+        "Kendra houses",
+        "Trikona houses",
+        "Conjunction",
+        "Aspect"
+      ],
+      "exceptions_and_limitations": "If both the 10th lord and 4th lord are center house lords without a trine lord, it does not form Rajyoga.",
+      "instructor_examples": [
+        "Example of a birth chart with Scorpio ascendant where Mars (1st lord) and Sun (10th lord) are together in any house forms Rajyoga."
+      ],
+      "important_observations": "A strong Rajyoga enables the person to achieve significant results with little effort.",
+      "common_mistakes": "Assuming any combination of center and trine lords forms Rajyoga without checking the specific relationships.",
+      "timestamp": "00:00:04"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the concept of Rajyoga and its formation.",
+      "first_factors_examined": [
+        "Lords of center houses",
+        "Lords of trine houses"
+      ],
+      "relationships_considered": [
+        "Conjunction",
+        "Exchange",
+        "Aspect",
+        "Placement"
+      ],
+      "factor_combination_logic": "Identifying relationships between specific lords to determine the presence of Rajyoga.",
+      "conclusion_derivation": "If the conditions for Rajyoga are met, it indicates potential for power and recognition.",
+      "interpretation_modifiers": "Strength of the planets involved and timing of the Rajyoga.",
+      "exceptions_to_check": "Ensure that the relationship includes at least one trine lord.",
+      "timestamp": "00:00:04"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Formation of Rajyoga",
+      "domain": "Astrological Yoga",
+      "description": "Rajyoga is formed through specific relationships between center and trine house lords.",
+      "conditions": [
+        "1st lord must relate to 4th, 7th, 10th, 5th, or 9th lords.",
+        "The relationship can be through conjunction, exchange, aspect, or placement."
+      ],
+      "interpretation": "Indicates potential for authority and recognition.",
+      "exceptions": [
+        "If both involved lords are center house lords without a trine lord."
+      ],
+      "dependencies": [
+        "Strength of planets",
+        "Timing of Rajyoga"
+      ],
+      "timestamp": "00:00:04"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Mahatma Gandhi's Birth Chart Analysis",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Birth chart of Mahatma Gandhi with Libra ascendant.",
+      "analytical_steps": [
+        "Identify the lords of the center and trine houses.",
+        "Check for relationships between these lords."
+      ],
+      "rules_applied": [
+        "Formation of Rajyoga through conjunctions and aspects."
+      ],
+      "conclusion": "Presence of multiple Rajyogas confirms Gandhi's leadership and recognition.",
+      "timestamp": "00:12:23"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Rajyoga",
+        "category": "Concept",
+        "description": "A significant astrological combination indicating power and authority.",
+        "timestamp": "00:00:04"
+      },
+      {
+        "name": "Kendra Houses",
+        "category": "House",
+        "description": "The houses that represent stability and foundation in a birth chart.",
+        "timestamp": "00:00:04"
+      },
+      {
+        "name": "Trikona Houses",
+        "category": "House",
+        "description": "The houses that represent growth and prosperity in a birth chart.",
+        "timestamp": "00:00:04"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Kendra Houses",
+        "relationship_type": "rules",
+        "target_name": "Rajyoga",
+        "conditions": [
+          "Must relate to Trikona Lords"
+        ],
+        "timestamp": "00:00:04"
+      },
+      {
+        "source_name": "Trikona Houses",
+        "relationship_type": "rules",
+        "target_name": "Rajyoga",
+        "conditions": [
+          "Must relate to Kendra Lords"
+        ],
+        "timestamp": "00:00:04"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Rajyoga",
+      "original_script_or_sanskrit": "राज योग",
+      "definition": "A combination of planets that indicates authority and recognition.",
+      "abbreviation": "",
+      "timestamp": "00:00:04"
+    },
+    {
+      "term": "Kendra",
+      "original_script_or_sanskrit": "केंद्र",
+      "definition": "The houses that provide stability in a birth chart.",
+      "abbreviation": "",
+      "timestamp": "00:00:04"
+    },
+    {
+      "term": "Trikona",
+      "original_script_or_sanskrit": "त्रिकोण",
+      "definition": "The houses that signify growth and prosperity.",
+      "abbreviation": "",
+      "timestamp": "00:00:04"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Rajyoga Formation",
+      "statement": "Rajyoga is not formed if both involved lords are only Kendra lords.",
+      "condition_or_context": "Both lords must include at least one Trikona lord.",
+      "timestamp": "00:04:40"
+    }
+  ]
+}

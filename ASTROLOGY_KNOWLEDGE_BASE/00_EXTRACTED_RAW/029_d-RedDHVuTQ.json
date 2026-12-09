@@ -1,0 +1,250 @@
+{
+  "video_metadata": {
+    "sequence_number": 29,
+    "video_id": "d-RedDHVuTQ",
+    "title": "Vedic Astrology Classes - 29",
+    "url": "https://www.youtube.com/watch?v=d-RedDHVuTQ",
+    "duration_seconds": 355,
+    "duration_formatted": "00:05:55",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 41000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 102,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Combust Planets in Vedic Astrology",
+  "subtopics": [
+    "Definition of Combust Planets",
+    "Distances for Combustion",
+    "Effects of Combustion",
+    "Exceptions"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Planetary Positions",
+    "Basic Astrology Terminology"
+  ],
+  "domains_covered": [
+    "Planetary Strength",
+    "Astrological Outcomes"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Combust Planets",
+      "domain": "Planetary Strength",
+      "definition": "A planet is considered combust when it is very close to the Sun.",
+      "detailed_explanation": "As the distance between a planet and the Sun decreases, the planet loses its strength and becomes weak, unable to deliver favorable results.",
+      "fundamental_principles": [
+        "Distance from the Sun determines combustion",
+        "Combustion affects a planet's ability to deliver results"
+      ],
+      "rules_and_conditions": [
+        "Moon becomes combust at 12° or less from the Sun",
+        "Mars at 17° or less",
+        "Mercury at 14° or less in normal motion and 12° or less in retrograde",
+        "Jupiter at 11° or less",
+        "Venus at 10° or less in normal motion and 8° or less in retrograde",
+        "Saturn at 16° or less"
+      ],
+      "astrological_significance": "A combust planet loses its positive attributes and may lead to negative outcomes.",
+      "practical_applications": [
+        "Assessing the strength of planets in a birth chart",
+        "Predicting potential challenges based on combustion"
+      ],
+      "related_concepts": [
+        "Planetary Strength",
+        "Astrological Outcomes"
+      ],
+      "exceptions_and_limitations": "Rahu and Ketu never become combust; they eclipse the Sun instead.",
+      "instructor_examples": [
+        "Example of Moon being combust when it is 8° away from the Sun in Gemini."
+      ],
+      "important_observations": [
+        "Combust planets can still yield positive results depending on other factors."
+      ],
+      "common_mistakes": [
+        "Assuming all combust planets are detrimental without considering the overall chart."
+      ],
+      "timestamp": "00:00:14"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Identifying combust planets based on their distance from the Sun.",
+      "first_factors_examined": [
+        "Distance from the Sun"
+      ],
+      "relationships_considered": [
+        "Planetary positions and their effects on outcomes"
+      ],
+      "factor_combination_logic": "Combining distances with the nature of the planets to assess combustion effects.",
+      "conclusion_derivation": "Understanding that combustion leads to a loss of positive attributes.",
+      "interpretation_modifiers": [
+        "Consider the overall chart and other influencing factors."
+      ],
+      "exceptions_to_check": [
+        "Rahu and Ketu's unique behavior regarding combustion."
+      ],
+      "timestamp": "00:00:14"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Combustion Distances",
+      "domain": "Planetary Strength",
+      "description": "Specific distances at which planets become combust.",
+      "conditions": [
+        "Moon: 12° or less",
+        "Mars: 17° or less",
+        "Mercury: 14° or less (normal), 12° or less (retrograde)",
+        "Jupiter: 11° or less",
+        "Venus: 10° or less (normal), 8° or less (retrograde)",
+        "Saturn: 16° or less"
+      ],
+      "interpretation": "Planets within these distances from the Sun are considered combust and weakened.",
+      "exceptions": [
+        "Rahu and Ketu do not become combust."
+      ],
+      "dependencies": [
+        "Planetary positions in the zodiac"
+      ],
+      "timestamp": "00:01:46"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Moon Combustion Example",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Sun at 10° in Gemini, Moon at 18° in Gemini.",
+      "analytical_steps": [
+        "Calculate the distance between Sun and Moon."
+      ],
+      "rules_applied": [
+        "Combustion distance for Moon."
+      ],
+      "conclusion": "Moon is combust as it is 8° away from the Sun.",
+      "timestamp": "00:03:00"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "The hottest planet that affects combustion.",
+        "timestamp": "00:00:27"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Represents mind and emotions, can become combust.",
+        "timestamp": "00:04:10"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Becomes combust at 17° or less from the Sun.",
+        "timestamp": "00:01:52"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Becomes combust at 14° or less in normal motion.",
+        "timestamp": "00:02:00"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Becomes combust at 11° or less from the Sun.",
+        "timestamp": "00:02:20"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Becomes combust at 10° or less from the Sun.",
+        "timestamp": "00:02:27"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Becomes combust at 16° or less from the Sun.",
+        "timestamp": "00:02:45"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Does not become combust; eclipses the Sun.",
+        "timestamp": "00:04:54"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "Does not become combust; eclipses the Sun.",
+        "timestamp": "00:04:54"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Moon",
+        "relationship_type": "signifies",
+        "target_name": "Mind",
+        "conditions": [
+          "Combust Moon leads to depression and disturbed thoughts."
+        ],
+        "timestamp": "00:04:10"
+      },
+      {
+        "source_name": "Rahu",
+        "relationship_type": "cancels",
+        "target_name": "Combustion",
+        "conditions": [
+          "Rahu does not become combust."
+        ],
+        "timestamp": "00:04:54"
+      },
+      {
+        "source_name": "Ketu",
+        "relationship_type": "cancels",
+        "target_name": "Combustion",
+        "conditions": [
+          "Ketu does not become combust."
+        ],
+        "timestamp": "00:04:54"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Combust",
+      "original_script_or_sanskrit": "अग्नि",
+      "definition": "A state where a planet is too close to the Sun and loses its strength.",
+      "abbreviation": "CMB",
+      "timestamp": "00:00:56"
+    },
+    {
+      "term": "Margi Giti",
+      "original_script_or_sanskrit": "मार्गी गति",
+      "definition": "Normal motion of planets.",
+      "abbreviation": "MG",
+      "timestamp": "00:01:29"
+    },
+    {
+      "term": "Vakri Giti",
+      "original_script_or_sanskrit": "वक्रि गति",
+      "definition": "Retrograde motion of planets.",
+      "abbreviation": "VG",
+      "timestamp": "00:01:37"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Combust Planets",
+      "statement": "Rahu and Ketu do not become combust.",
+      "condition_or_context": "They eclipse the Sun instead.",
+      "timestamp": "00:04:54"
+    }
+  ]
+}

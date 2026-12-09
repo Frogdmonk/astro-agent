@@ -1,0 +1,195 @@
+{
+  "video_metadata": {
+    "sequence_number": 6,
+    "video_id": "vNrL3bugOnw",
+    "title": "Vedic Astrology Classes -  6",
+    "url": "https://www.youtube.com/watch?v=vNrL3bugOnw",
+    "duration_seconds": 225,
+    "duration_formatted": "00:03:45",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 110000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 57,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Colors, Stones, and Metals Governed by Planets",
+  "subtopics": [
+    "Colors of Planets",
+    "Stones and Gems of Planets",
+    "Metals of Planets"
+  ],
+  "prerequisite_concepts": [
+    "Movable and Fixed Planets",
+    "Planetary Influence on Numbers and Days"
+  ],
+  "domains_covered": [
+    "Astrological Correspondences"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Colors of Planets",
+      "domain": "Astrological Correspondences",
+      "definition": "Each planet is associated with a specific color.",
+      "detailed_explanation": "The colors represent the energies and characteristics of the planets.",
+      "fundamental_principles": [
+        "Each planet has a unique color representation."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Colors can influence the energies associated with the planets.",
+      "practical_applications": [
+        "Using colors in rituals or personal attire to enhance planetary influences."
+      ],
+      "related_concepts": [
+        "Stones and Gems",
+        "Metals"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Sun is represented by dark red.",
+        "Moon represents white.",
+        "Mars represents red."
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:30"
+    },
+    {
+      "concept_name": "Stones and Gems of Planets",
+      "domain": "Astrological Correspondences",
+      "definition": "Each planet is associated with specific stones or gems.",
+      "detailed_explanation": "These stones are believed to enhance the positive qualities of the respective planets.",
+      "fundamental_principles": [
+        "Stones can amplify the energies of the planets."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Wearing the appropriate stone can bring benefits associated with the planet.",
+      "practical_applications": [
+        "Using specific stones for astrological remedies."
+      ],
+      "related_concepts": [
+        "Colors",
+        "Metals"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Ruby for Sun.",
+        "White Pearl for Moon.",
+        "Coral for Mars."
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:28"
+    },
+    {
+      "concept_name": "Metals of Planets",
+      "domain": "Astrological Correspondences",
+      "definition": "Each planet is associated with specific metals.",
+      "detailed_explanation": "These metals are believed to resonate with the energies of the planets.",
+      "fundamental_principles": [
+        "Metals can influence the energies associated with the planets."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Using metals in rituals or personal items can enhance planetary influences.",
+      "practical_applications": [
+        "Incorporating metals in jewelry or rituals."
+      ],
+      "related_concepts": [
+        "Colors",
+        "Stones"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Gold for Sun.",
+        "Silver for Moon.",
+        "Copper for Mars."
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:36"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction to the associations of planets with colors, stones, and metals.",
+      "first_factors_examined": [
+        "Colors",
+        "Stones",
+        "Metals"
+      ],
+      "relationships_considered": [
+        "Planetary influence on colors, stones, and metals."
+      ],
+      "factor_combination_logic": "Each planet's characteristics are linked to its corresponding color, stone, and metal.",
+      "conclusion_derivation": "Understanding these associations can enhance astrological practices.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:30"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents dark red color, Ruby stone, and Gold metal.",
+        "timestamp": "00:00:43"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Represents white color, White Pearl stone, and Silver metal.",
+        "timestamp": "00:01:00"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Represents red color, Coral stone, and Copper metal.",
+        "timestamp": "00:01:03"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Represents green color, Emerald stone, and Bronze metal.",
+        "timestamp": "00:01:54"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Represents yellow color, Yellow Sapphire stone, and Gold metal.",
+        "timestamp": "00:02:02"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Represents white color, Diamond stone, and Silver metal.",
+        "timestamp": "00:02:05"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Represents black color, Blue Sapphire stone, and Iron metal.",
+        "timestamp": "00:02:11"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Represents blue color, Gomed stone, and mixed metals.",
+        "timestamp": "00:02:18"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "Represents black color, Cat's Eye stone, and mixed metals.",
+        "timestamp": "00:02:22"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

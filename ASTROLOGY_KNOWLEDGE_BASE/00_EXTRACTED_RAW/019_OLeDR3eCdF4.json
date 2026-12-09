@@ -1,0 +1,160 @@
+{
+  "video_metadata": {
+    "sequence_number": 19,
+    "video_id": "OLeDR3eCdF4",
+    "title": "Vedic Astrology Classes - 19",
+    "url": "https://www.youtube.com/watch?v=OLeDR3eCdF4",
+    "duration_seconds": 409,
+    "duration_formatted": "00:06:49",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 70000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 117,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Introduction to Lagna (Ascendant) in Vedic Astrology",
+  "subtopics": [
+    "Calculation of Lagna",
+    "Sun Sign (Surya Rashi)",
+    "Moon Sign (Chandra Rashi)"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of basic astrological terms"
+  ],
+  "domains_covered": [
+    "Lagna Calculation",
+    "Sun Sign Interpretation",
+    "Moon Sign Interpretation"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Lagna (Ascendant)",
+      "domain": "Lagna Calculation",
+      "definition": "The Rashi that rises in the eastern horizon at the time of birth.",
+      "detailed_explanation": "Lagna changes every 2 hours, and it is crucial for determining the first house in a horoscope.",
+      "fundamental_principles": [
+        "Lagna is determined by the time of birth.",
+        "It is different from the Sun sign and Moon sign."
+      ],
+      "rules_and_conditions": [
+        "Lagna is the same as the Sun sign for births at sunrise or within 2 hours after."
+      ],
+      "astrological_significance": "Lagna holds a very important position in a horoscope and influences personality and life path.",
+      "practical_applications": [
+        "Used to prepare horoscopes and make predictions."
+      ],
+      "related_concepts": [
+        "Sun Sign (Surya Rashi)",
+        "Moon Sign (Chandra Rashi)"
+      ],
+      "exceptions_and_limitations": "If the Moon is placed in the Lagna Rashi, the Lagna and Moon sign will be the same.",
+      "instructor_examples": [
+        "A person born on April 18 at sunrise has Aries as Lagna and Sun sign.",
+        "A person born on April 18 two hours after sunrise has Taurus as Lagna but Aries as Sun sign."
+      ],
+      "important_observations": "The correct date, time, and place of birth are essential for accurate Lagna calculation.",
+      "common_mistakes": "Confusing Lagna with Sun sign and Moon sign.",
+      "timestamp": "00:00:15"
+    },
+    {
+      "concept_name": "Sun Sign (Surya Rashi)",
+      "domain": "Sun Sign Interpretation",
+      "definition": "The Rashi in which the Sun is placed at the time of birth.",
+      "detailed_explanation": "The Sun remains in one Rashi for approximately 30 days.",
+      "fundamental_principles": [
+        "Determined by the date of birth."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates core personality traits.",
+      "practical_applications": [
+        "Used in predictions and personality analysis."
+      ],
+      "related_concepts": [
+        "Lagna (Ascendant)",
+        "Moon Sign (Chandra Rashi)"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "A person born on January 6 has Sagittarius as Sun sign.",
+        "A person born on July 11 has Cancer as Sun sign."
+      ],
+      "important_observations": "Sun sign is one of the three critical points for predictions.",
+      "common_mistakes": "Assuming Sun sign is the same as Lagna.",
+      "timestamp": "00:00:40"
+    },
+    {
+      "concept_name": "Moon Sign (Chandra Rashi)",
+      "domain": "Moon Sign Interpretation",
+      "definition": "The sign in which the Moon is placed at the time of birth.",
+      "detailed_explanation": "Moon sign reflects emotional and instinctual aspects of personality.",
+      "fundamental_principles": [
+        "Determined by the time of birth."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Provides insights into emotional nature and behavior.",
+      "practical_applications": [
+        "Used in predictions and understanding emotional responses."
+      ],
+      "related_concepts": [
+        "Lagna (Ascendant)",
+        "Sun Sign (Surya Rashi)"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": "Moon sign can be different from Lagna and Sun sign.",
+      "common_mistakes": "Confusing Moon sign with Lagna and Sun sign.",
+      "timestamp": "00:04:16"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction to Lagna and its calculation.",
+      "first_factors_examined": [
+        "Time of birth",
+        "Date of birth"
+      ],
+      "relationships_considered": [
+        "Lagna with Sun sign and Moon sign"
+      ],
+      "factor_combination_logic": "Lagna changes every 2 hours, affecting the ascendant.",
+      "conclusion_derivation": "Understanding the differences and significance of Lagna, Sun sign, and Moon sign.",
+      "interpretation_modifiers": [
+        "Positioning of Sun and Moon at the time of birth."
+      ],
+      "exceptions_to_check": [
+        "Cases where Moon is in Lagna Rashi."
+      ],
+      "timestamp": "00:00:10"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Lagna",
+        "category": "Concept",
+        "description": "The ascendant or rising sign at the time of birth.",
+        "timestamp": "00:01:36"
+      },
+      {
+        "name": "Surya Rashi",
+        "category": "Concept",
+        "description": "The Sun sign based on the position of the Sun at birth.",
+        "timestamp": "00:00:40"
+      },
+      {
+        "name": "Chandra Rashi",
+        "category": "Concept",
+        "description": "The Moon sign based on the position of the Moon at birth.",
+        "timestamp": "00:04:16"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

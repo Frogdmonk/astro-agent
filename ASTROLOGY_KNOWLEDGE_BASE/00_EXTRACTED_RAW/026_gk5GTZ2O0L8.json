@@ -1,0 +1,182 @@
+{
+  "video_metadata": {
+    "sequence_number": 26,
+    "video_id": "gk5GTZ2O0L8",
+    "title": "Vedic Astrology Classes - 26",
+    "url": "https://www.youtube.com/watch?v=gk5GTZ2O0L8",
+    "duration_seconds": 315,
+    "duration_formatted": "00:05:15",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 50000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 103,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Lords of the 12 Houses in Vedic Astrology",
+  "subtopics": [
+    "Identification of House Lords",
+    "Practical Application of House Lords"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Birth Chart",
+    "Knowledge of 12 Houses"
+  ],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Lords of the Houses",
+      "domain": "Vedic Astrology",
+      "definition": "The specific names assigned to the lords of the 12 houses in a birth chart.",
+      "detailed_explanation": "Each house in a birth chart has a corresponding lord, which is a planet that governs the characteristics and significations of that house.",
+      "fundamental_principles": [
+        "Each house has a specific lord.",
+        "Lords are identified by specific names."
+      ],
+      "rules_and_conditions": [
+        "First house lord is called Lagnesh.",
+        "Second house lord is called Dwitiyesh or Dhanesh.",
+        "Third house lord is Tritiyesh.",
+        "Fourth house lord is Chaturthesh or Sukhesh.",
+        "Fifth house lord is Panchamesh.",
+        "Sixth house lord is Shashthesh.",
+        "Seventh house lord is Saptamesh.",
+        "Eighth house lord is Ashtamesh.",
+        "Ninth house lord is Navmesh or Bhagesh.",
+        "Tenth house lord is Dashmesh or Karmesh.",
+        "Eleventh house lord is Ekadashesh or Labhesh.",
+        "Twelfth house lord is Dwadashesh."
+      ],
+      "astrological_significance": "Understanding the lords of the houses aids in interpreting the birth chart effectively.",
+      "practical_applications": [
+        "Identifying the placement of lords in the birth chart.",
+        "Drawing inferences based on the lords' positions."
+      ],
+      "related_concepts": [
+        "Birth Chart",
+        "House Significations",
+        "Planetary Positions"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Lagnesh is Moon placed in the fourth house.",
+        "Dwitiyesh is Sun placed in the seventh house.",
+        "Tritiyesh is Mercury placed in the eighth house.",
+        "Chaturthesh is Venus placed in the eighth house.",
+        "Panchamesh is Mars in the third house.",
+        "Shashthesh is Jupiter in the fourth house.",
+        "Saptamesh is Saturn in the eighth house.",
+        "Ashtamesh is also Saturn in its own house.",
+        "Navmesh or Bhagesh is Jupiter in the fourth house.",
+        "Dashmesh or Karmesh is Mars in the third house.",
+        "Ekadashesh or Labhesh is Venus in the eighth house.",
+        "Dwadashesh is Mercury in the eighth house."
+      ],
+      "important_observations": "Identifying the lords and their placements is crucial for accurate chart interpretation.",
+      "common_mistakes": "Misidentifying the lords or their placements.",
+      "timestamp": "00:00:12"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Identification of the lords of the 12 houses.",
+      "first_factors_examined": [
+        "Names of the houses",
+        "Corresponding lords"
+      ],
+      "relationships_considered": [
+        "Placement of lords in the birth chart"
+      ],
+      "factor_combination_logic": "Combining the names of the houses with their respective lords.",
+      "conclusion_derivation": "Understanding the significance of each lord's placement.",
+      "interpretation_modifiers": "Consider the house significations and the nature of the lords.",
+      "exceptions_to_check": "None specified.",
+      "timestamp": "00:00:12"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Lagnesh",
+        "category": "Planet",
+        "description": "Lord of the first house, also known as the ascendant lord.",
+        "timestamp": "00:00:48"
+      },
+      {
+        "name": "Dwitiyesh",
+        "category": "Planet",
+        "description": "Lord of the second house, also known as Dhanesh.",
+        "timestamp": "00:00:56"
+      },
+      {
+        "name": "Tritiyesh",
+        "category": "Planet",
+        "description": "Lord of the third house.",
+        "timestamp": "00:01:11"
+      },
+      {
+        "name": "Chaturthesh",
+        "category": "Planet",
+        "description": "Lord of the fourth house, also known as Sukhesh.",
+        "timestamp": "00:01:18"
+      },
+      {
+        "name": "Panchamesh",
+        "category": "Planet",
+        "description": "Lord of the fifth house.",
+        "timestamp": "00:01:35"
+      },
+      {
+        "name": "Shashthesh",
+        "category": "Planet",
+        "description": "Lord of the sixth house.",
+        "timestamp": "00:01:41"
+      },
+      {
+        "name": "Saptamesh",
+        "category": "Planet",
+        "description": "Lord of the seventh house.",
+        "timestamp": "00:01:49"
+      },
+      {
+        "name": "Ashtamesh",
+        "category": "Planet",
+        "description": "Lord of the eighth house.",
+        "timestamp": "00:01:56"
+      },
+      {
+        "name": "Navmesh",
+        "category": "Planet",
+        "description": "Lord of the ninth house, also known as Bhagesh.",
+        "timestamp": "00:02:02"
+      },
+      {
+        "name": "Dashmesh",
+        "category": "Planet",
+        "description": "Lord of the tenth house, also known as Karmesh.",
+        "timestamp": "00:02:18"
+      },
+      {
+        "name": "Ekadashesh",
+        "category": "Planet",
+        "description": "Lord of the eleventh house, also known as Labhesh.",
+        "timestamp": "00:02:36"
+      },
+      {
+        "name": "Dwadashesh",
+        "category": "Planet",
+        "description": "Lord of the twelfth house.",
+        "timestamp": "00:02:41"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

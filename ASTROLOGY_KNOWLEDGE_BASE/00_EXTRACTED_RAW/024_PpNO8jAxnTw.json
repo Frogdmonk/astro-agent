@@ -1,0 +1,190 @@
+{
+  "video_metadata": {
+    "sequence_number": 24,
+    "video_id": "PpNO8jAxnTw",
+    "title": "Vedic Astrology Classes - 24",
+    "url": "https://www.youtube.com/watch?v=PpNO8jAxnTw",
+    "duration_seconds": 409,
+    "duration_formatted": "00:06:49",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 52000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 110,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Preparation and Reading of Birth Charts",
+  "subtopics": [
+    "North Indian Birth Chart",
+    "South Indian Birth Chart",
+    "Comparison of Formats"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Lagna (Ascendant)",
+    "Knowledge of Rashis (Signs)"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Horoscope Preparation"
+  ],
+  "concepts": [
+    {
+      "concept_name": "North Indian Birth Chart",
+      "domain": "Vedic Astrology",
+      "definition": "A format of birth chart where the positions assigned to the 12 houses are fixed.",
+      "detailed_explanation": "In the North Indian birth chart, the first house has a fixed position, and the ascendant must be placed in that house. The chart is read in an anticlockwise direction.",
+      "fundamental_principles": [
+        "Fixed positions for houses",
+        "Anticlockwise reading"
+      ],
+      "rules_and_conditions": [
+        "First house is fixed",
+        "Ascendant must be in the first house"
+      ],
+      "astrological_significance": "The fixed nature of houses allows for consistent interpretation of planetary positions.",
+      "practical_applications": [
+        "Used for analyzing personal horoscopes",
+        "Facilitates predictions based on fixed house placements"
+      ],
+      "related_concepts": [
+        "Ascendant",
+        "Houses"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Example of a birth chart with fixed ascendant in Cancer."
+      ],
+      "important_observations": "The North Indian format emphasizes the importance of the ascendant's fixed position.",
+      "common_mistakes": "Misinterpreting the fixed nature of houses.",
+      "timestamp": "00:00:30"
+    },
+    {
+      "concept_name": "South Indian Birth Chart",
+      "domain": "Vedic Astrology",
+      "definition": "A format of birth chart where the positions assigned to the 12 signs (rashis) are fixed.",
+      "detailed_explanation": "In the South Indian birth chart, the positions of the 12 rashis are fixed, and the chart is read in a clockwise direction. The house occupied by the Lagna (ascendant) is referred to as the first house.",
+      "fundamental_principles": [
+        "Fixed positions for signs",
+        "Clockwise reading"
+      ],
+      "rules_and_conditions": [
+        "Signs are fixed",
+        "Lagna defines the first house"
+      ],
+      "astrological_significance": "The fixed nature of signs allows for consistent interpretation of planetary placements.",
+      "practical_applications": [
+        "Used for analyzing personal horoscopes",
+        "Facilitates predictions based on fixed sign placements"
+      ],
+      "related_concepts": [
+        "Ascendant",
+        "Signs"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Example of a birth chart with Lagna in the fourth sign."
+      ],
+      "important_observations": "The South Indian format emphasizes the importance of the Lagna's position.",
+      "common_mistakes": "Confusing the reading direction with North Indian format.",
+      "timestamp": "00:00:44"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Comparison of North Indian and South Indian birth charts.",
+      "first_factors_examined": [
+        "Fixed positions of houses in North Indian format",
+        "Fixed positions of signs in South Indian format"
+      ],
+      "relationships_considered": [
+        "Ascendant's position in both formats",
+        "Reading direction of the charts"
+      ],
+      "factor_combination_logic": "Understanding how the fixed positions affect the interpretation of planetary placements.",
+      "conclusion_derivation": "Both formats differ in presentation but yield the same readings and predictions.",
+      "interpretation_modifiers": "Consider the fixed nature of houses or signs when interpreting.",
+      "exceptions_to_check": "None specified.",
+      "timestamp": "00:06:21"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [
+    {
+      "example_title": "Birth Chart Analysis",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Date of birth: January 28th, 1935; Time of birth: 17:11:01; Place of birth: LNO, Uttar Pradesh, India.",
+      "analytical_steps": [
+        "Prepare North Indian and South Indian birth charts using the provided data.",
+        "Identify the positions of the ascendant and nine planets."
+      ],
+      "rules_applied": [
+        "Fixed positions of houses in North Indian format",
+        "Fixed positions of signs in South Indian format"
+      ],
+      "conclusion": "Both charts provide the same astrological insights despite their different presentations.",
+      "timestamp": "00:01:31"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "North Indian Birth Chart",
+        "category": "Concept",
+        "description": "A format of birth chart with fixed house positions.",
+        "timestamp": "00:00:30"
+      },
+      {
+        "name": "South Indian Birth Chart",
+        "category": "Concept",
+        "description": "A format of birth chart with fixed sign positions.",
+        "timestamp": "00:00:44"
+      },
+      {
+        "name": "Lagna (Ascendant)",
+        "category": "Concept",
+        "description": "The first house in a birth chart, determining the chart's orientation.",
+        "timestamp": "00:01:17"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "North Indian Birth Chart",
+        "relationship_type": "modifies",
+        "target_name": "Lagna (Ascendant)",
+        "conditions": [
+          "First house is fixed"
+        ],
+        "timestamp": "00:01:17"
+      },
+      {
+        "source_name": "South Indian Birth Chart",
+        "relationship_type": "modifies",
+        "target_name": "Lagna (Ascendant)",
+        "conditions": [
+          "Lagna defines the first house"
+        ],
+        "timestamp": "00:01:23"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Lagna",
+      "original_script_or_sanskrit": "लग्न",
+      "definition": "Ascendant or the first house in a birth chart.",
+      "abbreviation": "N/A",
+      "timestamp": "00:01:17"
+    },
+    {
+      "term": "Rashi",
+      "original_script_or_sanskrit": "राशि",
+      "definition": "Zodiac sign.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:48"
+    }
+  ],
+  "potential_conflicts_or_exceptions": []
+}

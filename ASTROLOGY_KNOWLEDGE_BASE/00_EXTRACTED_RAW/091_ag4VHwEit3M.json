@@ -1,0 +1,180 @@
+{
+  "video_metadata": {
+    "sequence_number": 91,
+    "video_id": "ag4VHwEit3M",
+    "title": "Rahu in 9th House in Astrology. Vedic Astrology Classes - 90",
+    "url": "https://www.youtube.com/watch?v=ag4VHwEit3M",
+    "duration_seconds": 253,
+    "duration_formatted": "00:04:13",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 5700,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 60,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Rahu in the 9th House",
+  "subtopics": [
+    "Luck",
+    "Religion",
+    "Higher Learning",
+    "Social Norms"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Rahu and Ketu",
+    "Basic knowledge of the 9th house in Vedic Astrology"
+  ],
+  "domains_covered": [
+    "Astrology",
+    "Spirituality",
+    "Psychology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Rahu in the 9th House",
+      "domain": "Astrology",
+      "definition": "The placement of Rahu in the 9th house of a birth chart.",
+      "detailed_explanation": "Rahu in the 9th house influences a person's approach to luck, religion, and higher learning, often leading to unconventional beliefs and practices.",
+      "fundamental_principles": [
+        "Rahu represents illusion and quick results.",
+        "Rahu is always 180 degrees from Ketu."
+      ],
+      "rules_and_conditions": [
+        "If Rahu is in the 9th house, Ketu will be in the 3rd house."
+      ],
+      "astrological_significance": "Indicates a tendency towards intelligence, overconfidence, and a disregard for traditional religious practices.",
+      "practical_applications": [
+        "Understanding personal beliefs and motivations regarding religion and spirituality.",
+        "Identifying potential for success through unconventional means."
+      ],
+      "related_concepts": [
+        "Ketu",
+        "9th House",
+        "Religion",
+        "Higher Learning"
+      ],
+      "exceptions_and_limitations": "Afflicted Rahu may lead to negative traits such as cunningness and hypocrisy.",
+      "instructor_examples": [
+        "Individuals may start their own religions or declare themselves as spiritual leaders."
+      ],
+      "important_observations": "People with Rahu in the 9th house may have strained relationships with family and traditional authorities.",
+      "common_mistakes": "Assuming all individuals with Rahu in the 9th house will follow traditional paths in spirituality.",
+      "timestamp": "00:00:19"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the role of Rahu in the 9th house.",
+      "first_factors_examined": [
+        "Characteristics of Rahu",
+        "Significance of the 9th house"
+      ],
+      "relationships_considered": [
+        "Rahu's relationship with Ketu",
+        "Impact on personal beliefs and social norms"
+      ],
+      "factor_combination_logic": "Combining the traits of Rahu with the themes of the 9th house.",
+      "conclusion_derivation": "Rahu's influence leads to a unique approach to spirituality and social customs.",
+      "interpretation_modifiers": "Affliction of Rahu can alter its effects.",
+      "exceptions_to_check": "Afflicted Rahu may lead to unlawful activities.",
+      "timestamp": "00:00:52"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Rahu and Ketu Placement",
+      "domain": "Astrology",
+      "description": "Rahu and Ketu are always positioned 180 degrees apart in a birth chart.",
+      "conditions": [
+        "If Rahu is in the 9th house, Ketu is in the 3rd house."
+      ],
+      "interpretation": "This placement affects the individual's approach to luck and spirituality.",
+      "exceptions": [],
+      "dependencies": [],
+      "timestamp": "00:00:57"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Influence of Rahu in 9th House",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Rahu in the 9th house",
+      "analytical_steps": [
+        "Identify characteristics of Rahu.",
+        "Analyze the implications of the 9th house."
+      ],
+      "rules_applied": [
+        "Rahu and Ketu placement rule."
+      ],
+      "conclusion": "Individuals may pursue unconventional paths in spirituality and may challenge traditional beliefs.",
+      "timestamp": "00:03:01"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "A shadow planet representing illusion and quick results.",
+        "timestamp": "00:01:11"
+      },
+      {
+        "name": "9th House",
+        "category": "House",
+        "description": "The house of luck, religion, and higher learning.",
+        "timestamp": "00:00:19"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "A shadow planet always positioned opposite to Rahu.",
+        "timestamp": "00:00:57"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Rahu",
+        "relationship_type": "placed_in",
+        "target_name": "9th House",
+        "conditions": [],
+        "timestamp": "00:01:01"
+      },
+      {
+        "source_name": "Ketu",
+        "relationship_type": "depends_on",
+        "target_name": "Rahu",
+        "conditions": [
+          "Ketu is always 180 degrees from Rahu."
+        ],
+        "timestamp": "00:00:57"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Rahu",
+      "original_script_or_sanskrit": "राहु",
+      "definition": "A shadow planet associated with illusion and material desires.",
+      "abbreviation": "N/A",
+      "timestamp": "00:01:11"
+    },
+    {
+      "term": "9th House",
+      "original_script_or_sanskrit": "नवम भाव",
+      "definition": "The house representing luck, religion, and higher learning.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:19"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Afflicted Rahu",
+      "statement": "Afflicted Rahu may lead to unlawful activities.",
+      "condition_or_context": "When Rahu is negatively influenced in the 9th house.",
+      "timestamp": "00:03:46"
+    }
+  ]
+}

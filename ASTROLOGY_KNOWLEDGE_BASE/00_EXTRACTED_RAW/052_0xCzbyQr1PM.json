@@ -1,0 +1,304 @@
+{
+  "video_metadata": {
+    "sequence_number": 52,
+    "video_id": "0xCzbyQr1PM",
+    "title": "Vedic Astrology Classes - 51 Fourth House",
+    "url": "https://www.youtube.com/watch?v=0xCzbyQr1PM",
+    "duration_seconds": 298,
+    "duration_formatted": "00:04:58",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 11000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 69,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Fourth House in Vedic Astrology",
+  "subtopics": [
+    "Significance of Fourth House",
+    "Effects of Rahu in Fourth House",
+    "Effects of Ketu in Fourth House"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of planetary influences",
+    "Basic knowledge of house significations"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Fourth House (Chaturth Bhava)",
+      "domain": "Vedic Astrology",
+      "definition": "The Fourth House represents happiness, home, homeland, worldly comforts, property, and land.",
+      "detailed_explanation": "The Fourth House is also referred to as 'Sukh Bhava' and is crucial for understanding aspects related to one's mother and domestic life.",
+      "fundamental_principles": [
+        "Represents home and family",
+        "Indicates emotional well-being"
+      ],
+      "rules_and_conditions": [
+        "Influenced by the placement of planets within the house"
+      ],
+      "astrological_significance": "It is essential for assessing family life and emotional stability.",
+      "practical_applications": [
+        "Analyzing family dynamics",
+        "Understanding emotional attachments"
+      ],
+      "related_concepts": [
+        "Rahu",
+        "Ketu",
+        "Mother"
+      ],
+      "exceptions_and_limitations": [
+        "Placement of malefic planets can alter the positive significations."
+      ],
+      "instructor_examples": [
+        "Rahu's influence leading to separation from home."
+      ],
+      "important_observations": [
+        "The Fourth House is pivotal for understanding one's relationship with their mother."
+      ],
+      "common_mistakes": [
+        "Overlooking the impact of Rahu and Ketu on family life."
+      ],
+      "timestamp": "00:00:15"
+    },
+    {
+      "concept_name": "Rahu in Fourth House",
+      "domain": "Vedic Astrology",
+      "definition": "Rahu's placement in the Fourth House can lead to separation from home and mother.",
+      "detailed_explanation": "When Rahu is present in the Fourth House, it often results in the individual living away from their parental home, possibly in a foreign country, and may indicate a tumultuous family life.",
+      "fundamental_principles": [
+        "Rahu signifies illusions and separation."
+      ],
+      "rules_and_conditions": [
+        "Rahu's unfavorable position can lead to stress in married life and health issues."
+      ],
+      "astrological_significance": "Indicates challenges in family life and emotional stability.",
+      "practical_applications": [
+        "Assessing the need for relocation due to job requirements."
+      ],
+      "related_concepts": [
+        "Fourth House",
+        "Mother",
+        "Family Life"
+      ],
+      "exceptions_and_limitations": [
+        "Not all individuals with Rahu in the Fourth House will experience negative outcomes."
+      ],
+      "instructor_examples": [
+        "Individuals with Rahu may have a transferable job."
+      ],
+      "important_observations": [
+        "Rahu can create a strong desire for control over one's home."
+      ],
+      "common_mistakes": [
+        "Assuming all Rahu placements are detrimental."
+      ],
+      "timestamp": "00:00:59"
+    },
+    {
+      "concept_name": "Ketu in Fourth House",
+      "domain": "Vedic Astrology",
+      "definition": "Ketu's placement in the Fourth House can lead to feelings of isolation from home and mother.",
+      "detailed_explanation": "Ketu signifies mystery and isolation, and its presence in the Fourth House may result in the individual feeling neglected by their mother and often leads to a busy professional life away from home.",
+      "fundamental_principles": [
+        "Ketu represents spiritual pursuits and detachment."
+      ],
+      "rules_and_conditions": [
+        "Ketu can lead to a preference for separate financial management between spouses."
+      ],
+      "astrological_significance": "Highlights the need for independence in personal and financial matters.",
+      "practical_applications": [
+        "Understanding the dynamics of marital finances."
+      ],
+      "related_concepts": [
+        "Fourth House",
+        "Mother",
+        "Spirituality"
+      ],
+      "exceptions_and_limitations": [
+        "Not all individuals with Ketu will experience neglect from their mother."
+      ],
+      "instructor_examples": [
+        "Couples maintaining separate accounts."
+      ],
+      "important_observations": [
+        "Ketu can lead to sudden job opportunities abroad."
+      ],
+      "common_mistakes": [
+        "Neglecting the spiritual aspect of Ketu."
+      ],
+      "timestamp": "00:02:31"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the Fourth House and its significations.",
+      "first_factors_examined": [
+        "Placement of Rahu and Ketu"
+      ],
+      "relationships_considered": [
+        "Impact on family life and emotional well-being"
+      ],
+      "factor_combination_logic": "Analyzing how planetary placements influence the Fourth House.",
+      "conclusion_derivation": "Determining the overall impact on the individual's domestic life.",
+      "interpretation_modifiers": [
+        "Consideration of other planetary influences."
+      ],
+      "exceptions_to_check": [
+        "Specific placements that may alter general interpretations."
+      ],
+      "timestamp": "00:00:15"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Rahu's Influence on Family Life",
+      "domain": "Vedic Astrology",
+      "description": "Rahu in the Fourth House can lead to separation from home and family.",
+      "conditions": [
+        "Rahu is placed in the Fourth House."
+      ],
+      "interpretation": "The individual may experience challenges in family relationships and may live away from home.",
+      "exceptions": [
+        "Not all individuals with Rahu will have negative experiences."
+      ],
+      "dependencies": [
+        "Placement of other planets in the chart."
+      ],
+      "timestamp": "00:00:59"
+    },
+    {
+      "rule_name": "Ketu's Influence on Independence",
+      "domain": "Vedic Astrology",
+      "description": "Ketu in the Fourth House may lead to a preference for financial independence in relationships.",
+      "conditions": [
+        "Ketu is placed in the Fourth House."
+      ],
+      "interpretation": "Couples may maintain separate financial accounts and assets.",
+      "exceptions": [
+        "Not all individuals with Ketu will have this preference."
+      ],
+      "dependencies": [
+        "Overall chart analysis."
+      ],
+      "timestamp": "00:02:31"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Rahu's Impact on Relocation",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Rahu in Fourth House",
+      "analytical_steps": [
+        "Identify placement of Rahu",
+        "Analyze family dynamics",
+        "Assess potential for relocation"
+      ],
+      "rules_applied": [
+        "Rahu's Influence on Family Life"
+      ],
+      "conclusion": "The individual may need to relocate for work, impacting family relationships.",
+      "timestamp": "00:00:59"
+    },
+    {
+      "example_title": "Ketu's Financial Independence",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Ketu in Fourth House",
+      "analytical_steps": [
+        "Identify placement of Ketu",
+        "Evaluate marital financial dynamics"
+      ],
+      "rules_applied": [
+        "Ketu's Influence on Independence"
+      ],
+      "conclusion": "The couple may prefer to keep their finances separate.",
+      "timestamp": "00:02:31"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Fourth House",
+        "category": "House",
+        "description": "Represents happiness, home, and family life.",
+        "timestamp": "00:00:15"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Signifies illusions and separation.",
+        "timestamp": "00:00:59"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "Represents mystery and isolation.",
+        "timestamp": "00:02:31"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Rahu",
+        "relationship_type": "modifies",
+        "target_name": "Fourth House",
+        "conditions": [
+          "Rahu is placed in the Fourth House"
+        ],
+        "timestamp": "00:00:59"
+      },
+      {
+        "source_name": "Ketu",
+        "relationship_type": "modifies",
+        "target_name": "Fourth House",
+        "conditions": [
+          "Ketu is placed in the Fourth House"
+        ],
+        "timestamp": "00:02:31"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Fourth House",
+      "original_script_or_sanskrit": "Chaturth Bhava",
+      "definition": "House representing happiness, home, and family.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:15"
+    },
+    {
+      "term": "Rahu",
+      "original_script_or_sanskrit": "Rahu",
+      "definition": "Planet signifying illusions and separation.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:59"
+    },
+    {
+      "term": "Ketu",
+      "original_script_or_sanskrit": "Ketu",
+      "definition": "Planet representing mystery and isolation.",
+      "abbreviation": "N/A",
+      "timestamp": "00:02:31"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Rahu in Fourth House",
+      "statement": "Not all individuals with Rahu will experience negative outcomes.",
+      "condition_or_context": "Depends on overall chart analysis.",
+      "timestamp": "00:00:59"
+    },
+    {
+      "topic": "Ketu in Fourth House",
+      "statement": "Not all individuals with Ketu will prefer financial independence.",
+      "condition_or_context": "Varies based on personal circumstances.",
+      "timestamp": "00:02:31"
+    }
+  ]
+}

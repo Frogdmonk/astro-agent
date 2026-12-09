@@ -1,0 +1,376 @@
+{
+  "video_metadata": {
+    "sequence_number": 13,
+    "video_id": "fvugtaTahbk",
+    "title": "Vedic Astrology Classes - 13",
+    "url": "https://www.youtube.com/watch?v=fvugtaTahbk",
+    "duration_seconds": 751,
+    "duration_formatted": "00:12:31",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 84000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 184,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Vedic Astrology - Zodiac Signs",
+  "subtopics": [
+    "Introduction to Zodiac Signs",
+    "Characteristics of Each Zodiac Sign",
+    "Ruling Planets of Zodiac Signs"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Zodiac Signs",
+    "Planetary Rulership"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Zodiac Signs",
+      "domain": "Zodiac Signs",
+      "definition": "The twelve divisions of the celestial sphere in Vedic astrology.",
+      "detailed_explanation": "Each zodiac sign represents specific characteristics and is associated with a ruling planet.",
+      "fundamental_principles": [
+        "Each zodiac sign has a unique symbol.",
+        "Zodiac signs are numbered and must be memorized in order."
+      ],
+      "rules_and_conditions": [
+        "Zodiac signs are represented by specific symbols.",
+        "Each sign is governed by a ruling planet."
+      ],
+      "astrological_significance": "Zodiac signs influence personality traits and life events.",
+      "practical_applications": [
+        "Used in horoscopes to determine personality and fate."
+      ],
+      "related_concepts": [
+        "Ruling Planets",
+        "Astrological Houses"
+      ],
+      "exceptions_and_limitations": "The Sun and Moon are the lords of only one sign each.",
+      "instructor_examples": [
+        "Aries is represented by a male sheep.",
+        "Taurus is represented by an ox."
+      ],
+      "important_observations": "The signs must be memorized in the same order as presented.",
+      "common_mistakes": "Forgetting the order of zodiac signs.",
+      "timestamp": "00:00:12"
+    },
+    {
+      "concept_name": "Ruling Planets",
+      "domain": "Planetary Rulership",
+      "definition": "The planets that govern each zodiac sign.",
+      "detailed_explanation": "Each zodiac sign is ruled by one of the seven planets, which influences the characteristics of that sign.",
+      "fundamental_principles": [
+        "The Sun rules Leo.",
+        "The Moon rules Cancer."
+      ],
+      "rules_and_conditions": [
+        "Each sign has a specific ruling planet.",
+        "The ruling planet is referred to as 'Rashi Swami' in Hindi."
+      ],
+      "astrological_significance": "The ruling planet affects the traits and behaviors associated with the zodiac sign.",
+      "practical_applications": [
+        "Understanding the influence of ruling planets on individuals."
+      ],
+      "related_concepts": [
+        "Zodiac Signs",
+        "Astrological Houses"
+      ],
+      "exceptions_and_limitations": "The Sun and Moon are unique in ruling only one sign each.",
+      "instructor_examples": [
+        "Mars rules Aries and Scorpio.",
+        "Venus rules Taurus and Libra."
+      ],
+      "important_observations": "The ruling planets can be memorized using a table.",
+      "common_mistakes": "Confusing the ruling planets of different signs.",
+      "timestamp": "00:07:04"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction to zodiac signs and their characteristics.",
+      "first_factors_examined": [
+        "Zodiac signs and their symbols.",
+        "Ruling planets of each sign."
+      ],
+      "relationships_considered": [
+        "The connection between zodiac signs and their ruling planets."
+      ],
+      "factor_combination_logic": "Zodiac signs are grouped based on their ruling planets.",
+      "conclusion_derivation": "Understanding the significance of each sign and its ruling planet.",
+      "interpretation_modifiers": [
+        "Consider the unique characteristics of each sign."
+      ],
+      "exceptions_to_check": [
+        "The unique rulership of the Sun and Moon."
+      ],
+      "timestamp": "00:12:21"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Ruling Planet Assignment",
+      "domain": "Planetary Rulership",
+      "description": "Each zodiac sign is assigned a ruling planet.",
+      "conditions": [
+        "The Sun rules only Leo.",
+        "The Moon rules only Cancer."
+      ],
+      "interpretation": "The ruling planet influences the traits of the zodiac sign.",
+      "exceptions": [
+        "Sun and Moon are unique in their rulership."
+      ],
+      "dependencies": [
+        "Understanding of zodiac signs."
+      ],
+      "timestamp": "00:09:15"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Understanding Zodiac Signs and Rulership",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Zodiac signs and their symbols.",
+      "analytical_steps": [
+        "Identify each zodiac sign.",
+        "Associate each sign with its ruling planet."
+      ],
+      "rules_applied": [
+        "Ruling Planet Assignment"
+      ],
+      "conclusion": "Each zodiac sign has unique characteristics influenced by its ruling planet.",
+      "timestamp": "00:12:21"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Aries",
+        "category": "ZodiacSign",
+        "description": "The first zodiac sign, represented by a male sheep.",
+        "timestamp": "00:01:06"
+      },
+      {
+        "name": "Taurus",
+        "category": "ZodiacSign",
+        "description": "The second zodiac sign, represented by an ox.",
+        "timestamp": "00:01:32"
+      },
+      {
+        "name": "Gemini",
+        "category": "ZodiacSign",
+        "description": "The third zodiac sign, represented by a couple.",
+        "timestamp": "00:01:55"
+      },
+      {
+        "name": "Cancer",
+        "category": "ZodiacSign",
+        "description": "The fourth zodiac sign, represented by a crab.",
+        "timestamp": "00:02:45"
+      },
+      {
+        "name": "Leo",
+        "category": "ZodiacSign",
+        "description": "The fifth zodiac sign, represented by a lion.",
+        "timestamp": "00:03:01"
+      },
+      {
+        "name": "Virgo",
+        "category": "ZodiacSign",
+        "description": "The sixth zodiac sign, represented by a female with grains.",
+        "timestamp": "00:03:32"
+      },
+      {
+        "name": "Libra",
+        "category": "ZodiacSign",
+        "description": "The seventh zodiac sign, represented by a man holding a balancing rod.",
+        "timestamp": "00:03:28"
+      },
+      {
+        "name": "Scorpio",
+        "category": "ZodiacSign",
+        "description": "The eighth zodiac sign, represented by a scorpion.",
+        "timestamp": "00:04:01"
+      },
+      {
+        "name": "Sagittarius",
+        "category": "ZodiacSign",
+        "description": "The ninth zodiac sign, represented by a half-man, half-horse.",
+        "timestamp": "00:04:09"
+      },
+      {
+        "name": "Capricorn",
+        "category": "ZodiacSign",
+        "description": "The tenth zodiac sign, represented by a deer and a crocodile.",
+        "timestamp": "00:04:39"
+      },
+      {
+        "name": "Aquarius",
+        "category": "ZodiacSign",
+        "description": "The eleventh zodiac sign, represented by a man holding a picture of water.",
+        "timestamp": "00:05:06"
+      },
+      {
+        "name": "Pisces",
+        "category": "ZodiacSign",
+        "description": "The twelfth zodiac sign, represented by two fish moving in opposite directions.",
+        "timestamp": "00:05:30"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "The ruling planet of Aries and Scorpio.",
+        "timestamp": "00:07:33"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "The ruling planet of Taurus and Libra.",
+        "timestamp": "00:07:44"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "The ruling planet of Gemini and Virgo.",
+        "timestamp": "00:07:54"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "The ruling planet of Cancer.",
+        "timestamp": "00:08:04"
+      },
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "The ruling planet of Leo.",
+        "timestamp": "00:08:09"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "The ruling planet of Sagittarius and Pisces.",
+        "timestamp": "00:08:41"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "The ruling planet of Capricorn and Aquarius.",
+        "timestamp": "00:08:51"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Aries",
+        "relationship_type": "rules",
+        "target_name": "Mars",
+        "conditions": [],
+        "timestamp": "00:07:33"
+      },
+      {
+        "source_name": "Taurus",
+        "relationship_type": "rules",
+        "target_name": "Venus",
+        "conditions": [],
+        "timestamp": "00:07:44"
+      },
+      {
+        "source_name": "Gemini",
+        "relationship_type": "rules",
+        "target_name": "Mercury",
+        "conditions": [],
+        "timestamp": "00:07:54"
+      },
+      {
+        "source_name": "Cancer",
+        "relationship_type": "rules",
+        "target_name": "Moon",
+        "conditions": [],
+        "timestamp": "00:08:04"
+      },
+      {
+        "source_name": "Leo",
+        "relationship_type": "rules",
+        "target_name": "Sun",
+        "conditions": [],
+        "timestamp": "00:08:09"
+      },
+      {
+        "source_name": "Virgo",
+        "relationship_type": "rules",
+        "target_name": "Mercury",
+        "conditions": [],
+        "timestamp": "00:08:26"
+      },
+      {
+        "source_name": "Libra",
+        "relationship_type": "rules",
+        "target_name": "Venus",
+        "conditions": [],
+        "timestamp": "00:08:31"
+      },
+      {
+        "source_name": "Scorpio",
+        "relationship_type": "rules",
+        "target_name": "Mars",
+        "conditions": [],
+        "timestamp": "00:08:37"
+      },
+      {
+        "source_name": "Sagittarius",
+        "relationship_type": "rules",
+        "target_name": "Jupiter",
+        "conditions": [],
+        "timestamp": "00:08:41"
+      },
+      {
+        "source_name": "Capricorn",
+        "relationship_type": "rules",
+        "target_name": "Saturn",
+        "conditions": [],
+        "timestamp": "00:08:51"
+      },
+      {
+        "source_name": "Aquarius",
+        "relationship_type": "rules",
+        "target_name": "Saturn",
+        "conditions": [],
+        "timestamp": "00:09:01"
+      },
+      {
+        "source_name": "Pisces",
+        "relationship_type": "rules",
+        "target_name": "Jupiter",
+        "conditions": [],
+        "timestamp": "00:09:08"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Rashi",
+      "original_script_or_sanskrit": "राशि",
+      "definition": "Zodiac sign in Vedic astrology.",
+      "abbreviation": "N/A",
+      "timestamp": "00:06:14"
+    },
+    {
+      "term": "Rashi Swami",
+      "original_script_or_sanskrit": "राशि स्वामी",
+      "definition": "Ruling planet of a zodiac sign.",
+      "abbreviation": "N/A",
+      "timestamp": "00:07:22"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Ruling Planets",
+      "statement": "The Sun and Moon are the lords of only one zodiac sign each.",
+      "condition_or_context": "This is unique compared to other planets.",
+      "timestamp": "00:09:15"
+    }
+  ]
+}

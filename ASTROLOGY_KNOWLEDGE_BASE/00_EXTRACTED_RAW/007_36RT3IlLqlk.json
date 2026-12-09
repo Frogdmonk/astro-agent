@@ -1,0 +1,289 @@
+{
+  "video_metadata": {
+    "sequence_number": 7,
+    "video_id": "36RT3IlLqlk",
+    "title": "Planets and Humans - Vedic Astrology Classes - 7",
+    "url": "https://www.youtube.com/watch?v=36RT3IlLqlk",
+    "duration_seconds": 185,
+    "duration_formatted": "00:03:05",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 109000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 53,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Planets and Their Representations in Vedic Astrology",
+  "subtopics": [
+    "Planetary Influence on Human Life",
+    "Planetary Representations of Family Members"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrological Significance of Planets",
+    "Human Relationships in Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Sun",
+      "domain": "Astrological Significance of Planets",
+      "definition": "Represents the Soul (Atma) and is considered the soul of the universe.",
+      "detailed_explanation": "A favorable Sun in a horoscope indicates a strong and influential personality.",
+      "fundamental_principles": [
+        "Sun represents the core essence of life."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates the strength of personality and influence.",
+      "practical_applications": [
+        "Assessing personal strength and influence."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:34"
+    },
+    {
+      "concept_name": "Moon",
+      "domain": "Astrological Significance of Planets",
+      "definition": "Represents the mind (Manas).",
+      "detailed_explanation": "An afflicted Moon indicates an unstable mind or potential mental health issues such as depression.",
+      "fundamental_principles": [
+        "Moon governs emotional stability."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Reflects mental health and emotional well-being.",
+      "practical_applications": [
+        "Evaluating mental health and emotional stability."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:54"
+    },
+    {
+      "concept_name": "Mars",
+      "domain": "Astrological Significance of Planets",
+      "definition": "Signifies strength (urja).",
+      "detailed_explanation": "Represents physical strength and courage.",
+      "fundamental_principles": [
+        "Mars is associated with energy and assertiveness."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates physical strength and competitive spirit.",
+      "practical_applications": [
+        "Assessing physical capabilities and assertiveness."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:09"
+    },
+    {
+      "concept_name": "Mercury",
+      "domain": "Astrological Significance of Planets",
+      "definition": "Controls speech.",
+      "detailed_explanation": "Represents communication skills and intellect.",
+      "fundamental_principles": [
+        "Mercury is linked to communication and analytical abilities."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates the quality of communication and intellect.",
+      "practical_applications": [
+        "Evaluating communication skills and intellectual pursuits."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:14"
+    },
+    {
+      "concept_name": "Jupiter",
+      "domain": "Astrological Significance of Planets",
+      "definition": "Signifies knowledge.",
+      "detailed_explanation": "Can represent spiritual knowledge or higher education.",
+      "fundamental_principles": [
+        "Jupiter is associated with wisdom and growth."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates the pursuit of knowledge and wisdom.",
+      "practical_applications": [
+        "Assessing educational and spiritual growth."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:18"
+    },
+    {
+      "concept_name": "Venus",
+      "domain": "Astrological Significance of Planets",
+      "definition": "Governs relationships and partnerships.",
+      "detailed_explanation": "Represents spouse, life partner, and business partner.",
+      "fundamental_principles": [
+        "Venus is linked to love, beauty, and harmony."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates the quality of relationships and partnerships.",
+      "practical_applications": [
+        "Evaluating personal and business relationships."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:30"
+    },
+    {
+      "concept_name": "Saturn",
+      "domain": "Astrological Significance of Planets",
+      "definition": "Signifies grief.",
+      "detailed_explanation": "Represents challenges and hardships in life.",
+      "fundamental_principles": [
+        "Saturn is associated with discipline and responsibility."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates areas of struggle and lessons to be learned.",
+      "practical_applications": [
+        "Assessing challenges and responsibilities."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:32"
+    },
+    {
+      "concept_name": "Rahu",
+      "domain": "Astrological Significance of Planets",
+      "definition": "Represents paternal grandfather and maternal grandmother.",
+      "detailed_explanation": "Also signifies very old people.",
+      "fundamental_principles": [
+        "Rahu is linked to unconventionality and hidden aspects."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates ancestral connections and hidden influences.",
+      "practical_applications": [
+        "Evaluating family lineage and hidden influences."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:43"
+    },
+    {
+      "concept_name": "Ketu",
+      "domain": "Astrological Significance of Planets",
+      "definition": "Represents paternal grandmother and maternal grandfather.",
+      "detailed_explanation": "Also signifies very old people.",
+      "fundamental_principles": [
+        "Ketu is associated with spirituality and detachment."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates spiritual connections and ancestral influences.",
+      "practical_applications": [
+        "Evaluating spiritual lineage and influences."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:57"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the role of planets in human life.",
+      "first_factors_examined": [
+        "The nature of each planet."
+      ],
+      "relationships_considered": [
+        "How planets represent different family members."
+      ],
+      "factor_combination_logic": "Each planet's influence is assessed individually.",
+      "conclusion_derivation": "Conclusions are drawn based on the planetary positions in the horoscope.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:06"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents the Soul (Atma) and personality strength.",
+        "timestamp": "00:00:34"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Represents the mind (Manas) and emotional stability.",
+        "timestamp": "00:00:54"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Signifies strength (urja) and physical energy.",
+        "timestamp": "00:01:09"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Controls speech and communication skills.",
+        "timestamp": "00:01:14"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Signifies knowledge and wisdom.",
+        "timestamp": "00:01:18"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Governs relationships and partnerships.",
+        "timestamp": "00:01:30"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Signifies grief and challenges.",
+        "timestamp": "00:01:32"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "Represents paternal grandfather and maternal grandmother.",
+        "timestamp": "00:02:43"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "Represents paternal grandmother and maternal grandfather.",
+        "timestamp": "00:02:57"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

@@ -1,0 +1,209 @@
+{
+  "video_metadata": {
+    "sequence_number": 59,
+    "video_id": "UAT-xi1IgXQ",
+    "title": "Vedic Astrology Classes - 58 Sixth House",
+    "url": "https://www.youtube.com/watch?v=UAT-xi1IgXQ",
+    "duration_seconds": 361,
+    "duration_formatted": "00:06:01",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 9800,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 75,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Sixth House of a Birth Chart",
+  "subtopics": [
+    "Diseases",
+    "Enemies",
+    "Competition",
+    "Professional Life",
+    "Family Relations"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Sixth House",
+      "domain": "Vedic Astrology",
+      "definition": "The sixth house in a birth chart is primarily associated with diseases, conflicts, enemies, and professional challenges.",
+      "detailed_explanation": "The sixth house is consulted for matters related to curable diseases, wounds, accidents, litigation, debt, and competition. It also reflects the individual's ability to manage conflicts and obstacles in their professional life.",
+      "fundamental_principles": [
+        "The sixth house represents challenges and adversities.",
+        "It is linked to health and service-oriented professions."
+      ],
+      "rules_and_conditions": [
+        "Presence of benefic planets in the sixth house is generally not favorable."
+      ],
+      "astrological_significance": "The sixth house indicates how a person deals with adversities and their health-related issues.",
+      "practical_applications": [
+        "Assessing health issues and potential conflicts in personal and professional life."
+      ],
+      "related_concepts": [
+        "Sun in the Sixth House",
+        "Moon in the Sixth House"
+      ],
+      "exceptions_and_limitations": "Afflicted planets in the sixth house can lead to negative outcomes.",
+      "instructor_examples": [
+        "Sun in the sixth house brings good results if it is in its own house or exalted."
+      ],
+      "important_observations": [
+        "Afflicted Sun can lead to serious health issues."
+      ],
+      "common_mistakes": [
+        "Assuming all placements in the sixth house are negative without considering the nature of the planets."
+      ],
+      "timestamp": "00:00:11"
+    },
+    {
+      "concept_name": "Sun in the Sixth House",
+      "domain": "Vedic Astrology",
+      "definition": "The presence of the Sun in the sixth house is associated with bravery, creativity, and problem-solving abilities.",
+      "detailed_explanation": "The Sun, being a natural male 'fick', enhances the person's ability to face competition and manage conflicts effectively. It also indicates a potential connection to the medical profession through the father.",
+      "fundamental_principles": [
+        "Sun represents leadership and authority.",
+        "It provides wisdom to differentiate between friends and enemies."
+      ],
+      "rules_and_conditions": [
+        "If the Sun is in its own house or exalted, it yields positive results."
+      ],
+      "astrological_significance": "The Sun's placement in the sixth house can indicate a strong ability to overcome obstacles and manage health-related issues.",
+      "practical_applications": [
+        "Evaluating leadership qualities and conflict resolution skills."
+      ],
+      "related_concepts": [
+        "Sixth House",
+        "Father's Profession"
+      ],
+      "exceptions_and_limitations": "Afflicted Sun can lead to health problems and negative outcomes.",
+      "instructor_examples": [
+        "Afflicted Sun may cause fractures and digestive issues."
+      ],
+      "important_observations": [
+        "The Sun's placement can influence the father's profession."
+      ],
+      "common_mistakes": [
+        "Ignoring the effects of affliction on the Sun's positive attributes."
+      ],
+      "timestamp": "00:00:40"
+    },
+    {
+      "concept_name": "Moon in the Sixth House",
+      "domain": "Vedic Astrology",
+      "definition": "The presence of the Moon in the sixth house is generally considered unfavorable.",
+      "detailed_explanation": "When the Moon is alone in the sixth house, it can lead to Bala reached, making the individual prone to diseases in childhood. It also contributes to laziness and emotional instability.",
+      "fundamental_principles": [
+        "The Moon loses its strength in the sixth house.",
+        "It can lead to conflicts with family members."
+      ],
+      "rules_and_conditions": [
+        "The presence of benefic planets in the sixth house is not considered good."
+      ],
+      "astrological_significance": "The Moon's placement can indicate emotional challenges and health vulnerabilities.",
+      "practical_applications": [
+        "Understanding emotional health and family dynamics."
+      ],
+      "related_concepts": [
+        "Sixth House",
+        "Family Conflicts"
+      ],
+      "exceptions_and_limitations": "The Moon's negative effects can be mitigated by other strong placements in the chart.",
+      "instructor_examples": [
+        "Individuals with Moon in the sixth house may face continuous struggles."
+      ],
+      "important_observations": [
+        "The Moon can create conflicts with siblings and parents."
+      ],
+      "common_mistakes": [
+        "Overlooking the Moon's negative impact due to its benefic nature."
+      ],
+      "timestamp": "00:03:44"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the sixth house in a birth chart.",
+      "first_factors_examined": [
+        "Presence of planets in the sixth house."
+      ],
+      "relationships_considered": [
+        "How planets influence health and conflicts."
+      ],
+      "factor_combination_logic": "Evaluating the nature of planets and their placements.",
+      "conclusion_derivation": "Determining the overall impact of the sixth house on the individual's life.",
+      "interpretation_modifiers": [
+        "Afflictions and exaltations of planets."
+      ],
+      "exceptions_to_check": [
+        "Afflicted planets leading to negative outcomes."
+      ],
+      "timestamp": "00:00:11"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Benefic Planets in the Sixth House",
+      "domain": "Vedic Astrology",
+      "description": "The presence of benefic planets in the sixth house is generally not favorable.",
+      "conditions": [
+        "Benefic planets struggle against the negative effects of the sixth house."
+      ],
+      "interpretation": "Benefic planets may lead to increased vulnerability to health issues.",
+      "exceptions": [
+        "Strong placements of other planets may mitigate negative effects."
+      ],
+      "dependencies": [],
+      "timestamp": "00:04:04"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sixth House",
+        "category": "House",
+        "description": "Represents diseases, conflicts, and professional challenges.",
+        "timestamp": "00:00:11"
+      },
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents leadership, authority, and problem-solving abilities.",
+        "timestamp": "00:00:40"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Represents emotions and can indicate vulnerabilities in the sixth house.",
+        "timestamp": "00:03:44"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "modifies",
+        "target_name": "Sixth House",
+        "conditions": [
+          "If Sun is in its own house or exalted, it brings good results."
+        ],
+        "timestamp": "00:00:40"
+      },
+      {
+        "source_name": "Moon",
+        "relationship_type": "modifies",
+        "target_name": "Sixth House",
+        "conditions": [
+          "Presence of Moon leads to emotional instability and health issues."
+        ],
+        "timestamp": "00:03:44"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

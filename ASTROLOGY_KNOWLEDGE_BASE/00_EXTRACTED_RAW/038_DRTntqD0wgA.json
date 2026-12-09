@@ -1,0 +1,164 @@
+{
+  "video_metadata": {
+    "sequence_number": 38,
+    "video_id": "DRTntqD0wgA",
+    "title": "Second House in Astrology Vedic Astrology Classes - 38",
+    "url": "https://www.youtube.com/watch?v=DRTntqD0wgA",
+    "duration_seconds": 243,
+    "duration_formatted": "00:04:03",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 24000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 91,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Second House in Vedic Astrology",
+  "subtopics": [
+    "Influence of Benefics and Malefics",
+    "Significance of the Second House",
+    "Health and Monetary Aspects"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Second House",
+      "domain": "Vedic Astrology",
+      "definition": "The second house in a birth chart represents various aspects related to family, speech, monetary gains, and health.",
+      "detailed_explanation": "The second house is associated with childhood family, speech, face, right eye, eyesight, nose, mouth, money, monetary savings, charity, gifts received, eating habits, and basic education.",
+      "fundamental_principles": [
+        "Represents family and childhood",
+        "Influences speech and communication",
+        "Indicates monetary aspects"
+      ],
+      "rules_and_conditions": [
+        "Benefic influences lead to good speaking skills and polite communication.",
+        "Malefic influences can lead to harsh language and difficulties in saving money."
+      ],
+      "astrological_significance": "The second house is crucial for understanding a person's financial situation and communication style.",
+      "practical_applications": [
+        "Assessing speaking skills based on the second house's condition.",
+        "Evaluating monetary gains and savings potential."
+      ],
+      "related_concepts": [
+        "Benefics",
+        "Malefics",
+        "Monetary Gains"
+      ],
+      "exceptions_and_limitations": "If a malefic planet in the second house is exalted or in its own house, positive results may occur.",
+      "instructor_examples": [
+        "Good speaking skills with benefic influence.",
+        "Harsh language with malefic influence."
+      ],
+      "important_observations": "Malefic influences can cause health issues related to the face and eyes.",
+      "common_mistakes": "Assuming all malefic influences are negative without considering exaltation or own house placement.",
+      "timestamp": "00:00:14"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the second house in a birth chart.",
+      "first_factors_examined": [
+        "Influence of benefic and malefic planets"
+      ],
+      "relationships_considered": [
+        "Connection between second house and monetary gains",
+        "Impact on speech and health"
+      ],
+      "factor_combination_logic": "Evaluating the nature of planets influencing the second house.",
+      "conclusion_derivation": "The overall condition of the second house determines the person's financial and communicative abilities.",
+      "interpretation_modifiers": [
+        "Exaltation of malefic planets can lead to positive outcomes."
+      ],
+      "exceptions_to_check": [
+        "Malefic planets in exalted or own house positions."
+      ],
+      "timestamp": "00:00:14"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Influence of Benefics and Malefics on the Second House",
+      "domain": "Vedic Astrology",
+      "description": "The nature of planets influencing the second house affects communication and financial aspects.",
+      "conditions": [
+        "Benefics lead to positive outcomes.",
+        "Malefics lead to challenges."
+      ],
+      "interpretation": "Benefic influences enhance speaking skills and financial stability, while malefic influences can cause difficulties.",
+      "exceptions": [
+        "Exalted malefics may yield positive results."
+      ],
+      "dependencies": [
+        "Position of the second house lord"
+      ],
+      "timestamp": "00:00:14"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Influence of Benefics on Speaking Skills",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Second house influenced by benefics.",
+      "analytical_steps": [
+        "Identify the planets influencing the second house.",
+        "Evaluate their nature (benefic or malefic)."
+      ],
+      "rules_applied": [
+        "Benefic influence leads to good speaking skills."
+      ],
+      "conclusion": "The person possesses good speaking skills and communicates politely.",
+      "timestamp": "00:01:43"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Second House",
+        "category": "House",
+        "description": "Represents family, speech, monetary gains, and health.",
+        "timestamp": "00:00:14"
+      },
+      {
+        "name": "Benefics",
+        "category": "Concept",
+        "description": "Planets that provide positive influences.",
+        "timestamp": "00:01:43"
+      },
+      {
+        "name": "Malefics",
+        "category": "Concept",
+        "description": "Planets that provide negative influences.",
+        "timestamp": "00:01:43"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Second House",
+        "relationship_type": "modifies",
+        "target_name": "Benefics",
+        "conditions": [
+          "Influence leads to positive outcomes."
+        ],
+        "timestamp": "00:01:43"
+      },
+      {
+        "source_name": "Second House",
+        "relationship_type": "modifies",
+        "target_name": "Malefics",
+        "conditions": [
+          "Influence leads to negative outcomes."
+        ],
+        "timestamp": "00:01:43"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

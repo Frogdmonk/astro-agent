@@ -1,0 +1,208 @@
+{
+  "video_metadata": {
+    "sequence_number": 21,
+    "video_id": "XxRgNYFR82w",
+    "title": "Vedic Astrology Classes - 21",
+    "url": "https://www.youtube.com/watch?v=XxRgNYFR82w",
+    "duration_seconds": 232,
+    "duration_formatted": "00:03:52",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 49000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 63,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Houses in Vedic Astrology",
+  "subtopics": [
+    "Seventh House",
+    "Eighth House",
+    "Ninth House",
+    "Tenth House",
+    "Eleventh House",
+    "Twelfth House"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of the first six houses"
+  ],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Seventh House (Kalat Bhava)",
+      "domain": "Houses",
+      "definition": "The house primarily associated with marriage and married life.",
+      "detailed_explanation": "The seventh house is consulted to know about one's marriage, married life, and spouse.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates the nature of relationships and partnerships.",
+      "practical_applications": [
+        "Analyzing marriage prospects",
+        "Understanding marital dynamics"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:22"
+    },
+    {
+      "concept_name": "Eighth House (Aav or Mau)",
+      "domain": "Houses",
+      "definition": "The house associated with age and death.",
+      "detailed_explanation": "The eighth house helps to know about the age of the person and is seen to understand death and its causes.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [],
+      "astrological_significance": "Provides insights into longevity and transformative experiences.",
+      "practical_applications": [
+        "Assessing longevity",
+        "Understanding life transitions"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:41"
+    },
+    {
+      "concept_name": "Ninth House (Navam Bhava)",
+      "domain": "Houses",
+      "definition": "The house associated with luck and religious activities.",
+      "detailed_explanation": "The ninth house is consulted for acts of pilgrimage, worship of God, and other religious activities. It is also known as the house of luck.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates fortune and the well-being of one's father.",
+      "practical_applications": [
+        "Evaluating spiritual pursuits",
+        "Understanding familial relationships"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:11"
+    },
+    {
+      "concept_name": "Tenth House (Dasham Bhava)",
+      "domain": "Houses",
+      "definition": "The house associated with deeds and profession.",
+      "detailed_explanation": "The tenth house explains the deeds one performs, which could be good or bad, and is mainly consulted to know about one's profession.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [],
+      "astrological_significance": "Reflects career and public life.",
+      "practical_applications": [
+        "Career analysis",
+        "Understanding professional reputation"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:14"
+    },
+    {
+      "concept_name": "Eleventh House (Aades Bhava)",
+      "domain": "Houses",
+      "definition": "The house associated with profits and gains.",
+      "detailed_explanation": "The eleventh house helps to know about all types of profits and gains.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates social networks and aspirations.",
+      "practical_applications": [
+        "Evaluating financial prospects",
+        "Understanding friendships and alliances"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:38"
+    },
+    {
+      "concept_name": "Twelfth House (Dwadash Bhava)",
+      "domain": "Houses",
+      "definition": "The house associated with expenditure and loss.",
+      "detailed_explanation": "Traditionally, the twelfth house is related to expenditure, loss, and wastage.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [],
+      "astrological_significance": "Indicates hidden matters and spiritual growth.",
+      "practical_applications": [
+        "Assessing financial management",
+        "Understanding subconscious influences"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:57"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Discussion of the remaining six houses in Vedic astrology.",
+      "first_factors_examined": [
+        "Names and traditional meanings of the houses"
+      ],
+      "relationships_considered": [],
+      "factor_combination_logic": "Each house is analyzed based on its traditional significance.",
+      "conclusion_derivation": "The houses provide insights into various aspects of life.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:12"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Seventh House",
+        "category": "House",
+        "description": "House of marriage and partnerships.",
+        "timestamp": "00:00:22"
+      },
+      {
+        "name": "Eighth House",
+        "category": "House",
+        "description": "House of age and death.",
+        "timestamp": "00:00:41"
+      },
+      {
+        "name": "Ninth House",
+        "category": "House",
+        "description": "House of luck and religion.",
+        "timestamp": "00:01:11"
+      },
+      {
+        "name": "Tenth House",
+        "category": "House",
+        "description": "House of deeds and profession.",
+        "timestamp": "00:02:14"
+      },
+      {
+        "name": "Eleventh House",
+        "category": "House",
+        "description": "House of profits and gains.",
+        "timestamp": "00:02:38"
+      },
+      {
+        "name": "Twelfth House",
+        "category": "House",
+        "description": "House of expenditure and loss.",
+        "timestamp": "00:02:57"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

@@ -1,0 +1,2090 @@
+[
+  {
+    "rule_id": "PLANET-001",
+    "rule_name": "Positioning of Rahu and Ketu",
+    "domain": "Planetary Behavior",
+    "description": "Rahu and Ketu are always positioned 180° apart in a horoscope.",
+    "conditions": [
+      "Rahu and Ketu cannot exist together."
+    ],
+    "interpretation": "Their positions influence the interpretation of the chart.",
+    "exceptions": [
+      "None specified."
+    ],
+    "dependencies": [
+      "Understanding of lunar nodes"
+    ],
+    "source": {
+      "sequence_number": 8,
+      "video_id": "StOMlKOr8_k",
+      "video_title": "Vedic Astrology Classes - 8",
+      "video_url": "https://www.youtube.com/watch?v=StOMlKOr8_k",
+      "timestamp": "00:02:45"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-002",
+    "rule_name": "Ruling Planet Assignment",
+    "domain": "Planetary Rulership",
+    "description": "Each zodiac sign is assigned a ruling planet.",
+    "conditions": [
+      "The Sun rules only Leo.",
+      "The Moon rules only Cancer."
+    ],
+    "interpretation": "The ruling planet influences the traits of the zodiac sign.",
+    "exceptions": [
+      "Sun and Moon are unique in their rulership."
+    ],
+    "dependencies": [
+      "Understanding of zodiac signs."
+    ],
+    "source": {
+      "sequence_number": 13,
+      "video_id": "fvugtaTahbk",
+      "video_title": "Vedic Astrology Classes - 13",
+      "video_url": "https://www.youtube.com/watch?v=fvugtaTahbk",
+      "timestamp": "00:09:15"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-001",
+    "rule_name": "Dietary Guidelines for Body Types",
+    "domain": "Vedic Astrology",
+    "description": "Specific dietary recommendations based on body type.",
+    "conditions": [
+      "Pitta individuals should avoid acidic, oily, and spicy foods.",
+      "Vata individuals may have irregular eating habits.",
+      "Kapha individuals enjoy cooking and eating."
+    ],
+    "interpretation": "Diet should align with body type to maintain health.",
+    "exceptions": [
+      "Individuals may have unique dietary needs."
+    ],
+    "dependencies": [
+      "Understanding of body types and their characteristics."
+    ],
+    "source": {
+      "sequence_number": 16,
+      "video_id": "KW9stZySe_w",
+      "video_title": "Vedic Astrology Classes - 16",
+      "video_url": "https://www.youtube.com/watch?v=KW9stZySe_w",
+      "timestamp": "00:02:01"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-001",
+    "rule_name": "Sun's Transit Dates",
+    "domain": "Astrological Transits",
+    "description": "The specific dates when the Sun transitions from one zodiac sign to another.",
+    "conditions": [
+      "Dates may vary each year",
+      "Exact time of transition depends on the Hindi calendar"
+    ],
+    "interpretation": "These dates are used to predict events and understand personal characteristics based on the Sun's position.",
+    "exceptions": [
+      "Transition dates may differ in different years"
+    ],
+    "dependencies": [
+      "Consultation of a Panchang (Hindu calendar) for exact timings"
+    ],
+    "source": {
+      "sequence_number": 18,
+      "video_id": "jRl4RmREWos",
+      "video_title": "Vedic Astrology Classes - 18",
+      "video_url": "https://www.youtube.com/watch?v=jRl4RmREWos",
+      "timestamp": "00:04:10"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-002",
+    "rule_name": "House Placement in North Indian Chart",
+    "domain": "Vedic Astrology",
+    "description": "The method of placing houses and signs in a North Indian birth chart.",
+    "conditions": [
+      "The first house is always marked and represents the Lagna.",
+      "Houses are filled in an anticlockwise direction."
+    ],
+    "interpretation": "The first house is the starting point for placing the signs in the chart.",
+    "exceptions": [
+      "The locations of houses do not change."
+    ],
+    "dependencies": [
+      "The ascendant must be identified first."
+    ],
+    "source": {
+      "sequence_number": 22,
+      "video_id": "SHmlLfohc_I",
+      "video_title": "Vedic Astrology Classes - 22",
+      "video_url": "https://www.youtube.com/watch?v=SHmlLfohc_I",
+      "timestamp": "00:01:06"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "BIRTHC-001",
+    "rule_name": "House Assignment in South Indian Birth Chart",
+    "domain": "Birth Chart Preparation",
+    "description": "The first house is determined by the position of the ascendant (lagna).",
+    "conditions": [
+      "Ascendant must be identified first."
+    ],
+    "interpretation": "The house containing the ascendant is marked as the first house, with subsequent houses numbered clockwise.",
+    "exceptions": [
+      "The first house varies for each individual."
+    ],
+    "dependencies": [
+      "Accurate identification of the ascendant."
+    ],
+    "source": {
+      "sequence_number": 23,
+      "video_id": "Z1ODswO3G_A",
+      "video_title": "Vedic Astrology Classes - 23",
+      "video_url": "https://www.youtube.com/watch?v=Z1ODswO3G_A",
+      "timestamp": "00:01:19"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-003",
+    "rule_name": "Identification of House Lords",
+    "domain": "Vedic Astrology",
+    "description": "The Lord of a house is determined by the sign placed in that house.",
+    "conditions": [
+      "The sign must be identified for each house."
+    ],
+    "interpretation": "The ruling planet of the sign is the Lord of the house.",
+    "exceptions": [
+      "In South Indian charts, the Lords are fixed."
+    ],
+    "dependencies": [
+      "Date, time, and place of birth."
+    ],
+    "source": {
+      "sequence_number": 25,
+      "video_id": "R0jXfm3dpwI",
+      "video_title": "Vedic Astrology Classes - 25",
+      "video_url": "https://www.youtube.com/watch?v=R0jXfm3dpwI",
+      "timestamp": "00:01:20"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-003",
+    "rule_name": "Exaltation Rule",
+    "domain": "Planetary Strength",
+    "description": "Planets are considered strong when exalted.",
+    "conditions": [
+      "Specific signs and degrees for each planet."
+    ],
+    "interpretation": "An exalted planet delivers favorable results.",
+    "exceptions": [
+      "None specified."
+    ],
+    "dependencies": [
+      "Understanding of planetary positions."
+    ],
+    "source": {
+      "sequence_number": 27,
+      "video_id": "6S14DCj1b78",
+      "video_title": "Vedic Astrology Classes - 27",
+      "video_url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+      "timestamp": "00:01:28"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-004",
+    "rule_name": "Debilitation Rule",
+    "domain": "Planetary Strength",
+    "description": "Planets are considered weak when debilitated.",
+    "conditions": [
+      "Specific signs and degrees for each planet."
+    ],
+    "interpretation": "A debilitated planet loses its powers and delivers unfavorable results.",
+    "exceptions": [
+      "None specified."
+    ],
+    "dependencies": [
+      "Understanding of planetary positions."
+    ],
+    "source": {
+      "sequence_number": 27,
+      "video_id": "6S14DCj1b78",
+      "video_title": "Vedic Astrology Classes - 27",
+      "video_url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+      "timestamp": "00:04:08"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-005",
+    "rule_name": "Mool Trikon Rule",
+    "domain": "Planetary Strength",
+    "description": "Planets in Mool Trikon are considered strong.",
+    "conditions": [
+      "Specific signs and degrees for each planet."
+    ],
+    "interpretation": "Planets in Mool Trikon deliver favorable results.",
+    "exceptions": [
+      "None specified."
+    ],
+    "dependencies": [
+      "Understanding of planetary positions."
+    ],
+    "source": {
+      "sequence_number": 27,
+      "video_id": "6S14DCj1b78",
+      "video_title": "Vedic Astrology Classes - 27",
+      "video_url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+      "timestamp": "00:05:20"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-006",
+    "rule_name": "Own House Rule",
+    "domain": "Planetary Strength",
+    "description": "Planets in their own house are considered strong.",
+    "conditions": [
+      "Specific signs for each planet."
+    ],
+    "interpretation": "Planets in their own house deliver favorable results.",
+    "exceptions": [
+      "None specified."
+    ],
+    "dependencies": [
+      "Understanding of planetary positions."
+    ],
+    "source": {
+      "sequence_number": 27,
+      "video_id": "6S14DCj1b78",
+      "video_title": "Vedic Astrology Classes - 27",
+      "video_url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+      "timestamp": "00:07:00"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-007",
+    "rule_name": "Combustion Distances",
+    "domain": "Planetary Strength",
+    "description": "Specific distances at which planets become combust.",
+    "conditions": [
+      "Moon: 12° or less",
+      "Mars: 17° or less",
+      "Mercury: 14° or less (normal), 12° or less (retrograde)",
+      "Jupiter: 11° or less",
+      "Venus: 10° or less (normal), 8° or less (retrograde)",
+      "Saturn: 16° or less"
+    ],
+    "interpretation": "Planets within these distances from the Sun are considered combust and weakened.",
+    "exceptions": [
+      "Rahu and Ketu do not become combust."
+    ],
+    "dependencies": [
+      "Planetary positions in the zodiac"
+    ],
+    "source": {
+      "sequence_number": 29,
+      "video_id": "d-RedDHVuTQ",
+      "video_title": "Vedic Astrology Classes - 29",
+      "video_url": "https://www.youtube.com/watch?v=d-RedDHVuTQ",
+      "timestamp": "00:01:46"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-004",
+    "rule_name": "Retrograde Condition for Mercury",
+    "domain": "Vedic Astrology",
+    "description": "Mercury is considered retrograde based on its distance from the Sun.",
+    "conditions": [
+      "Mercury is retrograde if it is 15° or more from the Sun."
+    ],
+    "interpretation": "When retrograde, Mercury's influence is intensified.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 30,
+      "video_id": "XVNRmHhNsPI",
+      "video_title": "Vedic Astrology Classes - 30",
+      "video_url": "https://www.youtube.com/watch?v=XVNRmHhNsPI",
+      "timestamp": "00:02:46"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-005",
+    "rule_name": "Retrograde Condition for Venus",
+    "domain": "Vedic Astrology",
+    "description": "Venus is considered retrograde based on its distance from the Sun.",
+    "conditions": [
+      "Venus is retrograde if it is 27° or more from the Sun."
+    ],
+    "interpretation": "When retrograde, Venus's influence is intensified.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 30,
+      "video_id": "XVNRmHhNsPI",
+      "video_title": "Vedic Astrology Classes - 30",
+      "video_url": "https://www.youtube.com/watch?v=XVNRmHhNsPI",
+      "timestamp": "00:03:57"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-006",
+    "rule_name": "Retrograde Condition for Mars, Jupiter, and Saturn",
+    "domain": "Vedic Astrology",
+    "description": "Mars, Jupiter, and Saturn are considered retrograde based on their position relative to the Sun.",
+    "conditions": [
+      "Mars is retrograde if positioned between 120° to 270° from the Sun.",
+      "Jupiter is retrograde if positioned between 120° or more and 270° or less.",
+      "Saturn follows the same condition as Jupiter."
+    ],
+    "interpretation": "When retrograde, their influences are intensified.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 30,
+      "video_id": "XVNRmHhNsPI",
+      "video_title": "Vedic Astrology Classes - 30",
+      "video_url": "https://www.youtube.com/watch?v=XVNRmHhNsPI",
+      "timestamp": "00:04:06"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-008",
+    "rule_name": "Nerik Mitra Identification",
+    "domain": "Planetary Relationships",
+    "description": "Identifying the Nerik Mitra of a planet based on its house placements.",
+    "conditions": [
+      "Planets in the 2nd, 4th, 5th, 8th, 9th, and 12th houses from the moon sign."
+    ],
+    "interpretation": "Planets in these houses are friends.",
+    "exceptions": [
+      "If a planet is both Mitra and Shatru, it is neutral."
+    ],
+    "dependencies": [
+      "Understanding of house placements."
+    ],
+    "source": {
+      "sequence_number": 31,
+      "video_id": "A6z6D4UMtcs",
+      "video_title": "Vedic Astrology Classes - 31",
+      "video_url": "https://www.youtube.com/watch?v=A6z6D4UMtcs",
+      "timestamp": "00:01:14"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-009",
+    "rule_name": "Tkic Mitra Identification",
+    "domain": "Planetary Relationships",
+    "description": "Identifying the Tkic Mitra of a planet based on its house placements.",
+    "conditions": [
+      "Planets in the 2nd, 3rd, 4th, 10th, 11th, and 12th houses from the planet."
+    ],
+    "interpretation": "Planets in these houses are immediate friends.",
+    "exceptions": [],
+    "dependencies": [
+      "Understanding of house placements."
+    ],
+    "source": {
+      "sequence_number": 31,
+      "video_id": "A6z6D4UMtcs",
+      "video_title": "Vedic Astrology Classes - 31",
+      "video_url": "https://www.youtube.com/watch?v=A6z6D4UMtcs",
+      "timestamp": "00:04:00"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-007",
+    "rule_name": "Classification of Planets",
+    "domain": "Vedic Astrology",
+    "description": "Planets are classified based on their relationships with each other.",
+    "conditions": [
+      "Neric Mitra and Talic Mitra lead to Adhi Mitra.",
+      "Neric Shatru and Talic Mitra lead to Sum.",
+      "Neric Shatru and Talic Shatru lead to Adhi Shatru."
+    ],
+    "interpretation": "These classifications affect the strength and influence of planets in a horoscope.",
+    "exceptions": [
+      "The overall chart context may alter the expected outcomes."
+    ],
+    "dependencies": [
+      "Understanding of planetary relationships."
+    ],
+    "source": {
+      "sequence_number": 32,
+      "video_id": "cAaR2WJfZPc",
+      "video_title": "Vedic Astrology Classes - 32",
+      "video_url": "https://www.youtube.com/watch?v=cAaR2WJfZPc",
+      "timestamp": "00:00:40"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "NATALA-001",
+    "rule_name": "Zodiac Signs in the First House",
+    "domain": "Natal Astrology",
+    "description": "Different Zodiac signs in the first house influence personality traits and health.",
+    "conditions": [
+      "Signs 1, 5, 9 indicate fire signs (Aries, Leo, Sagittarius).",
+      "Signs 2, 6, 10 indicate earth signs (Taurus, Virgo, Capricorn).",
+      "Signs 3, 7, 11 indicate air signs (Gemini, Libra, Aquarius).",
+      "Signs 4, 8, 12 indicate water signs (Cancer, Scorpio, Pisces)."
+    ],
+    "interpretation": "Each element (fire, earth, air, water) imparts specific characteristics to the individual.",
+    "exceptions": [
+      "P",
+      "l",
+      "a",
+      "n",
+      "e",
+      "t",
+      "a",
+      "r",
+      "y",
+      " ",
+      "a",
+      "s",
+      "p",
+      "e",
+      "c",
+      "t",
+      "s",
+      " ",
+      "m",
+      "a",
+      "y",
+      " ",
+      "a",
+      "l",
+      "t",
+      "e",
+      "r",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "e",
+      "x",
+      "p",
+      "e",
+      "c",
+      "t",
+      "e",
+      "d",
+      " ",
+      "t",
+      "r",
+      "a",
+      "i",
+      "t",
+      "s",
+      "."
+    ],
+    "dependencies": [
+      "The Lagna must be determined accurately based on birth details."
+    ],
+    "source": {
+      "sequence_number": 34,
+      "video_id": "bKIAAB6DnKA",
+      "video_title": "Vedic Astrology Classes - 34 First House of a birth chart",
+      "video_url": "https://www.youtube.com/watch?v=bKIAAB6DnKA",
+      "timestamp": "00:01:45"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PERSON-001",
+    "rule_name": "Sun's Influence in First House",
+    "domain": "Personality Analysis",
+    "description": "The Sun's placement in the first house can lead to dominating and authoritative traits.",
+    "conditions": [
+      "Well-placed Sun enhances positive traits.",
+      "Debilitated Sun leads to negative traits."
+    ],
+    "interpretation": "A well-placed Sun indicates potential for leadership and popularity.",
+    "exceptions": [
+      "If Sun is the lord of the 6th, 8th, or 12th house, health issues may arise."
+    ],
+    "dependencies": [
+      "Position of the Sun in the horoscope."
+    ],
+    "source": {
+      "sequence_number": 35,
+      "video_id": "N1sQGCPJiBA",
+      "video_title": "Vedic Astrology Classes - 35 Sun in First House of a birth chart",
+      "video_url": "https://www.youtube.com/watch?v=N1sQGCPJiBA",
+      "timestamp": "00:03:28"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PERSON-002",
+    "rule_name": "Moon's Influence in First House",
+    "domain": "Personality Analysis",
+    "description": "The Moon's placement in the first house influences emotional traits.",
+    "conditions": [
+      "Well-placed Moon enhances positive emotional traits.",
+      "Debilitated Moon leads to negative emotional traits."
+    ],
+    "interpretation": "A well-placed Moon indicates emotional stability and creativity.",
+    "exceptions": [
+      "If Moon is the lord of the 6th, 8th, or 12th house, health issues may arise."
+    ],
+    "dependencies": [
+      "Position of the Moon in the horoscope."
+    ],
+    "source": {
+      "sequence_number": 35,
+      "video_id": "N1sQGCPJiBA",
+      "video_title": "Vedic Astrology Classes - 35 Sun in First House of a birth chart",
+      "video_url": "https://www.youtube.com/watch?v=N1sQGCPJiBA",
+      "timestamp": "00:05:55"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PERSON-003",
+    "rule_name": "Mars' Influence in First House",
+    "domain": "Personality Analysis",
+    "description": "Mars' placement in the first house influences energetic and independent traits.",
+    "conditions": [
+      "Well-placed Mars enhances positive traits.",
+      "Debilitated Mars leads to negative traits."
+    ],
+    "interpretation": "A well-placed Mars indicates leadership qualities and a fighting spirit.",
+    "exceptions": [
+      "If Mars is the lord of the 6th, 8th, or 12th house, health issues may arise."
+    ],
+    "dependencies": [
+      "Position of Mars in the horoscope."
+    ],
+    "source": {
+      "sequence_number": 35,
+      "video_id": "N1sQGCPJiBA",
+      "video_title": "Vedic Astrology Classes - 35 Sun in First House of a birth chart",
+      "video_url": "https://www.youtube.com/watch?v=N1sQGCPJiBA",
+      "timestamp": "00:07:13"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PERSON-004",
+    "rule_name": "Positive Influence of Mercury, Jupiter, and Venus",
+    "domain": "Personality Analysis",
+    "description": "Mercury, Jupiter, and Venus in the first house yield positive personality traits.",
+    "conditions": [
+      "Planet must not be debilitated.",
+      "Planet must not be the lord of the sixth, eighth, or twelfth house."
+    ],
+    "interpretation": "These planets enhance intelligence, character, and attractiveness.",
+    "exceptions": [
+      "If the planet is the lord of a malefic house."
+    ],
+    "dependencies": [
+      "Planetary placement and condition."
+    ],
+    "source": {
+      "sequence_number": 36,
+      "video_id": "A8w6ZPTwY_s",
+      "video_title": "Vedic Astrology Classes - 36",
+      "video_url": "https://www.youtube.com/watch?v=A8w6ZPTwY_s",
+      "timestamp": "00:04:06"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-008",
+    "rule_name": "Saturn's Influence",
+    "domain": "Vedic Astrology",
+    "description": "Saturn's influence varies based on its placement in relation to the Lagna.",
+    "conditions": [
+      "Lagna is 10, 11, 2, or 7 for beneficial results.",
+      "Lagna is 4 or 5 for negative results."
+    ],
+    "interpretation": "Saturn can bring discipline and success or laziness and greed depending on its placement.",
+    "exceptions": [
+      "Poor placement leading to negative traits."
+    ],
+    "dependencies": [
+      "Lagna position"
+    ],
+    "source": {
+      "sequence_number": 37,
+      "video_id": "7QnQEq_J5N0",
+      "video_title": "Vedic Astrology Classes - 37",
+      "video_url": "https://www.youtube.com/watch?v=7QnQEq_J5N0",
+      "timestamp": "00:02:19"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-009",
+    "rule_name": "Rahu's Influence",
+    "domain": "Vedic Astrology",
+    "description": "Rahu's effects depend on its placement and associations.",
+    "conditions": [
+      "Lagna is 1, 2, 4, or 5 for beneficial results."
+    ],
+    "interpretation": "Rahu can lead to unpredictability and health issues if afflicted.",
+    "exceptions": [
+      "Beneficial associations can mitigate negative effects."
+    ],
+    "dependencies": [
+      "Lagna position"
+    ],
+    "source": {
+      "sequence_number": 37,
+      "video_id": "7QnQEq_J5N0",
+      "video_title": "Vedic Astrology Classes - 37",
+      "video_url": "https://www.youtube.com/watch?v=7QnQEq_J5N0",
+      "timestamp": "00:04:15"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-010",
+    "rule_name": "Ketu's Influence",
+    "domain": "Vedic Astrology",
+    "description": "Ketu's effects are influenced by its placement in relation to the Lagna.",
+    "conditions": [
+      "Lagna is 5, 8, 9, or 12 for beneficial results."
+    ],
+    "interpretation": "Ketu can enhance wealth and intellect if well placed.",
+    "exceptions": [
+      "Afflicted Ketu may not yield positive results."
+    ],
+    "dependencies": [
+      "Lagna position"
+    ],
+    "source": {
+      "sequence_number": 37,
+      "video_id": "7QnQEq_J5N0",
+      "video_title": "Vedic Astrology Classes - 37",
+      "video_url": "https://www.youtube.com/watch?v=7QnQEq_J5N0",
+      "timestamp": "00:05:31"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-011",
+    "rule_name": "Influence of Benefics and Malefics on the Second House",
+    "domain": "Vedic Astrology",
+    "description": "The nature of planets influencing the second house affects communication and financial aspects.",
+    "conditions": [
+      "Benefics lead to positive outcomes.",
+      "Malefics lead to challenges."
+    ],
+    "interpretation": "Benefic influences enhance speaking skills and financial stability, while malefic influences can cause difficulties.",
+    "exceptions": [
+      "Exalted malefics may yield positive results."
+    ],
+    "dependencies": [
+      "Position of the second house lord"
+    ],
+    "source": {
+      "sequence_number": 38,
+      "video_id": "DRTntqD0wgA",
+      "video_title": "Second House in Astrology Vedic Astrology Classes - 38",
+      "video_url": "https://www.youtube.com/watch?v=DRTntqD0wgA",
+      "timestamp": "00:00:14"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "HOUSES-001",
+    "rule_name": "Favorable Occupation of Third House",
+    "domain": "House Significance",
+    "description": "The third house is considered favorable if occupied by a male planet.",
+    "conditions": [
+      "Occupied by a male planet"
+    ],
+    "interpretation": "Leads to better results in the areas governed by the third house.",
+    "exceptions": [
+      "Jupiter's presence is less impactful."
+    ],
+    "dependencies": [
+      "Type of planet occupying the house"
+    ],
+    "source": {
+      "sequence_number": 42,
+      "video_id": "TdwdlB2n2fs",
+      "video_title": "Vedic Astrology Classes - 42",
+      "video_url": "https://www.youtube.com/watch?v=TdwdlB2n2fs",
+      "timestamp": "00:03:01"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-012",
+    "rule_name": "Rahu's Influence on Family Life",
+    "domain": "Vedic Astrology",
+    "description": "Rahu in the Fourth House can lead to separation from home and family.",
+    "conditions": [
+      "Rahu is placed in the Fourth House."
+    ],
+    "interpretation": "The individual may experience challenges in family relationships and may live away from home.",
+    "exceptions": [
+      "Not all individuals with Rahu will have negative experiences."
+    ],
+    "dependencies": [
+      "Placement of other planets in the chart."
+    ],
+    "source": {
+      "sequence_number": 52,
+      "video_id": "0xCzbyQr1PM",
+      "video_title": "Vedic Astrology Classes - 51 Fourth House",
+      "video_url": "https://www.youtube.com/watch?v=0xCzbyQr1PM",
+      "timestamp": "00:00:59"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-013",
+    "rule_name": "Ketu's Influence on Independence",
+    "domain": "Vedic Astrology",
+    "description": "Ketu in the Fourth House may lead to a preference for financial independence in relationships.",
+    "conditions": [
+      "Ketu is placed in the Fourth House."
+    ],
+    "interpretation": "Couples may maintain separate financial accounts and assets.",
+    "exceptions": [
+      "Not all individuals with Ketu will have this preference."
+    ],
+    "dependencies": [
+      "Overall chart analysis."
+    ],
+    "source": {
+      "sequence_number": 52,
+      "video_id": "0xCzbyQr1PM",
+      "video_title": "Vedic Astrology Classes - 51 Fourth House",
+      "video_url": "https://www.youtube.com/watch?v=0xCzbyQr1PM",
+      "timestamp": "00:02:31"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-002",
+    "rule_name": "Jupiter in Fifth House",
+    "domain": "Astrology",
+    "description": "Presence of Jupiter in the fifth house indicates positive outcomes related to education and children.",
+    "conditions": [
+      "Jupiter is in its own sign, exalted, or in Moultrie corn."
+    ],
+    "interpretation": "The person is likely to be wise, intelligent, and successful in educational pursuits.",
+    "exceptions": [
+      "If Jupiter is debilitated or afflicted."
+    ],
+    "dependencies": [
+      "Condition of Jupiter"
+    ],
+    "source": {
+      "sequence_number": 56,
+      "video_id": "jIbiF6GzG2M",
+      "video_title": "Vedic Astrology Classes - 55 Fifth House",
+      "video_url": "https://www.youtube.com/watch?v=jIbiF6GzG2M",
+      "timestamp": "00:01:32"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-003",
+    "rule_name": "Venus in Fifth House",
+    "domain": "Astrology",
+    "description": "Presence of Venus in the fifth house indicates creativity, talent, and potential success in entertainment.",
+    "conditions": [
+      "Venus is in a favorable position."
+    ],
+    "interpretation": "The person is likely to be fun-loving, romantic, and successful in artistic endeavors.",
+    "exceptions": [
+      "If Venus is debilitated or afflicted."
+    ],
+    "dependencies": [
+      "Condition of Venus"
+    ],
+    "source": {
+      "sequence_number": 56,
+      "video_id": "jIbiF6GzG2M",
+      "video_title": "Vedic Astrology Classes - 55 Fifth House",
+      "video_url": "https://www.youtube.com/watch?v=jIbiF6GzG2M",
+      "timestamp": "00:05:05"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-014",
+    "rule_name": "Presence of Male Fix in Sixth House",
+    "domain": "Vedic Astrology",
+    "description": "The presence of male fix in the sixth house is considered beneficial for health.",
+    "conditions": [
+      "Presence of male fix"
+    ],
+    "interpretation": "Indicates good resistance to diseases and overall good health.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 58,
+      "video_id": "IgebOGXLrvc",
+      "video_title": "Vedic Astrology Classes - 57 Sixth House",
+      "video_url": "https://www.youtube.com/watch?v=IgebOGXLrvc",
+      "timestamp": "00:01:55"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-015",
+    "rule_name": "Presence of Benefics in Sixth House",
+    "domain": "Vedic Astrology",
+    "description": "Benefics in the sixth house do not yield favorable results.",
+    "conditions": [
+      "Presence of benefics"
+    ],
+    "interpretation": "Benefics lose their strength and fail to deliver good results.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 58,
+      "video_id": "IgebOGXLrvc",
+      "video_title": "Vedic Astrology Classes - 57 Sixth House",
+      "video_url": "https://www.youtube.com/watch?v=IgebOGXLrvc",
+      "timestamp": "00:02:26"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-016",
+    "rule_name": "Strength Comparison of Sixth and First House",
+    "domain": "Vedic Astrology",
+    "description": "If the sixth house is stronger than the first house, health may be compromised.",
+    "conditions": [
+      "Sixth house stronger than first house"
+    ],
+    "interpretation": "The individual may not enjoy good health.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 58,
+      "video_id": "IgebOGXLrvc",
+      "video_title": "Vedic Astrology Classes - 57 Sixth House",
+      "video_url": "https://www.youtube.com/watch?v=IgebOGXLrvc",
+      "timestamp": "00:02:46"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-017",
+    "rule_name": "Benefic Planets in the Sixth House",
+    "domain": "Vedic Astrology",
+    "description": "The presence of benefic planets in the sixth house is generally not favorable.",
+    "conditions": [
+      "Benefic planets struggle against the negative effects of the sixth house."
+    ],
+    "interpretation": "Benefic planets may lead to increased vulnerability to health issues.",
+    "exceptions": [
+      "Strong placements of other planets may mitigate negative effects."
+    ],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 59,
+      "video_id": "UAT-xi1IgXQ",
+      "video_title": "Vedic Astrology Classes - 58 Sixth House",
+      "video_url": "https://www.youtube.com/watch?v=UAT-xi1IgXQ",
+      "timestamp": "00:04:04"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-018",
+    "rule_name": "Influence of Sun in Seventh House",
+    "domain": "Vedic Astrology",
+    "description": "The presence of Sun in the seventh house affects the dynamics of relationships.",
+    "conditions": [
+      "Sun is present in the seventh house"
+    ],
+    "interpretation": "Can lead to arrogance and ambition in both partners, resulting in conflicts.",
+    "exceptions": [
+      "Strong position of Sun can mitigate negative effects."
+    ],
+    "dependencies": [
+      "Position of Sun",
+      "Aspects from other planets"
+    ],
+    "source": {
+      "sequence_number": 65,
+      "video_id": "ermZ86HTO3s",
+      "video_title": "Vedic Astrology Classes - 64 Seventh House in Astrology",
+      "video_url": "https://www.youtube.com/watch?v=ermZ86HTO3s",
+      "timestamp": "00:01:05"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-019",
+    "rule_name": "Moon's Placement in Seventh House",
+    "domain": "Vedic Astrology",
+    "description": "The placement of the Moon in the seventh house affects marital and partnership dynamics.",
+    "conditions": [
+      "Moon is well-placed",
+      "Moon is debilitated or afflicted"
+    ],
+    "interpretation": "A well-placed Moon signifies harmony and beauty in relationships, while a debilitated Moon indicates restlessness and suspicion.",
+    "exceptions": [
+      "Afflicted Moon may lead to sudden ups and downs in family life."
+    ],
+    "dependencies": [
+      "Overall strength of the Moon"
+    ],
+    "source": {
+      "sequence_number": 66,
+      "video_id": "tPAKd8s9V4U",
+      "video_title": "Vedic Astrology Classes - 65 Seventh House",
+      "video_url": "https://www.youtube.com/watch?v=tPAKd8s9V4U",
+      "timestamp": "00:03:01"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-020",
+    "rule_name": "Mars and Marriage Compatibility",
+    "domain": "Vedic Astrology",
+    "description": "The compatibility of marriage when Mars is present in the seventh house.",
+    "conditions": [
+      "Both partners should be Manglik for better understanding."
+    ],
+    "interpretation": "If both partners are Manglik, they may have differences but will care for each other's interests.",
+    "exceptions": [
+      "If one partner is Manglik and the other is not, coordination may be lacking."
+    ],
+    "dependencies": [
+      "The affliction status of Mars"
+    ],
+    "source": {
+      "sequence_number": 67,
+      "video_id": "Uw3w9fM3UJk",
+      "video_title": "Vedic Astrology Classes - 66 Seventh House",
+      "video_url": "https://www.youtube.com/watch?v=Uw3w9fM3UJk",
+      "timestamp": "00:05:11"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-021",
+    "rule_name": "Mercury's Influence on Relationships",
+    "domain": "Vedic Astrology",
+    "description": "The condition of Mercury in the seventh house affects the nature of relationships.",
+    "conditions": [
+      "Mercury is well-placed",
+      "Mercury is afflicted"
+    ],
+    "interpretation": "Well-placed Mercury indicates positive relationship dynamics; afflicted Mercury indicates challenges.",
+    "exceptions": [
+      "Afflicted Mercury leads to negative outcomes."
+    ],
+    "dependencies": [
+      "The overall condition of Mercury"
+    ],
+    "source": {
+      "sequence_number": 68,
+      "video_id": "wFfpQSn6km8",
+      "video_title": "Vedic Astrology Classes - 67",
+      "video_url": "https://www.youtube.com/watch?v=wFfpQSn6km8",
+      "timestamp": "00:04:01"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-022",
+    "rule_name": "Condition of Jupiter",
+    "domain": "Vedic Astrology",
+    "description": "The condition of Jupiter affects the outcomes related to the seventh house.",
+    "conditions": [
+      "Jupiter must be neither afflicted nor debilitated"
+    ],
+    "interpretation": "A strong Jupiter leads to positive results in marriage and partnerships.",
+    "exceptions": [
+      "Afflicted or debilitated Jupiter negates positive outcomes"
+    ],
+    "dependencies": [
+      "Seventh house significations"
+    ],
+    "source": {
+      "sequence_number": 69,
+      "video_id": "hj5NkrIK3UY",
+      "video_title": "Vedic Astrology Classes - 68",
+      "video_url": "https://www.youtube.com/watch?v=hj5NkrIK3UY",
+      "timestamp": "00:03:39"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "MARRIA-001",
+    "rule_name": "Well-Placed Venus",
+    "domain": "Marriage and Partnerships",
+    "description": "A well-placed Venus in the seventh house yields positive results in marriage and business partnerships.",
+    "conditions": [
+      "Venus must not be afflicted."
+    ],
+    "interpretation": "Indicates a fulfilling married life and successful partnerships.",
+    "exceptions": [
+      "Afflicted or debilitated Venus leads to negative outcomes."
+    ],
+    "dependencies": [
+      "The overall condition of Venus in the birth chart."
+    ],
+    "source": {
+      "sequence_number": 70,
+      "video_id": "GliChnTQMtA",
+      "video_title": "Vedic Astrology Classes - 69",
+      "video_url": "https://www.youtube.com/watch?v=GliChnTQMtA",
+      "timestamp": "00:04:16"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "MARRIA-002",
+    "rule_name": "Saturn's Influence on Marriage",
+    "domain": "Marriage",
+    "description": "Saturn in the 7th house influences the nature of marriage and partnerships.",
+    "conditions": [
+      "Saturn is strong in the 7th house.",
+      "Saturn is afflicted or debilitated."
+    ],
+    "interpretation": "A strong Saturn leads to a responsible and mature partnership, while an afflicted Saturn can lead to trust issues and potential separation.",
+    "exceptions": [
+      "Afflicted Saturn may lead to divorce or separation."
+    ],
+    "dependencies": [
+      "The overall strength of Saturn in the chart."
+    ],
+    "source": {
+      "sequence_number": 71,
+      "video_id": "B8lRjIghcuM",
+      "video_title": "Vedic Astrology Classes - 70",
+      "video_url": "https://www.youtube.com/watch?v=B8lRjIghcuM",
+      "timestamp": "00:00:09"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "MARRIA-003",
+    "rule_name": "Rahu's Influence on Marriage",
+    "domain": "Marriage and Partnerships",
+    "description": "Rahu in the seventh house can lead to dissatisfaction and potential separation.",
+    "conditions": [
+      "Presence of Rahu in the seventh house."
+    ],
+    "interpretation": "Individuals may experience tension and criticism in their marital relationships.",
+    "exceptions": [
+      "Individual experiences may vary; not all will face divorce."
+    ],
+    "dependencies": [
+      "Understanding of Rahu's characteristics."
+    ],
+    "source": {
+      "sequence_number": 72,
+      "video_id": "2UL_hEqzPdg",
+      "video_title": "Vedic Astrology Classes - 71",
+      "video_url": "https://www.youtube.com/watch?v=2UL_hEqzPdg",
+      "timestamp": "00:00:52"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "MARRIA-004",
+    "rule_name": "Ketu's Influence on Marriage",
+    "domain": "Marriage and Partnerships",
+    "description": "Ketu in the seventh house signifies high expectations and potential detachment.",
+    "conditions": [
+      "Presence of Ketu in the seventh house."
+    ],
+    "interpretation": "Individuals may struggle with connection and experience criticism in their relationships.",
+    "exceptions": [
+      "Individual experiences may vary; not all will face divorce."
+    ],
+    "dependencies": [
+      "Understanding of Ketu's characteristics."
+    ],
+    "source": {
+      "sequence_number": 72,
+      "video_id": "2UL_hEqzPdg",
+      "video_title": "Vedic Astrology Classes - 71",
+      "video_url": "https://www.youtube.com/watch?v=2UL_hEqzPdg",
+      "timestamp": "00:02:41"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-023",
+    "rule_name": "Sun's Influence in Eighth House",
+    "domain": "Vedic Astrology",
+    "description": "The Sun in the eighth house influences personality and health.",
+    "conditions": [
+      "Sun is in the eighth house",
+      "Aspects the second house"
+    ],
+    "interpretation": "Can lead to a magnetic personality but also health issues.",
+    "exceptions": [
+      "Strong position of Sun can reduce negative effects."
+    ],
+    "dependencies": [
+      "Strength of Sun",
+      "Overall chart analysis"
+    ],
+    "source": {
+      "sequence_number": 74,
+      "video_id": "V0qAo8TLG7Y",
+      "video_title": "Sun in Eighth House in Astrology/Vedic Astrology Classes - 73",
+      "video_url": "https://www.youtube.com/watch?v=V0qAo8TLG7Y",
+      "timestamp": "00:01:05"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-024",
+    "rule_name": "Afflicted Moon in Eighth House",
+    "domain": "Vedic Astrology",
+    "description": "An afflicted or weak Moon in the eighth house can lead to serious health issues.",
+    "conditions": [
+      "Moon is afflicted or weak"
+    ],
+    "interpretation": "The individual may face significant health challenges, especially in childhood.",
+    "exceptions": [
+      "A strong Moon can negate negative effects."
+    ],
+    "dependencies": [
+      "Overall strength of the Moon"
+    ],
+    "source": {
+      "sequence_number": 75,
+      "video_id": "mZNv6UUe4I4",
+      "video_title": "Moon in Eighth House in Astrology/Vedic Astrology Classes - 74",
+      "video_url": "https://www.youtube.com/watch?v=mZNv6UUe4I4",
+      "timestamp": "00:01:03"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-025",
+    "rule_name": "Mangal Dosh",
+    "domain": "Vedic Astrology",
+    "description": "The presence of Mars in the eighth house is termed Mangal Dosh, significant for marriage.",
+    "conditions": [
+      "Mars must be in the eighth house."
+    ],
+    "interpretation": "Can lead to challenges in marriage unless mitigated.",
+    "exceptions": [
+      "Effects may not be significant outside of marriage considerations."
+    ],
+    "dependencies": [
+      "Overall chart analysis is required for accurate interpretation."
+    ],
+    "source": {
+      "sequence_number": 76,
+      "video_id": "9D5XGBM14jI",
+      "video_title": "Mars in Eighth House in Astrology/Vedic Astrology Classes - 75",
+      "video_url": "https://www.youtube.com/watch?v=9D5XGBM14jI",
+      "timestamp": "00:01:11"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-026",
+    "rule_name": "Mercury's Influence in Eighth House",
+    "domain": "Vedic Astrology",
+    "description": "Mercury's placement in the Eighth House affects intelligence, communication, and relationships.",
+    "conditions": [
+      "Mercury is in the Eighth House"
+    ],
+    "interpretation": "Individuals may inherit wealth but may struggle with marital relationships.",
+    "exceptions": [
+      "Debilitated Mercury leads to poor communication and relationships."
+    ],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 77,
+      "video_id": "--QWqLGSdys",
+      "video_title": "Mercury in Eighth House in Astrology/Vedic Astrology Classes - 76",
+      "video_url": "https://www.youtube.com/watch?v=--QWqLGSdys",
+      "timestamp": "00:00:56"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-027",
+    "rule_name": "Good Placement of Venus",
+    "domain": "Vedic Astrology",
+    "description": "Venus must be well-placed in the Eighth House for positive outcomes.",
+    "conditions": [
+      "Venus should not be afflicted or debilitated"
+    ],
+    "interpretation": "A well-placed Venus enhances relationships and financial stability.",
+    "exceptions": [
+      "Afflicted or debilitated Venus leads to negative results"
+    ],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 79,
+      "video_id": "JgTogGO4RTU",
+      "video_title": "Venus in Eighth House in Astrology/Vedic Astrology Classes - 78",
+      "video_url": "https://www.youtube.com/watch?v=JgTogGO4RTU",
+      "timestamp": "00:04:05"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-028",
+    "rule_name": "Rahu and Ketu Placement Rule",
+    "domain": "Vedic Astrology",
+    "description": "Rahu and Ketu are always positioned 180 degrees apart in a birth chart.",
+    "conditions": [
+      "If Rahu is in the eighth house, Ketu will be in the second house."
+    ],
+    "interpretation": "This placement affects the dynamics of the individual's life, particularly in terms of family and finances.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 81,
+      "video_id": "H81uFkA3aA0",
+      "video_title": "Rahu in Eighth House in Astrology/Vedic Astrology Classes - 80",
+      "video_url": "https://www.youtube.com/watch?v=H81uFkA3aA0",
+      "timestamp": "00:01:06"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "HEALTH-001",
+    "rule_name": "Ketu's Impact on Health",
+    "domain": "Health Astrology",
+    "description": "Ketu in the eighth house can lead to long-term health issues and complicate diagnoses.",
+    "conditions": [
+      "Ketu is afflicted"
+    ],
+    "interpretation": "Health may be compromised, leading to difficulties in treatment.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 82,
+      "video_id": "HoPu5ujvnKU",
+      "video_title": "Ketu in Eighth House in Astrology/Vedic Astrology Classes - 81",
+      "video_url": "https://www.youtube.com/watch?v=HoPu5ujvnKU",
+      "timestamp": "00:03:40"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "FINANC-001",
+    "rule_name": "Financial Independence",
+    "domain": "Financial Astrology",
+    "description": "Individuals with Ketu in the eighth house may struggle to receive financial support from family.",
+    "conditions": [],
+    "interpretation": "They often have to earn money independently.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 82,
+      "video_id": "HoPu5ujvnKU",
+      "video_title": "Ketu in Eighth House in Astrology/Vedic Astrology Classes - 81",
+      "video_url": "https://www.youtube.com/watch?v=HoPu5ujvnKU",
+      "timestamp": "00:02:50"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-029",
+    "rule_name": "Moon's Placement in Ninth House",
+    "domain": "Vedic Astrology",
+    "description": "The effects of the Moon's placement in the ninth house on a person's life.",
+    "conditions": [
+      "Moon is placed alone or with benefic planets for positive results.",
+      "Moon is debilitated or influenced by malefics for negative results."
+    ],
+    "interpretation": "A well-placed Moon enhances luck and spiritual inclination, while a poorly placed Moon may lead to difficulties in family relationships.",
+    "exceptions": [
+      "If the ninth house is influenced by benefics, it may mitigate negative effects."
+    ],
+    "dependencies": [
+      "Condition of the Moon",
+      "Influence of other planets"
+    ],
+    "source": {
+      "sequence_number": 85,
+      "video_id": "yLclW7KjQgg",
+      "video_title": "Moon in Ninth House in Astrology/Vedic Astrology Classes - 84",
+      "video_url": "https://www.youtube.com/watch?v=yLclW7KjQgg",
+      "timestamp": "00:06:21"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-004",
+    "rule_name": "Mercury's Exaltation in the Ninth House",
+    "domain": "Astrology",
+    "description": "Positive outcomes are expected when Mercury is exalted in the ninth house.",
+    "conditions": [
+      "Mercury must be in an exalted position."
+    ],
+    "interpretation": "The individual will be very religious, ritualistic, and business-minded.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 87,
+      "video_id": "JlfGX_53edo",
+      "video_title": "Vedic Astrology Classes - 86 Ninth house in Astrology",
+      "video_url": "https://www.youtube.com/watch?v=JlfGX_53edo",
+      "timestamp": "00:04:48"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-005",
+    "rule_name": "Afflicted Mercury in the Ninth House",
+    "domain": "Astrology",
+    "description": "Negative outcomes are expected when Mercury is afflicted in the ninth house.",
+    "conditions": [
+      "Mercury must be in an afflicted position."
+    ],
+    "interpretation": "The individual may struggle to utilize their knowledge for financial gain.",
+    "exceptions": [
+      "If the ninth house is influenced by benefic planets."
+    ],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 87,
+      "video_id": "JlfGX_53edo",
+      "video_title": "Vedic Astrology Classes - 86 Ninth house in Astrology",
+      "video_url": "https://www.youtube.com/watch?v=JlfGX_53edo",
+      "timestamp": "00:05:39"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-030",
+    "rule_name": "Jupiter's Influence in the Ninth House",
+    "domain": "Vedic Astrology",
+    "description": "The presence of Jupiter in the ninth house influences luck and religious inclinations.",
+    "conditions": [
+      "Jupiter is present in the ninth house",
+      "Jupiter's condition (exalted or debilitated)"
+    ],
+    "interpretation": "If Jupiter is exalted, expect positive outcomes; if debilitated, expect negative outcomes.",
+    "exceptions": [
+      "Benefic influences can mitigate negative effects of a debilitated Jupiter."
+    ],
+    "dependencies": [
+      "The overall condition of the ninth house"
+    ],
+    "source": {
+      "sequence_number": 88,
+      "video_id": "_aDpo9vhWVI",
+      "video_title": "Vedic Astrology Classes - 87 Ninth House in Astrology",
+      "video_url": "https://www.youtube.com/watch?v=_aDpo9vhWVI",
+      "timestamp": "00:00:51"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-010",
+    "rule_name": "Saturn's Positive Influence",
+    "domain": "Planetary Influence",
+    "description": "Saturn in a strong position in the ninth house leads to positive outcomes.",
+    "conditions": [
+      "Saturn in swarashi, mooltrikon, or uchcha rashi",
+      "Aspected by benefic planets"
+    ],
+    "interpretation": "The individual will be disciplined, intelligent, and hardworking.",
+    "exceptions": [
+      "If Saturn is afflicted"
+    ],
+    "dependencies": [
+      "Presence of benefic planets"
+    ],
+    "source": {
+      "sequence_number": 90,
+      "video_id": "RZJjRQDCdN0",
+      "video_title": "Saturn in 9th House in Birth Chart. Vedic Astrology Classes - 89",
+      "video_url": "https://www.youtube.com/watch?v=RZJjRQDCdN0",
+      "timestamp": "00:01:18"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "PLANET-011",
+    "rule_name": "Saturn's Negative Influence",
+    "domain": "Planetary Influence",
+    "description": "Afflicted Saturn in the ninth house leads to negative outcomes.",
+    "conditions": [
+      "Poor relations with father and siblings",
+      "Lack of faith in religion"
+    ],
+    "interpretation": "The individual may experience restricted career growth and aimless journeys.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 90,
+      "video_id": "RZJjRQDCdN0",
+      "video_title": "Saturn in 9th House in Birth Chart. Vedic Astrology Classes - 89",
+      "video_url": "https://www.youtube.com/watch?v=RZJjRQDCdN0",
+      "timestamp": "00:05:46"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-006",
+    "rule_name": "Rahu and Ketu Placement",
+    "domain": "Astrology",
+    "description": "Rahu and Ketu are always positioned 180 degrees apart in a birth chart.",
+    "conditions": [
+      "If Rahu is in the 9th house, Ketu is in the 3rd house."
+    ],
+    "interpretation": "This placement affects the individual's approach to luck and spirituality.",
+    "exceptions": [],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 91,
+      "video_id": "ag4VHwEit3M",
+      "video_title": "Rahu in 9th House in Astrology. Vedic Astrology Classes - 90",
+      "video_url": "https://www.youtube.com/watch?v=ag4VHwEit3M",
+      "timestamp": "00:00:57"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-031",
+    "rule_name": "Ketu's Affliction in the 9th House",
+    "domain": "Vedic Astrology",
+    "description": "Afflicted Ketu in the 9th House can lead to arrogance and disregard for religion.",
+    "conditions": [
+      "Ketu is afflicted in the 9th House"
+    ],
+    "interpretation": "The individual may engage in unlawful activities and rituals against societal norms.",
+    "exceptions": [
+      "If Ketu is with a strong benefic planet."
+    ],
+    "dependencies": [
+      "Strength of the 9th House lord"
+    ],
+    "source": {
+      "sequence_number": 92,
+      "video_id": "-2GQMSAYlmQ",
+      "video_title": "Ketu in 9th House in Astrology, Ninth House/Navam Bhava. Vedic Astrology Classes - 91",
+      "video_url": "https://www.youtube.com/watch?v=-2GQMSAYlmQ",
+      "timestamp": "00:04:39"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-032",
+    "rule_name": "Influence of Benefic Planets on the 10th House",
+    "domain": "Vedic Astrology",
+    "description": "The presence of benefic planets in the 10th house enhances career prospects.",
+    "conditions": [
+      "10th house is occupied by benefic planets",
+      "10th lord is strong"
+    ],
+    "interpretation": "A strong 10th house under benefic influence indicates a prosperous career.",
+    "exceptions": [
+      "Malefic influences can negate benefic effects."
+    ],
+    "dependencies": [
+      "Strength of the 10th lord",
+      "Relationship with the 1st, 2nd, 5th, 9th, and 11th houses"
+    ],
+    "source": {
+      "sequence_number": 93,
+      "video_id": "v0rmdzWeuEc",
+      "video_title": "10th House in Astrology(Tenth House), Dasham Bhava(Karma Bhava). Vedic Astrology Classes - 92",
+      "video_url": "https://www.youtube.com/watch?v=v0rmdzWeuEc",
+      "timestamp": "00:04:02"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-033",
+    "rule_name": "Sun's Authority in 10th House",
+    "domain": "Vedic Astrology",
+    "description": "The Sun in the 10th house signifies strong authority and leadership qualities.",
+    "conditions": [
+      "Sun is in a strong position",
+      "Influenced by benefic planets"
+    ],
+    "interpretation": "Individuals are likely to excel in their careers and gain respect.",
+    "exceptions": [
+      "Negative influences may lead to conflicts."
+    ],
+    "dependencies": [
+      "Placement of the Sun",
+      "Influence of other planets"
+    ],
+    "source": {
+      "sequence_number": 94,
+      "video_id": "RI4ehoeP9Vg",
+      "video_title": "Sun in 10th House in Astrology Sun in tenth house in a Birth Chart, Vedic Astrology Classes - 93",
+      "video_url": "https://www.youtube.com/watch?v=RI4ehoeP9Vg",
+      "timestamp": "00:01:19"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-034",
+    "rule_name": "Mars's Directional Strength",
+    "domain": "Vedic Astrology",
+    "description": "Mars gains directional strength when placed in the tenth house.",
+    "conditions": [
+      "Mars must be in the tenth house"
+    ],
+    "interpretation": "Indicates enhanced authority and professional success.",
+    "exceptions": [
+      "If Mars is debilitated or negatively influenced"
+    ],
+    "dependencies": [],
+    "source": {
+      "sequence_number": 96,
+      "video_id": "x7KvYhm5YiQ",
+      "video_title": "Mars in 10th/Tenth House: Vedic Astrology Classes - 95. Mars in tenth house in horoscope",
+      "video_url": "https://www.youtube.com/watch?v=x7KvYhm5YiQ",
+      "timestamp": "00:02:06"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-035",
+    "rule_name": "Mercury's Placement in 10th House",
+    "domain": "Vedic Astrology",
+    "description": "The effects of Mercury's placement in the 10th house on professional life.",
+    "conditions": [
+      "Mercury is well-placed or exalted.",
+      "Influence of benefic planets on the 10th house."
+    ],
+    "interpretation": "Indicates a bright career and professional success.",
+    "exceptions": [
+      "Debilitated Mercury",
+      "Influence of malefic planets"
+    ],
+    "dependencies": [
+      "Overall chart analysis"
+    ],
+    "source": {
+      "sequence_number": 97,
+      "video_id": "FmqS_n_6gtY",
+      "video_title": "Mercury in 10th House, Mercury in Tenth House in Birth Chart Vedic Astrology Classes - 96",
+      "video_url": "https://www.youtube.com/watch?v=FmqS_n_6gtY",
+      "timestamp": "00:06:06"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-007",
+    "rule_name": "Jupiter's Placement",
+    "domain": "Astrology",
+    "description": "The placement of Jupiter in the 10th house can significantly affect career outcomes.",
+    "conditions": [
+      "Jupiter is well-placed",
+      "Jupiter is exalted or in its own sign"
+    ],
+    "interpretation": "A well-placed Jupiter leads to professional success and respect.",
+    "exceptions": [
+      "Debilitated Jupiter leads to poor outcomes"
+    ],
+    "dependencies": [
+      "Influence of 10th house lord",
+      "Aspects from benefic planets"
+    ],
+    "source": {
+      "sequence_number": 98,
+      "video_id": "-YupPn8EYpE",
+      "video_title": "Jupiter in 10th House, Jupiter in Tenth house in Birth Chart Vedic Astrology Classes - 97",
+      "video_url": "https://www.youtube.com/watch?v=-YupPn8EYpE",
+      "timestamp": "00:06:02"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-036",
+    "rule_name": "Venus in 10th House",
+    "domain": "Vedic Astrology",
+    "description": "Presence of Venus in the 10th house blesses the individual with a good professional and social life.",
+    "conditions": [
+      "Venus must be well-placed (not debilitated)."
+    ],
+    "interpretation": "Indicates a life full of luxuries and a pleasing personality.",
+    "exceptions": [
+      "If Venus is debilitated, results may be negative."
+    ],
+    "dependencies": [
+      "Influence of the 10th lord."
+    ],
+    "source": {
+      "sequence_number": 99,
+      "video_id": "NMRbP5LrKac",
+      "video_title": "Venus in 10th House in Birth Chart Venus in 10th house Venus in  Vedic Astrology Classes - 98",
+      "video_url": "https://www.youtube.com/watch?v=NMRbP5LrKac",
+      "timestamp": "00:01:51"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-037",
+    "rule_name": "Saturn's Influence in the Tenth House",
+    "domain": "Vedic Astrology",
+    "description": "Saturn in the tenth house signifies hard work and discipline leading to professional success.",
+    "conditions": [
+      "Saturn must be well-placed for positive outcomes."
+    ],
+    "interpretation": "A well-placed Saturn leads to respect and recognition in professional life.",
+    "exceptions": [
+      "Negative influences can lead to challenges in career."
+    ],
+    "dependencies": [
+      "The condition of the tenth house and its lord."
+    ],
+    "source": {
+      "sequence_number": 100,
+      "video_id": "YrKig3plEQY",
+      "video_title": "Saturn in10th House in Birth Chart Saturn in Tenth House Vedic Astrology Classes - 99",
+      "video_url": "https://www.youtube.com/watch?v=YrKig3plEQY",
+      "timestamp": "00:08:01"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-038",
+    "rule_name": "Ketu's Influence in 10th House",
+    "domain": "Vedic Astrology",
+    "description": "Ketu in the 10th house causes confusion and indecisiveness in career choices.",
+    "conditions": [
+      "Placement of Ketu in the 10th house."
+    ],
+    "interpretation": "Individuals may struggle to maintain a stable career and may frequently change professions.",
+    "exceptions": [
+      "Positive planetary influences can mitigate negative effects."
+    ],
+    "dependencies": [
+      "Other planetary placements in the horoscope."
+    ],
+    "source": {
+      "sequence_number": 102,
+      "video_id": "v-tJ_MWU5BM",
+      "video_title": "Ketu in 10th House, Ketu in tenth house Vedic Astrology Classes - 101",
+      "video_url": "https://www.youtube.com/watch?v=v-tJ_MWU5BM",
+      "timestamp": "00:02:11"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-039",
+    "rule_name": "Profit and Gains from the Eleventh House",
+    "domain": "Vedic Astrology",
+    "description": "The eleventh house indicates the potential for profit and gains in various aspects of life.",
+    "conditions": [
+      "Presence of benefic planets enhances gains",
+      "Malefic planets may hinder profits"
+    ],
+    "interpretation": "A strong eleventh house leads to significant material benefits.",
+    "exceptions": [
+      "Health problems during certain planetary periods"
+    ],
+    "dependencies": [
+      "Influence of the tenth house"
+    ],
+    "source": {
+      "sequence_number": 103,
+      "video_id": "mougbG_vsrQ",
+      "video_title": "Eleventh House in Vedic Astrology. Vedic Astrology Classes - 102",
+      "video_url": "https://www.youtube.com/watch?v=mougbG_vsrQ",
+      "timestamp": "00:00:12"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-040",
+    "rule_name": "Sun's Placement in the Eleventh House",
+    "domain": "Vedic Astrology",
+    "description": "The Sun in the Eleventh House can yield gains but may cause discomfort.",
+    "conditions": [
+      "Sun's strength and position"
+    ],
+    "interpretation": "While gains are possible, the individual may feel out of place.",
+    "exceptions": [
+      "Debilitated or afflicted Sun leading to tensions."
+    ],
+    "dependencies": [
+      "Strength of the Sun"
+    ],
+    "source": {
+      "sequence_number": 104,
+      "video_id": "PT5aPcZsSbY",
+      "video_title": "Sun in Eleventh House in Vedic Astrology. Vedic Astrology Classes - 103",
+      "video_url": "https://www.youtube.com/watch?v=PT5aPcZsSbY",
+      "timestamp": "00:01:41"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-041",
+    "rule_name": "Well-Placed Moon Benefits",
+    "domain": "Vedic Astrology",
+    "description": "A well-placed Moon in the 11th house brings wealth, fame, and emotional fulfillment.",
+    "conditions": [
+      "Moon is in its own sign, exalted, or free from negative influences."
+    ],
+    "interpretation": "The native experiences significant gains and social success.",
+    "exceptions": [
+      "If Moon is afflicted or debilitated, the benefits are compromised."
+    ],
+    "dependencies": [
+      "Influence of other planets on the Moon."
+    ],
+    "source": {
+      "sequence_number": 105,
+      "video_id": "3XIIldGIpSI",
+      "video_title": "Moon in Eleventh House in Vedic Astrology. Vedic Astrology Classes - 104#horoscope #birthchart",
+      "video_url": "https://www.youtube.com/watch?v=3XIIldGIpSI",
+      "timestamp": "00:08:40"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-042",
+    "rule_name": "Placement of Non-Trik Lords",
+    "domain": "Vedic Astrology",
+    "description": "If a non-Trik lord is placed in a Trik house, it compromises its ability to provide positive results.",
+    "conditions": [
+      "Non-Trik lord in 6th, 8th, or 12th house."
+    ],
+    "interpretation": "The native may face challenges related to the house ruled by the non-Trik lord.",
+    "exceptions": [
+      "If the non-Trik lord is also the Lagna lord."
+    ],
+    "dependencies": [
+      "Overall strength of the chart."
+    ],
+    "source": {
+      "sequence_number": 117,
+      "video_id": "DGyx29soh7E",
+      "video_title": "Trik Houses and Trik Lords in a Birth Chart, Vedic Astrology Classes -116, Trik Bhava in Horoscope",
+      "video_url": "https://www.youtube.com/watch?v=DGyx29soh7E",
+      "timestamp": "00:06:02"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-043",
+    "rule_name": "Behavior of Kendra Lords",
+    "domain": "Vedic Astrology",
+    "description": "Kendra lords behave as neutrals in the birth chart.",
+    "conditions": [
+      "If a natural benefic rules a Kendra house, it loses its benefic qualities.",
+      "If a malefic rules a Kendra house, it loses its malefic qualities."
+    ],
+    "interpretation": "The neutral behavior of Kendra lords can lead to different outcomes in the birth chart.",
+    "exceptions": [
+      "The first house lord is always auspicious."
+    ],
+    "dependencies": [
+      "The overall chart analysis and other planetary placements."
+    ],
+    "source": {
+      "sequence_number": 120,
+      "video_id": "kLvypTx8o5A",
+      "video_title": "Kendradhipati Dosha in Birth Chart, Vedic Astrology Classes -119, Kendra Lords in Astrology",
+      "video_url": "https://www.youtube.com/watch?v=kLvypTx8o5A",
+      "timestamp": "00:00:04"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-044",
+    "rule_name": "Formation of Yogas",
+    "domain": "Vedic Astrology",
+    "description": "Yogas are formed through specific planetary placements and interactions.",
+    "conditions": [
+      "Two or more planets in conjunction in one house.",
+      "Planets aspecting each other."
+    ],
+    "interpretation": "The presence of a yoga indicates potential favorable results during the Mahadasha and Antardasha of the involved planets.",
+    "exceptions": [
+      "Negative yogas may yield unfavorable results."
+    ],
+    "dependencies": [
+      "Other planetary placements and aspects."
+    ],
+    "source": {
+      "sequence_number": 121,
+      "video_id": "v9GvoB5KK6k",
+      "video_title": "Yogas in Birth Chart, Vedic Astrology classes-120",
+      "video_url": "https://www.youtube.com/watch?v=v9GvoB5KK6k",
+      "timestamp": "00:01:06"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-045",
+    "rule_name": "Formation of Gaj Kesari Yoga",
+    "domain": "Vedic Astrology",
+    "description": "Gaj Kesari Yoga is formed when Jupiter and Moon are in Kendra from each other.",
+    "conditions": [
+      "Jupiter and Moon must be in Kendra houses.",
+      "Both planets should be strong and free from afflictions."
+    ],
+    "interpretation": "The presence of this yoga indicates auspicious results in the native's life.",
+    "exceptions": [
+      "Other planets' conjunctions and aspects may influence results."
+    ],
+    "dependencies": [
+      "Position of Jupiter",
+      "Position of Moon"
+    ],
+    "source": {
+      "sequence_number": 123,
+      "video_id": "HEDFM4XgxpM",
+      "video_title": "Gaj Kesari Yoga in a Birth Chart, Vedic Astrology Classes -122#horoscope",
+      "video_url": "https://www.youtube.com/watch?v=HEDFM4XgxpM",
+      "timestamp": "00:01:58"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-046",
+    "rule_name": "Effectiveness of Gajkesari Yoga",
+    "domain": "Vedic Astrology",
+    "description": "Gajkesari Yoga is more effective when formed in Kendra houses.",
+    "conditions": [
+      "Jupiter and Moon must be in conjunction.",
+      "They should be in favorable houses."
+    ],
+    "interpretation": "The closer the degrees, the better the results.",
+    "exceptions": [
+      "Debilitated planets weaken the yoga."
+    ],
+    "dependencies": [
+      "Strength of dispositor planets"
+    ],
+    "source": {
+      "sequence_number": 125,
+      "video_id": "JEuroO1STQw",
+      "video_title": "Is Gajkesari Yoga Effective in your Birth Chart, Vedic Astrology Classes -124#horoscope #astrology",
+      "video_url": "https://www.youtube.com/watch?v=JEuroO1STQw",
+      "timestamp": "00:01:00"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-008",
+    "rule_name": "Formation of Rajyoga",
+    "domain": "Astrological Yoga",
+    "description": "Rajyoga is formed through specific relationships between center and trine house lords.",
+    "conditions": [
+      "1st lord must relate to 4th, 7th, 10th, 5th, or 9th lords.",
+      "The relationship can be through conjunction, exchange, aspect, or placement."
+    ],
+    "interpretation": "Indicates potential for authority and recognition.",
+    "exceptions": [
+      "If both involved lords are center house lords without a trine lord."
+    ],
+    "dependencies": [
+      "Strength of planets",
+      "Timing of Rajyoga"
+    ],
+    "source": {
+      "sequence_number": 129,
+      "video_id": "_-_Czfl-tQI",
+      "video_title": "Rajyoga in a birth chart, Vedic Astrology Classes -128, #rajyoga #horoscope #astrology",
+      "video_url": "https://www.youtube.com/watch?v=_-_Czfl-tQI",
+      "timestamp": "00:00:04"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-009",
+    "rule_name": "Formation of Harsha Vipreet Rajyoga",
+    "domain": "Astrological Yogas",
+    "description": "Harsha Vipreet Rajyoga is formed under specific conditions related to the sixth house lord.",
+    "conditions": [
+      "Sixth lord must be in the eighth or twelfth house",
+      "Must be afflicted by malefic planets"
+    ],
+    "interpretation": "This yoga leads to overcoming hardships and achieving success.",
+    "exceptions": [
+      "If the sixth lord is in the sixth house, the yoga is not formed."
+    ],
+    "dependencies": [
+      "Presence of malefic planets"
+    ],
+    "source": {
+      "sequence_number": 131,
+      "video_id": "JQPscBu7Ucg",
+      "video_title": "Harsha, Saral, Vimal-Vipreet Rajyoga in horoscope,Vedic Astrology Classes -130#astrology #horoscope",
+      "video_url": "https://www.youtube.com/watch?v=JQPscBu7Ucg",
+      "timestamp": "00:01:06"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-010",
+    "rule_name": "Formation of Saral Vipreet Rajyoga",
+    "domain": "Astrological Yogas",
+    "description": "Saral Vipreet Rajyoga is formed when the eighth house lord is afflicted in the sixth or twelfth house.",
+    "conditions": [
+      "Eighth lord must be in the sixth or twelfth house",
+      "Must be afflicted"
+    ],
+    "interpretation": "This yoga leads to a reduction in troubles.",
+    "exceptions": [
+      "If the eighth lord is in the eighth house, the yoga is not formed."
+    ],
+    "dependencies": [
+      "Affliction of the eighth lord"
+    ],
+    "source": {
+      "sequence_number": 131,
+      "video_id": "JQPscBu7Ucg",
+      "video_title": "Harsha, Saral, Vimal-Vipreet Rajyoga in horoscope,Vedic Astrology Classes -130#astrology #horoscope",
+      "video_url": "https://www.youtube.com/watch?v=JQPscBu7Ucg",
+      "timestamp": "00:05:35"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "ASTROL-011",
+    "rule_name": "Formation of Vimal Vipreet Rajyoga",
+    "domain": "Astrological Yogas",
+    "description": "Vimal Vipreet Rajyoga is formed when the twelfth house lord is afflicted in the sixth or eighth house.",
+    "conditions": [
+      "Twelfth lord must be in the sixth or eighth house",
+      "Must be afflicted"
+    ],
+    "interpretation": "This yoga protects from losses and brings financial gains.",
+    "exceptions": [
+      "If the twelfth lord is in the twelfth house, the yoga is not formed."
+    ],
+    "dependencies": [
+      "Affliction of the twelfth lord"
+    ],
+    "source": {
+      "sequence_number": 131,
+      "video_id": "JQPscBu7Ucg",
+      "video_title": "Harsha, Saral, Vimal-Vipreet Rajyoga in horoscope,Vedic Astrology Classes -130#astrology #horoscope",
+      "video_url": "https://www.youtube.com/watch?v=JQPscBu7Ucg",
+      "timestamp": "00:09:31"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  },
+  {
+    "rule_id": "VEDICA-047",
+    "rule_name": "Cancellation of Debilitation",
+    "domain": "Vedic Astrology",
+    "description": "A debilitated planet's debilitation can be canceled if its lord is in Kendra from the Moon.",
+    "conditions": [
+      "The lord of the house where the planet is debilitated must be in Kendra from the Moon."
+    ],
+    "interpretation": "When the conditions are satisfied, the planet will start providing good results.",
+    "exceptions": [
+      "Other planetary influences may alter the effectiveness of this rule."
+    ],
+    "dependencies": [
+      "The position of the Moon and the lord of the debilitated planet."
+    ],
+    "source": {
+      "sequence_number": 133,
+      "video_id": "QUqqelTAn28",
+      "video_title": "Neech Bhanga Rajyoga in horoscope, Vedic Astrology Classes - 132 #astrology #horoscope",
+      "video_url": "https://www.youtube.com/watch?v=QUqqelTAn28",
+      "timestamp": "00:05:04"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

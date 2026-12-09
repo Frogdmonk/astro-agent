@@ -1,0 +1,40 @@
+[project]
+name = "jyotish-agent-backend"
+version = "0.1.0"
+description = "Backend for the Vedic astrology agent: toolkit adapter, knowledge base, agent orchestration"
+requires-python = ">=3.12,<3.13"
+license = "AGPL-3.0-or-later"
+dependencies = [
+    "pydantic>=2.9,<3",
+    "jyotish-engine-vendored",
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+    "httpx>=0.27",
+    "pydantic-settings>=2.6",
+    "timezonefinder>=9.2.0",
+]
+
+[tool.uv.sources]
+jyotish-engine-vendored = { path = "../third_party/vedic-astrology-toolkit", editable = true }
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+    "integration: needs the real ASTROLOGY_KNOWLEDGE_BASE directory",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+# Markdown page templates: wrapping the template lines would change or obscure the generated output.
+"app/knowledge/build/render.py" = ["E501"]
+"app/knowledge/build/indexes.py" = ["E501"]

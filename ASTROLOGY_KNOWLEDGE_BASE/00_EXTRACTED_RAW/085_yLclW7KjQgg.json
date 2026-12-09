@@ -1,0 +1,168 @@
+{
+  "video_metadata": {
+    "sequence_number": 85,
+    "video_id": "yLclW7KjQgg",
+    "title": "Moon in Ninth House in Astrology/Vedic Astrology Classes - 84",
+    "url": "https://www.youtube.com/watch?v=yLclW7KjQgg",
+    "duration_seconds": 464,
+    "duration_formatted": "00:07:44",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 5700,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 100,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Moon in Ninth House in Vedic Astrology",
+  "subtopics": [
+    "Ninth House Significance",
+    "Moon's Influence",
+    "Family Dynamics",
+    "Religious Inclination"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Vedic Astrology",
+    "Basic knowledge of birth chart components"
+  ],
+  "domains_covered": [
+    "Astrological Analysis",
+    "Family and Relationships",
+    "Spirituality and Religion"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Ninth House",
+      "domain": "Vedic Astrology",
+      "definition": "The house of luck, fortune, religion, and high learning.",
+      "detailed_explanation": "The ninth house is consulted for matters related to luck, religion, law, father, teacher, high learning, and grandchildren.",
+      "fundamental_principles": [
+        "Represents luck and fortune",
+        "Associated with religious activities"
+      ],
+      "rules_and_conditions": [
+        "Consulted for luck and religious matters"
+      ],
+      "astrological_significance": "Indicates the person's inclination towards spirituality and religious practices.",
+      "practical_applications": [
+        "Analyzing luck and fortune in a person's life",
+        "Understanding religious inclinations"
+      ],
+      "related_concepts": [
+        "Moon's placement",
+        "Influence of benefic and malefic planets"
+      ],
+      "exceptions_and_limitations": "The effects may vary based on the Moon's condition in the ninth house.",
+      "instructor_examples": [],
+      "important_observations": "The ninth house is also about teachings from the father and the role of the mother in imparting knowledge.",
+      "common_mistakes": "Overlooking the influence of the Moon's condition in the ninth house.",
+      "timestamp": "00:00:21"
+    },
+    {
+      "concept_name": "Moon's Influence in Ninth House",
+      "domain": "Vedic Astrology",
+      "definition": "The Moon signifies mind, imagination, feelings, and happiness.",
+      "detailed_explanation": "When the Moon is placed in the ninth house, it indicates a person who is religiously inclined, enjoys reading religious texts, and has a good financial position.",
+      "fundamental_principles": [
+        "Moon represents emotions and spirituality",
+        "Placement in the ninth house enhances religious and cultural interests"
+      ],
+      "rules_and_conditions": [
+        "If the Moon is alone or with benefic planets, it brings good results."
+      ],
+      "astrological_significance": "Indicates a strong connection to religion and spirituality.",
+      "practical_applications": [
+        "Assessing spiritual inclinations and family dynamics"
+      ],
+      "related_concepts": [
+        "Influence of benefic and malefic planets",
+        "Family relationships"
+      ],
+      "exceptions_and_limitations": "If the Moon is debilitated or influenced by malefics, the positive effects may diminish.",
+      "instructor_examples": [],
+      "important_observations": "The Moon's placement can affect relationships with family members, especially if overly involved in religious activities.",
+      "common_mistakes": "Neglecting the Moon's condition when interpreting the ninth house.",
+      "timestamp": "00:00:47"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the ninth house and the Moon's placement.",
+      "first_factors_examined": [
+        "Ninth house characteristics",
+        "Moon's role in the birth chart"
+      ],
+      "relationships_considered": [
+        "Moon's influence on family dynamics",
+        "Impact on religious inclinations"
+      ],
+      "factor_combination_logic": "Combining the Moon's condition with the ninth house's characteristics.",
+      "conclusion_derivation": "The Moon's placement in the ninth house can indicate a person's luck, religious inclination, and family relationships.",
+      "interpretation_modifiers": [
+        "Condition of the Moon (exalted, debilitated, influenced by benefics or malefics)"
+      ],
+      "exceptions_to_check": [
+        "Afflictions to the Moon or the ninth house"
+      ],
+      "timestamp": "00:00:10"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Moon's Placement in Ninth House",
+      "domain": "Vedic Astrology",
+      "description": "The effects of the Moon's placement in the ninth house on a person's life.",
+      "conditions": [
+        "Moon is placed alone or with benefic planets for positive results.",
+        "Moon is debilitated or influenced by malefics for negative results."
+      ],
+      "interpretation": "A well-placed Moon enhances luck and spiritual inclination, while a poorly placed Moon may lead to difficulties in family relationships.",
+      "exceptions": [
+        "If the ninth house is influenced by benefics, it may mitigate negative effects."
+      ],
+      "dependencies": [
+        "Condition of the Moon",
+        "Influence of other planets"
+      ],
+      "timestamp": "00:06:21"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Ninth House",
+        "category": "House",
+        "description": "The house of luck, fortune, and religion.",
+        "timestamp": "00:00:21"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Signifies mind, imagination, feelings, and happiness.",
+        "timestamp": "00:00:47"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Moon",
+        "relationship_type": "placed_in",
+        "target_name": "Ninth House",
+        "conditions": [
+          "Moon's condition affects the interpretation of the ninth house."
+        ],
+        "timestamp": "00:00:47"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Moon's Influence",
+      "statement": "If the Moon is afflicted, the person may not be ritualistic.",
+      "condition_or_context": "When the Moon is debilitated or influenced by malefics.",
+      "timestamp": "00:07:08"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "video_metadata": {
+    "sequence_number": 22,
+    "video_id": "SHmlLfohc_I",
+    "title": "Vedic Astrology Classes - 22",
+    "url": "https://www.youtube.com/watch?v=SHmlLfohc_I",
+    "duration_seconds": 352,
+    "duration_formatted": "00:05:52",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 61000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 102,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "North Indian Birth Chart Methodology",
+  "subtopics": [
+    "House Locations",
+    "Placement of Signs",
+    "Ascendant Identification"
+  ],
+  "prerequisite_concepts": [
+    "Names of the 12 Houses",
+    "Understanding of Lagna (Ascendant)"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Birth Chart Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "North Indian Birth Chart",
+      "domain": "Vedic Astrology",
+      "definition": "A method to prepare and read a birth chart using a square diagram with 12 divisions.",
+      "detailed_explanation": "In the North Indian method, the birth chart is represented as a square divided into 12 houses, each covering 30° of the zodiac. The first house is marked and represents the Lagna (Ascendant).",
+      "fundamental_principles": [
+        "Each house represents different aspects of life.",
+        "The first house is always marked as the Lagna."
+      ],
+      "rules_and_conditions": [
+        "Houses are marked in an anticlockwise direction.",
+        "The first house is always the highlighted division."
+      ],
+      "astrological_significance": "The placement of houses and signs in the birth chart influences various life aspects such as profession, wealth, and personality.",
+      "practical_applications": [
+        "Identifying the Lagna and placing signs accordingly.",
+        "Reading the birth chart for predictions."
+      ],
+      "related_concepts": [
+        "Lagna (Ascendant)",
+        "Rashi (Zodiac Signs)"
+      ],
+      "exceptions_and_limitations": "The locations of houses do not change, but the placement of signs varies based on individual birth details.",
+      "instructor_examples": [
+        "If the ascendant is Leo, place it in the first house and fill the remaining signs in ascending order."
+      ],
+      "important_observations": "The placement of 12 signs and 9 planets varies from person to person based on their birth details.",
+      "common_mistakes": "Confusing the fixed locations of houses with the variable placements of signs.",
+      "timestamp": "00:00:12"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the names and logic behind the 12 houses.",
+      "first_factors_examined": [
+        "Identification of the first house and Lagna."
+      ],
+      "relationships_considered": [
+        "The relationship between the Lagna and the placement of signs."
+      ],
+      "factor_combination_logic": "Houses are filled in an anticlockwise manner starting from the Lagna.",
+      "conclusion_derivation": "The specific placement of signs in the houses is determined by the ascendant.",
+      "interpretation_modifiers": [
+        "The date, time, and place of birth affect the placement of signs."
+      ],
+      "exceptions_to_check": "Ensure the fixed locations of houses are not confused with the variable placements of signs.",
+      "timestamp": "00:00:39"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "House Placement in North Indian Chart",
+      "domain": "Vedic Astrology",
+      "description": "The method of placing houses and signs in a North Indian birth chart.",
+      "conditions": [
+        "The first house is always marked and represents the Lagna.",
+        "Houses are filled in an anticlockwise direction."
+      ],
+      "interpretation": "The first house is the starting point for placing the signs in the chart.",
+      "exceptions": [
+        "The locations of houses do not change."
+      ],
+      "dependencies": [
+        "The ascendant must be identified first."
+      ],
+      "timestamp": "00:01:06"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Placement of Signs with Leo Ascendant",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Ascendant is Leo (Simha Rashi).",
+      "analytical_steps": [
+        "Identify Leo as the first house.",
+        "Place the remaining signs in ascending order."
+      ],
+      "rules_applied": [
+        "Houses are filled in an anticlockwise direction."
+      ],
+      "conclusion": "The signs are placed in the respective houses based on the ascendant.",
+      "timestamp": "00:03:12"
+    },
+    {
+      "example_title": "Placement of Signs with Pisces Ascendant",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Ascendant is Pisces (Meena Rashi).",
+      "analytical_steps": [
+        "Identify Pisces as the first house.",
+        "Place the remaining signs in ascending order."
+      ],
+      "rules_applied": [
+        "Houses are filled in an anticlockwise direction."
+      ],
+      "conclusion": "The signs are placed in the respective houses based on the ascendant.",
+      "timestamp": "00:04:30"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "North Indian Birth Chart",
+        "category": "Concept",
+        "description": "A method of reading a birth chart using a square diagram with 12 houses.",
+        "timestamp": "00:01:10"
+      },
+      {
+        "name": "Lagna (Ascendant)",
+        "category": "Concept",
+        "description": "The first house in a birth chart, representing the individual's identity.",
+        "timestamp": "00:01:54"
+      },
+      {
+        "name": "Rashi (Zodiac Signs)",
+        "category": "Concept",
+        "description": "The 12 zodiac signs that are placed in the houses of the birth chart.",
+        "timestamp": "00:03:04"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "North Indian Birth Chart",
+        "relationship_type": "modifies",
+        "target_name": "Lagna (Ascendant)",
+        "conditions": [
+          "First house is always the Lagna."
+        ],
+        "timestamp": "00:01:54"
+      },
+      {
+        "source_name": "Lagna (Ascendant)",
+        "relationship_type": "signifies",
+        "target_name": "Rashi (Zodiac Signs)",
+        "conditions": [
+          "Signs are placed based on the Lagna."
+        ],
+        "timestamp": "00:03:16"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Lagna",
+      "original_script_or_sanskrit": "लग्न",
+      "definition": "The ascendant or the first house in a birth chart.",
+      "abbreviation": "Asc.",
+      "timestamp": "00:01:54"
+    },
+    {
+      "term": "Rashi",
+      "original_script_or_sanskrit": "राशि",
+      "definition": "The zodiac signs in Vedic astrology.",
+      "abbreviation": "Zodiac Sign",
+      "timestamp": "00:03:04"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "House Locations",
+      "statement": "The locations of houses never change.",
+      "condition_or_context": "In a North Indian birth chart.",
+      "timestamp": "00:05:14"
+    }
+  ]
+}

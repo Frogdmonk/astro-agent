@@ -1,0 +1,162 @@
+{
+  "video_metadata": {
+    "sequence_number": 65,
+    "video_id": "ermZ86HTO3s",
+    "title": "Vedic Astrology Classes - 64 Seventh House in Astrology",
+    "url": "https://www.youtube.com/watch?v=ermZ86HTO3s",
+    "duration_seconds": 272,
+    "duration_formatted": "00:04:32",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 9400,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 56,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Seventh House in Vedic Astrology",
+  "subtopics": [
+    "Marriage",
+    "Partnerships",
+    "Influence of Sun in Seventh House"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Vedic Astrology",
+    "Basic knowledge of planetary influences"
+  ],
+  "domains_covered": [
+    "Marriage",
+    "Business Partnerships",
+    "Astrological Influences"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Seventh House",
+      "domain": "Vedic Astrology",
+      "definition": "The house representing marriage, partnerships, and legal agreements.",
+      "detailed_explanation": "The seventh house is primarily consulted for matters related to marriage, married life, love, sexual relations, life partners, business partners, and legal contracts.",
+      "fundamental_principles": [
+        "Marriage is a legal agreement",
+        "Business partnerships are based on legal contracts"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The seventh house indicates the characteristics and dynamics of relationships with partners.",
+      "practical_applications": [
+        "Analyzing marriage compatibility",
+        "Evaluating business partnership potential"
+      ],
+      "related_concepts": [
+        "Sun in Seventh House",
+        "Influence of planets on partnerships"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:29"
+    },
+    {
+      "concept_name": "Sun in Seventh House",
+      "domain": "Vedic Astrology",
+      "definition": "The placement of the Sun in the seventh house of a birth chart.",
+      "detailed_explanation": "When the Sun is present in the seventh house, it influences the personality of the individual and their partner, often leading to characteristics such as arrogance, ambition, and a commanding presence.",
+      "fundamental_principles": [
+        "Sun represents authority and leadership",
+        "Influences both partners in a relationship"
+      ],
+      "rules_and_conditions": [
+        "Presence of Sun can lead to frequent conflicts",
+        "Not favorable for business partnerships"
+      ],
+      "astrological_significance": "The Sun's placement can indicate the nature of the spouse or partner, often leading to a dominating and ambitious character.",
+      "practical_applications": [
+        "Assessing compatibility in marriage",
+        "Understanding potential challenges in partnerships"
+      ],
+      "related_concepts": [
+        "Arrogance",
+        "Ambition",
+        "Financial stability"
+      ],
+      "exceptions_and_limitations": "If the Sun is in a strong position (exalted, in Soares II, or with benefics), negative effects may be reduced.",
+      "instructor_examples": [],
+      "important_observations": [
+        "Debilitated or combust Sun leads to poor results in partnerships."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:01:05"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the seventh house in Vedic Astrology.",
+      "first_factors_examined": [
+        "Presence of Sun in the seventh house"
+      ],
+      "relationships_considered": [
+        "Influence of Sun on personality and partnerships"
+      ],
+      "factor_combination_logic": "Evaluating the strength and position of the Sun to determine its effects.",
+      "conclusion_derivation": "The presence of Sun in the seventh house can lead to both positive and negative outcomes depending on its condition.",
+      "interpretation_modifiers": [
+        "Strength of Sun's position",
+        "Aspects from benefic planets"
+      ],
+      "exceptions_to_check": [
+        "Debilitated or combust Sun",
+        "Presence of malefics"
+      ],
+      "timestamp": "00:00:14"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Influence of Sun in Seventh House",
+      "domain": "Vedic Astrology",
+      "description": "The presence of Sun in the seventh house affects the dynamics of relationships.",
+      "conditions": [
+        "Sun is present in the seventh house"
+      ],
+      "interpretation": "Can lead to arrogance and ambition in both partners, resulting in conflicts.",
+      "exceptions": [
+        "Strong position of Sun can mitigate negative effects."
+      ],
+      "dependencies": [
+        "Position of Sun",
+        "Aspects from other planets"
+      ],
+      "timestamp": "00:01:05"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Seventh House",
+        "category": "House",
+        "description": "House representing marriage and partnerships.",
+        "timestamp": "00:00:29"
+      },
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents authority and leadership.",
+        "timestamp": "00:01:05"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "modifies",
+        "target_name": "Seventh House",
+        "conditions": [
+          "Sun is present in the seventh house"
+        ],
+        "timestamp": "00:01:05"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

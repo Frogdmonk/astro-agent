@@ -1,0 +1,158 @@
+---
+type: "index"
+title: "Lessons"
+entries: 148
+---
+
+# Lessons
+
+One page per video in playlist order.
+
+- [Lesson 1: Vedic Astrology Classes - 1](001-kY0mU8ycYIU.md): Introduction to Vedic Astrology
+- [Lesson 2: Vedic Astrology Classes - 2](002-v903QcfeKgo.md): Introduction to Vedic Astrology
+- [Lesson 3: Vedic Astrology Classes - 3](003-C7USR_Tdaa4.md): Planetary Movements and Their Significance in Vedic Astrology
+- [Lesson 4: Vedic Astrology Classes - 4](004-8Ehj81bqKdM.md): Vedic Astrology Class - Planetary Assignments and Elements
+- [Lesson 5: Vedic Astrology Classes - 5](005-zNZUAxjnNnY.md): Planets and Their Associations
+- [Lesson 6: Vedic Astrology Classes -  6](006-vNrL3bugOnw.md): Colors, Stones, and Metals Governed by Planets
+- [Lesson 7: Planets and Humans - Vedic Astrology Classes - 7](007-36RT3IlLqlk.md): Planets and Their Representations in Vedic Astrology
+- [Lesson 8: Vedic Astrology Classes - 8](008-StOMlKOr8_k.md): Natural Behavior of Planets in Vedic Astrology
+- [Lesson 9: Vedic Astrology Classes - 9](009-pNoYXy-xgos.md): Vedic Astrology - Planetary Behavior and Significations
+- [Lesson 10: Vedic Astrology Classes - 10](010-mgUcaWkmLEo.md): KAG GHA in Vedic Astrology
+- [Lesson 11: Vedic Astrology Classes - 11](011-7vhdfTuhAVA.md): Influence of Venus in Vedic Astrology
+- [Lesson 12: Vedic Astrology Classes  - 12](012-uggSf0K4LVc.md): Planets as Significators (Karak Grihas)
+- [Lesson 13: Vedic Astrology Classes - 13](013-fvugtaTahbk.md): Vedic Astrology - Zodiac Signs
+- [Lesson 14: Vedic Astrology Classes - 14](014-SMnlUT0AZYk.md): Characteristics of the 12 Signs (Rashis)
+- [Lesson 15: Vedic Astrology Classes - 15](015-bhhzWug83gA.md): Characteristics of the 12 Signs in Vedic Astrology
+- [Lesson 16: Vedic Astrology Classes - 16](016-KW9stZySe_w.md): Characteristics of Rashis and Body Types
+- [Lesson 17: Vedic Astrology Classes - 17](017-pv0YxVrV27U.md): Characteristics of Zodiac Signs in Vedic Astrology
+- [Lesson 18: Vedic Astrology Classes - 18](018-jRl4RmREWos.md): Transit of Sun in Vedic Astrology
+- [Lesson 19: Vedic Astrology Classes - 19](019-OLeDR3eCdF4.md): Introduction to Lagna (Ascendant) in Vedic Astrology
+- [Lesson 20: Vedic Astrology Classes - 20](020-mAENo-PXk5Q.md): Vedic Astrology - Names and Significance of Houses
+- [Lesson 21: Vedic Astrology Classes - 21](021-XxRgNYFR82w.md): Houses in Vedic Astrology
+- [Lesson 22: Vedic Astrology Classes - 22](022-SHmlLfohc_I.md): North Indian Birth Chart Methodology
+- [Lesson 23: Vedic Astrology Classes - 23](023-Z1ODswO3G_A.md): South Indian Birth Chart Preparation and Reading
+- [Lesson 24: Vedic Astrology Classes - 24](024-PpNO8jAxnTw.md): Preparation and Reading of Birth Charts
+- [Lesson 25: Vedic Astrology Classes - 25](025-R0jXfm3dpwI.md): Lords of the 12 Houses in Vedic Astrology
+- [Lesson 26: Vedic Astrology Classes - 26](026-gk5GTZ2O0L8.md): Lords of the 12 Houses in Vedic Astrology
+- [Lesson 27: Vedic Astrology Classes - 27](027-6S14DCj1b78.md): Strength and Weakness of Planets in Vedic Astrology
+- [Lesson 28: Vedic Astrology Classes - 28](028-jEd06DjsIIs.md): Strength of Planets in Vedic Astrology
+- [Lesson 29: Vedic Astrology Classes - 29](029-d-RedDHVuTQ.md): Combust Planets in Vedic Astrology
+- [Lesson 30: Vedic Astrology Classes - 30](030-XVNRmHhNsPI.md): Retrograde Planets in Vedic Astrology
+- [Lesson 31: Vedic Astrology Classes - 31](031-A6z6D4UMtcs.md): Planetary Friendship in Vedic Astrology
+- [Lesson 32: Vedic Astrology Classes - 32](032-cAaR2WJfZPc.md): Identifying Strong and Weak Planets in a Birth Chart
+- [Lesson 33: Vedic Astrology Classes - 33](033-EXa5fgvS3sA.md): Judging Planetary Strength in Vedic Astrology
+- [Lesson 34: Vedic Astrology Classes - 34 First House of a birth chart](034-bKIAAB6DnKA.md): First House of a Birth Chart
+- [Lesson 35: Vedic Astrology Classes - 35 Sun in First House of a birth chart](035-N1sQGCPJiBA.md): Sun in First House of a Birth Chart
+- [Lesson 36: Vedic Astrology Classes - 36](036-A8w6ZPTwY_s.md): Influence of Planets in the First House
+- [Lesson 37: Vedic Astrology Classes - 37](037-7QnQEq_J5N0.md): First House in Vedic Astrology
+- [Lesson 38: Second House in Astrology Vedic Astrology Classes - 38](038-DRTntqD0wgA.md): Second House in Vedic Astrology
+- [Lesson 39: Vedic Astrology Classes - 39](039-65KeJNpSsvI.md): Second House Analysis in Vedic Astrology
+- [Lesson 40: Vedic Astrology Classes - 40](040-osD5LHPvth0.md): Second House of a Birth Chart
+- [Lesson 41: Vedic Astrology Classes - 41](041-bPnXGi2AggM.md): Second House in Vedic Astrology
+- [Lesson 42: Vedic Astrology Classes - 42](042-TdwdlB2n2fs.md): Third House in Vedic Astrology
+- [Lesson 43: Learn Astrology](043-EjJwno-BxRQ.md): no transcript
+- [Lesson 44: Vedic Astrology Classes - 43](044-8yR4jVMu57c.md): Third House in Vedic Astrology
+- [Lesson 45: Vedic Astrology Classes - 44](045-QdQr5o3D-kk.md): no transcript
+- [Lesson 46: Vedic Astrology Classes - 45](046-Xl1vV9LUR0g.md): Third House in Vedic Astrology
+- [Lesson 47: Vedic Astrology Classes - 46](047-DobDPchUcI4.md): Third House in Vedic Astrology
+- [Lesson 48: Vedic Astrology Classes - 47 Fourth House of a birth chart](048-B5Ky1_mXivc.md): Fourth House of a Birth Chart
+- [Lesson 49: Vedic Astrology Classes - 48 Fourth House](049-uAvNGFNQhz8.md): no transcript
+- [Lesson 50: Vedic Astrology Classes - 49 Fourth House](050-kLkXRLxJNtw.md): no transcript
+- [Lesson 51: Vedic Astrology Classes - 50 Fourth House](051-wv8ivwUl7L8.md): Fourth House in Vedic Astrology
+- [Lesson 52: Vedic Astrology Classes - 51 Fourth House](052-0xCzbyQr1PM.md): Fourth House in Vedic Astrology
+- [Lesson 53: Vedic Astrology Classes - 52 Fifth House](053-nbL06w-z7HE.md): Fifth House in Vedic Astrology
+- [Lesson 54: Vedic Astrology Classes - 53 Fifth House](054-sTsnim1nGqg.md): Fifth House in Vedic Astrology
+- [Lesson 55: Vedic Astrology Classes - 54 Fifth House](055-38dZuvKvKgY.md): Fifth House of a Birth Chart
+- [Lesson 56: Vedic Astrology Classes - 55 Fifth House](056-jIbiF6GzG2M.md): Fifth House in Vedic Astrology
+- [Lesson 57: Vedic Astrology Classes - 56 Fifth House](057-EOu6_t-paWs.md): no transcript
+- [Lesson 58: Vedic Astrology Classes - 57 Sixth House](058-IgebOGXLrvc.md): Sixth House in Vedic Astrology
+- [Lesson 59: Vedic Astrology Classes - 58 Sixth House](059-UAT-xi1IgXQ.md): Sixth House of a Birth Chart
+- [Lesson 60: Vedic Astrology Classes - 59 Sixth House](060-QNkntgfmscw.md): Sixth House in Vedic Astrology
+- [Lesson 61: Vedic Astrology Classes - 60 Sixth House](061-zEGCGd-vEqw.md): Sixth House in Vedic Astrology
+- [Lesson 62: Vedic Astrology Classes - 61 Sixth House](062-pAntMiTacNQ.md): no transcript
+- [Lesson 63: Vedic Astrology Classes - 62 Sixth House](063-WVBT3N_TbPI.md): transcript only
+- [Lesson 64: Seventh House in Astrology/Vedic Astrology Classes - 63](064-KHsEV1qAuLM.md): Seventh House in Astrology
+- [Lesson 65: Vedic Astrology Classes - 64 Seventh House in Astrology](065-ermZ86HTO3s.md): Seventh House in Vedic Astrology
+- [Lesson 66: Vedic Astrology Classes - 65 Seventh House](066-tPAKd8s9V4U.md): Seventh House in Vedic Astrology
+- [Lesson 67: Vedic Astrology Classes - 66 Seventh House](067-Uw3w9fM3UJk.md): Seventh House in Vedic Astrology
+- [Lesson 68: Vedic Astrology Classes - 67](068-wFfpQSn6km8.md): Seventh House in Vedic Astrology
+- [Lesson 69: Vedic Astrology Classes - 68](069-hj5NkrIK3UY.md): Jupiter in the Seventh House
+- [Lesson 70: Vedic Astrology Classes - 69](070-GliChnTQMtA.md): Venus in the Seventh House
+- [Lesson 71: Vedic Astrology Classes - 70](071-B8lRjIghcuM.md): Saturn in the 7th House
+- [Lesson 72: Vedic Astrology Classes - 71](072-2UL_hEqzPdg.md): Seventh House in Vedic Astrology
+- [Lesson 73: Eighth House in Astrology/Vedic Astrology Classes - 72](073--ya08gHSlj0.md): transcript only
+- [Lesson 74: Sun in Eighth House in Astrology/Vedic Astrology Classes - 73](074-V0qAo8TLG7Y.md): Sun in Eighth House in Vedic Astrology
+- [Lesson 75: Moon in Eighth House in Astrology/Vedic Astrology Classes - 74](075-mZNv6UUe4I4.md): Moon in Eighth House in Vedic Astrology
+- [Lesson 76: Mars in Eighth House in Astrology/Vedic Astrology Classes - 75](076-9D5XGBM14jI.md): Mars in Eighth House in Vedic Astrology
+- [Lesson 77: Mercury in Eighth House in Astrology/Vedic Astrology Classes - 76](077---QWqLGSdys.md): Mercury in Eighth House
+- [Lesson 78: Jupiter in Eighth House in Astrology/Vedic Astrology Classes - 77](078-_lL5qn7cwIE.md): Jupiter in Eighth House
+- [Lesson 79: Venus in Eighth House in Astrology/Vedic Astrology Classes - 78](079-JgTogGO4RTU.md): Venus in Eighth House
+- [Lesson 80: Saturn in Eighth House in Astrology/Vedic Astrology Classes - 79](080-OOvIhXmcW3o.md): transcript only
+- [Lesson 81: Rahu in Eighth House in Astrology/Vedic Astrology Classes - 80](081-H81uFkA3aA0.md): Rahu in Eighth House
+- [Lesson 82: Ketu in Eighth House in Astrology/Vedic Astrology Classes - 81](082-HoPu5ujvnKU.md): Ketu in Eighth House
+- [Lesson 83: Ninth House in Astrology/Vedic Astrology Classes - 82](083-pI1KDb9xFXE.md): Ninth House in Astrology
+- [Lesson 84: Ninth House in Astrology/Vedic Astrology Classes - 83](084-qyPtIGTSQxA.md): Ninth House in Vedic Astrology
+- [Lesson 85: Moon in Ninth House in Astrology/Vedic Astrology Classes - 84](085-yLclW7KjQgg.md): Moon in Ninth House in Vedic Astrology
+- [Lesson 86: Vedic Astrology Classes - 85 Ninth House in Astrology](086-45FQkpR-298.md): Ninth House in Astrology
+- [Lesson 87: Vedic Astrology Classes - 86 Ninth house in Astrology](087-JlfGX_53edo.md): Ninth House in Vedic Astrology
+- [Lesson 88: Vedic Astrology Classes - 87 Ninth House in Astrology](088-_aDpo9vhWVI.md): Ninth House in Vedic Astrology
+- [Lesson 89: Venus in 9th House in Astrology. Vedic Astrology Classes - 88/Ninth House](089-YycyWqzHSgw.md): transcript only
+- [Lesson 90: Saturn in 9th House in Birth Chart. Vedic Astrology Classes - 89](090-RZJjRQDCdN0.md): Saturn in the 9th House
+- [Lesson 91: Rahu in 9th House in Astrology. Vedic Astrology Classes - 90](091-ag4VHwEit3M.md): Rahu in the 9th House
+- [Lesson 92: Ketu in 9th House in Astrology, Ninth House/Navam Bhava. Vedic Astrology Classes - 91](092--2GQMSAYlmQ.md): Ketu in the 9th House
+- [Lesson 93: 10th House in Astrology(Tenth House), Dasham Bhava(Karma Bhava). Vedic Astrology Classes - 92](093-v0rmdzWeuEc.md): 10th House in Vedic Astrology
+- [Lesson 94: Sun in 10th House in Astrology Sun in tenth house in a Birth Chart, Vedic Astrology Classes - 93](094-RI4ehoeP9Vg.md): Sun in 10th House in Vedic Astrology
+- [Lesson 95: Moon in 10th House Moon in tenth House in Astrology in a Birth Chart. Vedic Astrology Classes - 94](095-Kb5GASC3VU8.md): transcript only
+- [Lesson 96: Mars in 10th/Tenth House: Vedic Astrology Classes - 95. Mars in tenth house in horoscope](096-x7KvYhm5YiQ.md): Mars in the Tenth House
+- [Lesson 97: Mercury in 10th House, Mercury in Tenth House in Birth Chart Vedic Astrology Classes - 96](097-FmqS_n_6gtY.md): Mercury in 10th House
+- [Lesson 98: Jupiter in 10th House, Jupiter in Tenth house in Birth Chart Vedic Astrology Classes - 97](098--YupPn8EYpE.md): Jupiter in 10th House
+- [Lesson 99: Venus in 10th House in Birth Chart Venus in 10th house Venus in  Vedic Astrology Classes - 98](099-NMRbP5LrKac.md): Venus in 10th House in Birth Chart
+- [Lesson 100: Saturn in10th House in Birth Chart Saturn in Tenth House Vedic Astrology Classes - 99](100-YrKig3plEQY.md): Saturn in the Tenth House of a Birth Chart
+- [Lesson 101: Rahu in 10th House, Rahu in tenth house Vedic Astrology Classes - 100](101-uCuj2o9yiVI.md): transcript only
+- [Lesson 102: Ketu in 10th House, Ketu in tenth house Vedic Astrology Classes - 101](102-v-tJ_MWU5BM.md): Ketu in 10th House
+- [Lesson 103: Eleventh House in Vedic Astrology. Vedic Astrology Classes - 102](103-mougbG_vsrQ.md): Eleventh House in Vedic Astrology
+- [Lesson 104: Sun in Eleventh House in Vedic Astrology. Vedic Astrology Classes - 103](104-PT5aPcZsSbY.md): Sun in the Eleventh House
+- [Lesson 105: Moon in Eleventh House in Vedic Astrology. Vedic Astrology Classes - 104#horoscope #birthchart](105-3XIIldGIpSI.md): Moon in 11th House in Vedic Astrology
+- [Lesson 106: Mars in Eleventh House in Vedic Astrology.Vedic Astrology Classes -105, Mars in 11th house Astrology](106-f5mWAMsBBM0.md): no transcript
+- [Lesson 107: Mercury in Eleventh House, Mercury in Eleventh House in Vedic Astrology Vedic Astrology Classes -106](107-WLKkX0Sa2Q0.md): no transcript
+- [Lesson 108: Jupiter in Eleventh House in Astrology, Jupiter in 11th House, Vedic Astrology Classes -107](108-8Fer6sJ5ZH0.md): no transcript
+- [Lesson 109: Venus in Eleventh House in Astrology. #Venus in Astrology. Vedic Astrology Classes - 108 #horoscope](109-gV676DJQQg8.md): no transcript
+- [Lesson 110: Saturn in Eleventh House in Astrology. #Saturn in Astrology. Vedic Astrology Classes- 109 #horoscope](110-Tkhhajyg1i8.md): transcript only
+- [Lesson 111: Rahu in Eleventh House  Astrology. Vedic Astrology Classes -110#horoscope #birthchart#lagnachrt](111-94hgChxb17w.md): transcript only
+- [Lesson 112: Ketu in Eleventh House. Vedic Astrology Classes -111.#astro #indianastrology #horoscope #birthchart](112-ZCQfKQZKqNg.md): no transcript
+- [Lesson 113: The 12th House in Astrology:12th House Mystery:Vedic Astrology Classes -112#birthchart](113-kGTjg5TYKak.md): no transcript
+- [Lesson 114: Kendras and Trikona Houses,Vedic Astrology Classes -113,Kendras-Trines in  Birth Chart#horoscope](114-xonO9ZJT1gE.md): no transcript
+- [Lesson 115: Yogkarak Planets in Birth Chart,Vedic Astrology Classes -114, Yogkarka#indianastrology #horoscope](115-W9clb6Q6jQQ.md): no transcript
+- [Lesson 116: Aspects of Planets in Horoscope, Vedic Astrology Classes -115,#vedicastrology #horoscope #kundli](116-RL40iqkKCdM.md): no transcript
+- [Lesson 117: Trik Houses and Trik Lords in a Birth Chart, Vedic Astrology Classes -116, Trik Bhava in Horoscope](117-DGyx29soh7E.md): Trik Houses and Trik Lords in a Birth Chart
+- [Lesson 118: Trishadaya Houses   in Vedic Astrology Classes -117, Upachaya houses in  Birth Chart](118-iNIPx_LzsQ4.md): no transcript
+- [Lesson 119: Marak Graha- Marak Planet in Birth Chart, Vedic Astrology Classes -118, Rules for Marak Grahas](119-mC8y7VoUhKM.md): no transcript
+- [Lesson 120: Kendradhipati Dosha in Birth Chart, Vedic Astrology Classes -119, Kendra Lords in Astrology](120-kLvypTx8o5A.md): Kendradhipati Dosha in Birth Chart
+- [Lesson 121: Yogas in Birth Chart, Vedic Astrology classes-120](121-v9GvoB5KK6k.md): Yogas in Birth Chart
+- [Lesson 122: Budha Aditya Yoga in Birth Chart,Vedic Astrology Classes -121](122-74ZQw9ufn2M.md): transcript only
+- [Lesson 123: Gaj Kesari Yoga in a Birth Chart, Vedic Astrology Classes -122#horoscope](123-HEDFM4XgxpM.md): Gaj Kesari Yoga
+- [Lesson 124: Conjunction of Planets in a Birth Chart,Vedic Astrology Classes -123#astrology #horoscope](124-1zDC8xZSQ7k.md): transcript only
+- [Lesson 125: Is Gajkesari Yoga Effective in your Birth Chart, Vedic Astrology Classes -124#horoscope #astrology](125-JEuroO1STQw.md): Gajkesari Yoga
+- [Lesson 126: Learn to analyse Horoscope:Vedic Astrology Classes-125#analysis of birth chart #horoscope#astrology](126-9pdG7whaQqM.md): transcript only
+- [Lesson 127: Birth Chart Analysis:Step by Step guide:Vedic Astrology Classes-136#horoscope #birthchart #astro](127-u5ltbnnCQrc.md): transcript only
+- [Lesson 128: Dhana Yoga, Vedic Astrology Classes -127, Wealth giving planets , Wealth Yoga#astrology #yoga](128-RrBRXzwnufY.md): transcript only
+- [Lesson 129: Rajyoga in a birth chart, Vedic Astrology Classes -128, #rajyoga #horoscope #astrology](129-_-_Czfl-tQI.md): Rajyoga in Vedic Astrology
+- [Lesson 130: Vipreet Rajyoga in Vedic Astrology,  Vipreet Rajyoga in Birth Chart, Vedic Astrology Classes -129](130-wXtnFo7MkHU.md): transcript only
+- [Lesson 131: Harsha, Saral, Vimal-Vipreet Rajyoga in horoscope,Vedic Astrology Classes -130#astrology #horoscope](131-JQPscBu7Ucg.md): Vedic Astrology - Vipreet Rajyoga
+- [Lesson 132: Retrograde planets in a horoscope, Vedic Astrology Classes -131, Vakri Grahas in birth chart](132-1ndsZVgkcmU.md): transcript only
+- [Lesson 133: Neech Bhanga Rajyoga in horoscope, Vedic Astrology Classes - 132 #astrology #horoscope](133-QUqqelTAn28.md): Neech Bhanga Rajyoga in Horoscope
+- [Lesson 134: Gemini-Mithuna in Vedic Astrology #horoscope#shorts](134-sDgzi94Y3HQ.md): transcript only
+- [Lesson 135: Rahu in Lagna(I House) #horoscope](135-kQk9Vlgcvvc.md): Rahu in Lagna (I House)
+- [Lesson 136: Lagna  and Lagna Lord in Birth Chart #horoscope #shorts](136-x1KA8gucLC4.md): transcript only
+- [Lesson 137: Significance of Lagna and Lagna Lord in Birth Chart #horoscope#shorts](137-RLWtS_cK7IM.md): Significance of Lagna and Lagna Lord in Birth Chart
+- [Lesson 138: Rashis and Lords in Vedic Astrology#shorts  #horoscope](138-ApSjEPB76oQ.md): transcript only
+- [Lesson 139: exalted Planets-Uchcha Grahas in Vedic Astrology #horoscope#shorts](139--x35qwlOuRw.md): transcript only
+- [Lesson 140: Exalted and Debilitated Planets in Vedic Astrology #horoscope#shorts](140-OcH0uEe7HW4.md): transcript only
+- [Lesson 141: Nakshatras (Constellations)Vedic Astrology Classes -133#horoscope #astrology](141-VGoo4Rc_UgM.md): transcript only
+- [Lesson 142: Nakshatras (Constellations), Vedic Astrology Classes -134, Ashwini to Uttraphlguni#astrology](142-CXXhhIHhfaY.md): transcript only
+- [Lesson 143: Nakshatras (Constellations), Vedic Astrology Classes -135, Hasta to Revati#astrology](143-fPIOmlinpl4.md): transcript only
+- [Lesson 144: Dashas in Astrology, Vedic Astrology Classes - 136](144-cFxyVftvcuE.md): transcript only
+- [Lesson 145: Vimshottari Mahadasha in Astrology, Vedic Astrology Classes -137:Event Timing in Astrology](145-sNsjw2I0zqk.md): transcript only
+- [Lesson 146: Antardasha in  Mahadasha in Astrology, Vedic Astrology Classes -138:Event timing in Astrology](146-9pBcAA724mU.md): transcript only
+- [Lesson 147: How to judge a mahadasha in vedic astrology(jyotish):Session 139. Vedic Astrology Classes#astrology](147-MOwZ7-m1Mfc.md): transcript only
+- [Lesson 148: How to make prediction-Dasha:Vedic Astrology Classes-140: predictive technique to time events](148-rWezB4Gzyho.md): transcript only

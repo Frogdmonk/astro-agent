@@ -1,0 +1,92 @@
+---
+type: "index"
+title: "Rules"
+entries: 82
+---
+
+# Rules
+
+Every extracted rule. The summary shows the source-agreement level.
+
+- [Sun's Transit Dates](ASTROL-001.md): The specific dates when the Sun transitions from one zodiac sign to another.
+- [Jupiter in Fifth House](ASTROL-002.md): Presence of Jupiter in the fifth house indicates positive outcomes related to education and children.
+- [Venus in Fifth House](ASTROL-003.md): Presence of Venus in the fifth house indicates creativity, talent, and potential success in entertainment.
+- [Mercury's Exaltation in the Ninth House](ASTROL-004.md): Positive outcomes are expected when Mercury is exalted in the ninth house.
+- [Afflicted Mercury in the Ninth House](ASTROL-005.md): Negative outcomes are expected when Mercury is afflicted in the ninth house.
+- [Rahu and Ketu Placement](ASTROL-006.md): Rahu and Ketu are always positioned 180 degrees apart in a birth chart.
+- [Jupiter's Placement](ASTROL-007.md): The placement of Jupiter in the 10th house can significantly affect career outcomes.
+- [Formation of Rajyoga](ASTROL-008.md): Rajyoga is formed through specific relationships between center and trine house lords.
+- [Formation of Harsha Vipreet Rajyoga](ASTROL-009.md): Harsha Vipreet Rajyoga is formed under specific conditions related to the sixth house lord.
+- [Formation of Saral Vipreet Rajyoga](ASTROL-010.md): Saral Vipreet Rajyoga is formed when the eighth house lord is afflicted in the sixth or twelfth house.
+- [Formation of Vimal Vipreet Rajyoga](ASTROL-011.md): Vimal Vipreet Rajyoga is formed when the twelfth house lord is afflicted in the sixth or eighth house.
+- [House Assignment in South Indian Birth Chart](BIRTHC-001.md): The first house is determined by the position of the ascendant (lagna).
+- [Financial Independence](FINANC-001.md): Individuals with Ketu in the eighth house may struggle to receive financial support from family.
+- [Ketu's Impact on Health](HEALTH-001.md): Ketu in the eighth house can lead to long-term health issues and complicate diagnoses.
+- [Favorable Occupation of Third House](HOUSES-001.md): The third house is considered favorable if occupied by a male planet.
+- [Well-Placed Venus](MARRIA-001.md): A well-placed Venus in the seventh house yields positive results in marriage and business partnerships.
+- [Saturn's Influence on Marriage](MARRIA-002.md): Saturn in the 7th house influences the nature of marriage and partnerships.
+- [Rahu's Influence on Marriage](MARRIA-003.md): Rahu in the seventh house can lead to dissatisfaction and potential separation.
+- [Ketu's Influence on Marriage](MARRIA-004.md): Ketu in the seventh house signifies high expectations and potential detachment.
+- [Zodiac Signs in the First House](NATALA-001.md): Different Zodiac signs in the first house influence personality traits and health.
+- [Sun's Influence in First House](PERSON-001.md): The Sun's placement in the first house can lead to dominating and authoritative traits.
+- [Moon's Influence in First House](PERSON-002.md): The Moon's placement in the first house influences emotional traits.
+- [Mars' Influence in First House](PERSON-003.md): Mars' placement in the first house influences energetic and independent traits.
+- [Positive Influence of Mercury, Jupiter, and Venus](PERSON-004.md): Mercury, Jupiter, and Venus in the first house yield positive personality traits.
+- [Positioning of Rahu and Ketu](PLANET-001.md): Rahu and Ketu are always positioned 180° apart in a horoscope.
+- [Ruling Planet Assignment](PLANET-002.md): Each zodiac sign is assigned a ruling planet.
+- [Exaltation Rule](PLANET-003.md): Planets are considered strong when exalted.
+- [Debilitation Rule](PLANET-004.md): Planets are considered weak when debilitated.
+- [Mool Trikon Rule](PLANET-005.md): Planets in Mool Trikon are considered strong.
+- [Own House Rule](PLANET-006.md): Planets in their own house are considered strong.
+- [Combustion Distances](PLANET-007.md): Specific distances at which planets become combust.
+- [Nerik Mitra Identification](PLANET-008.md): Identifying the Nerik Mitra of a planet based on its house placements.
+- [Tkic Mitra Identification](PLANET-009.md): Identifying the Tkic Mitra of a planet based on its house placements.
+- [Saturn's Positive Influence](PLANET-010.md): Saturn in a strong position in the ninth house leads to positive outcomes.
+- [Saturn's Negative Influence](PLANET-011.md): Afflicted Saturn in the ninth house leads to negative outcomes.
+- [Dietary Guidelines for Body Types](VEDICA-001.md): Specific dietary recommendations based on body type.
+- [House Placement in North Indian Chart](VEDICA-002.md): The method of placing houses and signs in a North Indian birth chart.
+- [Identification of House Lords](VEDICA-003.md): The Lord of a house is determined by the sign placed in that house.
+- [Retrograde Condition for Mercury](VEDICA-004.md): Mercury is considered retrograde based on its distance from the Sun.
+- [Retrograde Condition for Venus](VEDICA-005.md): Venus is considered retrograde based on its distance from the Sun.
+- [Retrograde Condition for Mars, Jupiter, and Saturn](VEDICA-006.md): Mars, Jupiter, and Saturn are considered retrograde based on their position relative to the Sun.
+- [Classification of Planets](VEDICA-007.md): Planets are classified based on their relationships with each other.
+- [Saturn's Influence](VEDICA-008.md): Saturn's influence varies based on its placement in relation to the Lagna.
+- [Rahu's Influence](VEDICA-009.md): Rahu's effects depend on its placement and associations.
+- [Ketu's Influence](VEDICA-010.md): Ketu's effects are influenced by its placement in relation to the Lagna.
+- [Influence of Benefics and Malefics on the Second House](VEDICA-011.md): The nature of planets influencing the second house affects communication and financial aspects.
+- [Rahu's Influence on Family Life](VEDICA-012.md): Rahu in the Fourth House can lead to separation from home and family.
+- [Ketu's Influence on Independence](VEDICA-013.md): Ketu in the Fourth House may lead to a preference for financial independence in relationships.
+- [Presence of Male Fix in Sixth House](VEDICA-014.md): The presence of male fix in the sixth house is considered beneficial for health.
+- [Presence of Benefics in Sixth House](VEDICA-015.md): Benefics in the sixth house do not yield favorable results.
+- [Strength Comparison of Sixth and First House](VEDICA-016.md): If the sixth house is stronger than the first house, health may be compromised.
+- [Benefic Planets in the Sixth House](VEDICA-017.md): The presence of benefic planets in the sixth house is generally not favorable.
+- [Influence of Sun in Seventh House](VEDICA-018.md): The presence of Sun in the seventh house affects the dynamics of relationships.
+- [Moon's Placement in Seventh House](VEDICA-019.md): The placement of the Moon in the seventh house affects marital and partnership dynamics.
+- [Mars and Marriage Compatibility](VEDICA-020.md): The compatibility of marriage when Mars is present in the seventh house.
+- [Mercury's Influence on Relationships](VEDICA-021.md): The condition of Mercury in the seventh house affects the nature of relationships.
+- [Condition of Jupiter](VEDICA-022.md): The condition of Jupiter affects the outcomes related to the seventh house.
+- [Sun's Influence in Eighth House](VEDICA-023.md): The Sun in the eighth house influences personality and health.
+- [Afflicted Moon in Eighth House](VEDICA-024.md): An afflicted or weak Moon in the eighth house can lead to serious health issues.
+- [Mangal Dosh](VEDICA-025.md): The presence of Mars in the eighth house is termed Mangal Dosh, significant for marriage.
+- [Mercury's Influence in Eighth House](VEDICA-026.md): Mercury's placement in the Eighth House affects intelligence, communication, and relationships.
+- [Good Placement of Venus](VEDICA-027.md): Venus must be well-placed in the Eighth House for positive outcomes.
+- [Rahu and Ketu Placement Rule](VEDICA-028.md): Rahu and Ketu are always positioned 180 degrees apart in a birth chart.
+- [Moon's Placement in Ninth House](VEDICA-029.md): The effects of the Moon's placement in the ninth house on a person's life.
+- [Jupiter's Influence in the Ninth House](VEDICA-030.md): The presence of Jupiter in the ninth house influences luck and religious inclinations.
+- [Ketu's Affliction in the 9th House](VEDICA-031.md): Afflicted Ketu in the 9th House can lead to arrogance and disregard for religion.
+- [Influence of Benefic Planets on the 10th House](VEDICA-032.md): The presence of benefic planets in the 10th house enhances career prospects.
+- [Sun's Authority in 10th House](VEDICA-033.md): The Sun in the 10th house signifies strong authority and leadership qualities.
+- [Mars's Directional Strength](VEDICA-034.md): Mars gains directional strength when placed in the tenth house.
+- [Mercury's Placement in 10th House](VEDICA-035.md): The effects of Mercury's placement in the 10th house on professional life.
+- [Venus in 10th House](VEDICA-036.md): Presence of Venus in the 10th house blesses the individual with a good professional and social life.
+- [Saturn's Influence in the Tenth House](VEDICA-037.md): Saturn in the tenth house signifies hard work and discipline leading to professional success.
+- [Ketu's Influence in 10th House](VEDICA-038.md): Ketu in the 10th house causes confusion and indecisiveness in career choices.
+- [Profit and Gains from the Eleventh House](VEDICA-039.md): The eleventh house indicates the potential for profit and gains in various aspects of life.
+- [Sun's Placement in the Eleventh House](VEDICA-040.md): The Sun in the Eleventh House can yield gains but may cause discomfort.
+- [Well-Placed Moon Benefits](VEDICA-041.md): A well-placed Moon in the 11th house brings wealth, fame, and emotional fulfillment.
+- [Placement of Non-Trik Lords](VEDICA-042.md): If a non-Trik lord is placed in a Trik house, it compromises its ability to provide positive results.
+- [Behavior of Kendra Lords](VEDICA-043.md): Kendra lords behave as neutrals in the birth chart.
+- [Formation of Yogas](VEDICA-044.md): Yogas are formed through specific planetary placements and interactions.
+- [Formation of Gaj Kesari Yoga](VEDICA-045.md): Gaj Kesari Yoga is formed when Jupiter and Moon are in Kendra from each other.
+- [Effectiveness of Gajkesari Yoga](VEDICA-046.md): Gajkesari Yoga is more effective when formed in Kendra houses.
+- [Cancellation of Debilitation](VEDICA-047.md): A debilitated planet's debilitation can be canceled if its lord is in Kendra from the Moon.

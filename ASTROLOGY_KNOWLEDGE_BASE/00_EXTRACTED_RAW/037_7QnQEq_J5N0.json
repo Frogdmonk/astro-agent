@@ -1,0 +1,294 @@
+{
+  "video_metadata": {
+    "sequence_number": 37,
+    "video_id": "7QnQEq_J5N0",
+    "title": "Vedic Astrology Classes - 37",
+    "url": "https://www.youtube.com/watch?v=7QnQEq_J5N0",
+    "duration_seconds": 407,
+    "duration_formatted": "00:06:47",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 26000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 95,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "First House in Vedic Astrology",
+  "subtopics": [
+    "Influence of Saturn in the First House",
+    "Influence of Rahu in the First House",
+    "Influence of Ketu in the First House"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Saturn in the First House",
+      "domain": "Vedic Astrology",
+      "definition": "The influence of Saturn when positioned in the first house of a birth chart.",
+      "detailed_explanation": "Saturn in the first house gives a serious personality, making the individual disciplined and systematic. They may lead a secluded life and often do not share their feelings with others.",
+      "fundamental_principles": [
+        "Saturn represents discipline and hard work.",
+        "Saturn's placement affects personality traits."
+      ],
+      "rules_and_conditions": [
+        "If Lagna or ascendant is 10, 11, 2, or 7, Saturn acts beneficially.",
+        "If Lagna or ascendant is 4 or 5, Saturn acts negatively."
+      ],
+      "astrological_significance": "Saturn brings success but not easily; it can also cause stress in married life if not favorably placed.",
+      "practical_applications": [
+        "Understanding personality traits based on Saturn's placement."
+      ],
+      "related_concepts": [
+        "Lagna (Ascendant)",
+        "Personality Traits"
+      ],
+      "exceptions_and_limitations": "If Saturn is poorly placed, it may lead to laziness and greed.",
+      "instructor_examples": [
+        "Presence of Saturn in the first house can lead to a serious and introverted personality."
+      ],
+      "important_observations": "Saturn's influence is significant in determining the success and personality of the individual.",
+      "common_mistakes": "Assuming Saturn always brings negative traits without considering its placement.",
+      "timestamp": "00:00:32"
+    },
+    {
+      "concept_name": "Rahu in the First House",
+      "domain": "Vedic Astrology",
+      "definition": "The influence of Rahu when positioned in the first house of a birth chart.",
+      "detailed_explanation": "Rahu in the first house makes the person unpredictable and may lead to selfishness and a tendency to cheat others.",
+      "fundamental_principles": [
+        "Rahu is a shadow planet and represents unpredictability."
+      ],
+      "rules_and_conditions": [
+        "If Lagna or ascendant is 1, 2, 4, or 5, Rahu acts beneficially.",
+        "If Rahu is afflicted, it acts negatively."
+      ],
+      "astrological_significance": "Rahu can lead to health problems and poor decision-making if poorly placed.",
+      "practical_applications": [
+        "Assessing the potential for unpredictability in personality."
+      ],
+      "related_concepts": [
+        "Lagna (Ascendant)",
+        "Decision Making"
+      ],
+      "exceptions_and_limitations": "Rahu's effects can vary significantly based on its associations with benefic planets.",
+      "instructor_examples": [
+        "Presence of Rahu in the first house can lead to health issues and unstable married life."
+      ],
+      "important_observations": "Rahu's influence is crucial in determining the individual's social behavior.",
+      "common_mistakes": "Ignoring the context of Rahu's placement when interpreting its effects.",
+      "timestamp": "00:03:14"
+    },
+    {
+      "concept_name": "Ketu in the First House",
+      "domain": "Vedic Astrology",
+      "definition": "The influence of Ketu when positioned in the first house of a birth chart.",
+      "detailed_explanation": "Ketu in the first house gives a mysterious personality and may lead to an unstable mind and disregard for social values.",
+      "fundamental_principles": [
+        "Ketu represents spirituality and detachment."
+      ],
+      "rules_and_conditions": [
+        "If Lagna or ascendant is 5, 8, 9, or 12, Ketu acts beneficially."
+      ],
+      "astrological_significance": "Ketu can lead to wealth and intellectual capabilities if well placed.",
+      "practical_applications": [
+        "Understanding the potential for spiritual growth and detachment."
+      ],
+      "related_concepts": [
+        "Lagna (Ascendant)",
+        "Spirituality"
+      ],
+      "exceptions_and_limitations": "An afflicted Ketu may not yield positive results.",
+      "instructor_examples": [
+        "Presence of Ketu in the first house can lead to a pleasing personality and success."
+      ],
+      "important_observations": "Ketu's influence can significantly affect one's life path and decisions.",
+      "common_mistakes": "Overlooking Ketu's potential benefits based on its negative traits.",
+      "timestamp": "00:04:48"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "The first house of a birth chart.",
+      "first_factors_examined": [
+        "Position of Saturn",
+        "Position of Rahu",
+        "Position of Ketu"
+      ],
+      "relationships_considered": [
+        "Lagna (Ascendant) positions",
+        "Planetary associations"
+      ],
+      "factor_combination_logic": "Assessing how the placement of planets in the first house interacts with the Lagna.",
+      "conclusion_derivation": "Determining personality traits and potential life outcomes based on planetary placements.",
+      "interpretation_modifiers": [
+        "Beneficial or afflicted status of planets."
+      ],
+      "exceptions_to_check": [
+        "Specific Lagna positions that alter the effects of planets."
+      ],
+      "timestamp": "00:00:10"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Saturn's Influence",
+      "domain": "Vedic Astrology",
+      "description": "Saturn's influence varies based on its placement in relation to the Lagna.",
+      "conditions": [
+        "Lagna is 10, 11, 2, or 7 for beneficial results.",
+        "Lagna is 4 or 5 for negative results."
+      ],
+      "interpretation": "Saturn can bring discipline and success or laziness and greed depending on its placement.",
+      "exceptions": [
+        "Poor placement leading to negative traits."
+      ],
+      "dependencies": [
+        "Lagna position"
+      ],
+      "timestamp": "00:02:19"
+    },
+    {
+      "rule_name": "Rahu's Influence",
+      "domain": "Vedic Astrology",
+      "description": "Rahu's effects depend on its placement and associations.",
+      "conditions": [
+        "Lagna is 1, 2, 4, or 5 for beneficial results."
+      ],
+      "interpretation": "Rahu can lead to unpredictability and health issues if afflicted.",
+      "exceptions": [
+        "Beneficial associations can mitigate negative effects."
+      ],
+      "dependencies": [
+        "Lagna position"
+      ],
+      "timestamp": "00:04:15"
+    },
+    {
+      "rule_name": "Ketu's Influence",
+      "domain": "Vedic Astrology",
+      "description": "Ketu's effects are influenced by its placement in relation to the Lagna.",
+      "conditions": [
+        "Lagna is 5, 8, 9, or 12 for beneficial results."
+      ],
+      "interpretation": "Ketu can enhance wealth and intellect if well placed.",
+      "exceptions": [
+        "Afflicted Ketu may not yield positive results."
+      ],
+      "dependencies": [
+        "Lagna position"
+      ],
+      "timestamp": "00:05:31"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Saturn's Influence on Personality",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Saturn in the first house with Lagna as 10.",
+      "analytical_steps": [
+        "Identify Lagna position.",
+        "Assess Saturn's placement."
+      ],
+      "rules_applied": [
+        "Saturn acts beneficially."
+      ],
+      "conclusion": "The individual is likely to have a serious and disciplined personality.",
+      "timestamp": "00:02:40"
+    },
+    {
+      "example_title": "Rahu's Unpredictability",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Rahu in the first house with Lagna as 3.",
+      "analytical_steps": [
+        "Identify Lagna position.",
+        "Assess Rahu's placement."
+      ],
+      "rules_applied": [
+        "Rahu acts negatively."
+      ],
+      "conclusion": "The individual may exhibit unpredictable behavior and health issues.",
+      "timestamp": "00:04:06"
+    },
+    {
+      "example_title": "Ketu's Positive Influence",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Ketu in the first house with Lagna as 5.",
+      "analytical_steps": [
+        "Identify Lagna position.",
+        "Assess Ketu's placement."
+      ],
+      "rules_applied": [
+        "Ketu acts beneficially."
+      ],
+      "conclusion": "The individual may be wealthy and intellectually inclined.",
+      "timestamp": "00:05:31"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Represents discipline, hard work, and seriousness.",
+        "timestamp": "00:00:37"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "A shadow planet associated with unpredictability and selfishness.",
+        "timestamp": "00:03:14"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "A shadow planet associated with spirituality and detachment.",
+        "timestamp": "00:04:48"
+      },
+      {
+        "name": "First House",
+        "category": "House",
+        "description": "The most important house in Vedic Astrology, representing personality.",
+        "timestamp": "00:00:14"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Saturn",
+        "relationship_type": "modifies",
+        "target_name": "First House",
+        "conditions": [
+          "Depends on Lagna position."
+        ],
+        "timestamp": "00:02:19"
+      },
+      {
+        "source_name": "Rahu",
+        "relationship_type": "modifies",
+        "target_name": "First House",
+        "conditions": [
+          "Depends on Lagna position."
+        ],
+        "timestamp": "00:04:15"
+      },
+      {
+        "source_name": "Ketu",
+        "relationship_type": "modifies",
+        "target_name": "First House",
+        "conditions": [
+          "Depends on Lagna position."
+        ],
+        "timestamp": "00:05:31"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

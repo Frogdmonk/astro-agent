@@ -1,0 +1,173 @@
+{
+  "video_metadata": {
+    "sequence_number": 54,
+    "video_id": "sTsnim1nGqg",
+    "title": "Vedic Astrology Classes - 53 Fifth House",
+    "url": "https://www.youtube.com/watch?v=sTsnim1nGqg",
+    "duration_seconds": 330,
+    "duration_formatted": "00:05:30",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 11000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 66,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Fifth House in Vedic Astrology",
+  "subtopics": [
+    "Higher Education",
+    "Children",
+    "Creativity",
+    "Artistic Talent",
+    "Speculative Business"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrological Houses",
+    "Planetary Influences"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Fifth House",
+      "domain": "Astrological Houses",
+      "definition": "The fifth house of a birth chart is mainly consulted for higher education, children, creativity, artistic talent, and speculative business.",
+      "detailed_explanation": "The fifth house is influenced by male planets, which may indicate the expectation of a male child, while female planets may lead to the birth of a female child.",
+      "fundamental_principles": [
+        "Influence of male and female planets on the fifth house."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The fifth house is associated with creativity, education, and children.",
+      "practical_applications": [
+        "Analyzing the fifth house can provide insights into a person's educational pursuits and relationship with children."
+      ],
+      "related_concepts": [
+        "Children",
+        "Creativity",
+        "Education"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:17"
+    },
+    {
+      "concept_name": "Sun in Fifth House",
+      "domain": "Astrological Houses",
+      "definition": "When the Sun is in the fifth house, it symbolizes intelligence, strong moral character, and a love for creativity and knowledge.",
+      "detailed_explanation": "Individuals with the Sun in the fifth house are authoritative, enjoy discussing politics and philosophy, and take pride in their children's achievements.",
+      "fundamental_principles": [
+        "Sun symbolizes father, soul, ego, and authority."
+      ],
+      "rules_and_conditions": [
+        "Sun in the fifth house may cause delays in childbirth and, if afflicted, may lead to chances of abortion."
+      ],
+      "astrological_significance": "The Sun's placement in the fifth house indicates a strong connection to creativity and education.",
+      "practical_applications": [
+        "Understanding the Sun's influence can help in assessing a person's character and their relationship with children."
+      ],
+      "related_concepts": [
+        "Father",
+        "Authority",
+        "Creativity"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:55"
+    },
+    {
+      "concept_name": "Moon in Fifth House",
+      "domain": "Astrological Houses",
+      "definition": "The Moon in the fifth house represents emotional attachment to children and a desire to fulfill ambitions through them.",
+      "detailed_explanation": "Individuals with the Moon in the fifth house are wise and emotionally connected to their children, and they may experience challenges in their workplace due to the Moon's aspects.",
+      "fundamental_principles": [
+        "Moon represents mother, emotions, and imagination."
+      ],
+      "rules_and_conditions": [
+        "Moon in the fifth house aspects the eleventh house, indicating gains through the spouse."
+      ],
+      "astrological_significance": "The Moon's placement indicates a nurturing relationship with children and potential workplace challenges.",
+      "practical_applications": [
+        "Analyzing the Moon's influence can provide insights into emotional stability and workplace dynamics."
+      ],
+      "related_concepts": [
+        "Mother",
+        "Emotions",
+        "Workplace"
+      ],
+      "exceptions_and_limitations": [
+        "If the Moon is afflicted, it may lead to mental disturbances and workplace politics."
+      ],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:31"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Fifth house of a birth chart.",
+      "first_factors_examined": [
+        "Influence of planets in the fifth house."
+      ],
+      "relationships_considered": [
+        "Connections between the fifth house and children, creativity, and education."
+      ],
+      "factor_combination_logic": "Analyzing the influence of male and female planets on the fifth house.",
+      "conclusion_derivation": "Understanding the implications of planetary placements in the fifth house.",
+      "interpretation_modifiers": [
+        "Afflictions to the Sun or Moon may alter the expected outcomes."
+      ],
+      "exceptions_to_check": [
+        "Afflictions to the Moon or Sun."
+      ],
+      "timestamp": "00:00:17"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Fifth House",
+        "category": "House",
+        "description": "The house associated with higher education, children, and creativity.",
+        "timestamp": "00:00:17"
+      },
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Represents father, soul, ego, and authority.",
+        "timestamp": "00:00:55"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Represents mother, emotions, and imagination.",
+        "timestamp": "00:02:31"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Fifth House",
+        "relationship_type": "modifies",
+        "target_name": "Sun",
+        "conditions": [],
+        "timestamp": "00:00:55"
+      },
+      {
+        "source_name": "Fifth House",
+        "relationship_type": "modifies",
+        "target_name": "Moon",
+        "conditions": [],
+        "timestamp": "00:02:31"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

@@ -1,0 +1,133 @@
+{
+  "video_metadata": {
+    "sequence_number": 12,
+    "video_id": "uggSf0K4LVc",
+    "title": "Vedic Astrology Classes  - 12",
+    "url": "https://www.youtube.com/watch?v=uggSf0K4LVc",
+    "duration_seconds": 336,
+    "duration_formatted": "00:05:36",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 65000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 97,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Planets as Significators (Karak Grihas)",
+  "subtopics": [
+    "Rahu",
+    "Ketu"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Medical Astrology",
+    "Spirituality",
+    "Mysteries"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Rahu",
+      "domain": "Planets as Significators",
+      "definition": "Rahu is a non-existent shadow planet associated with unpredictable outcomes.",
+      "detailed_explanation": "Rahu is linked to abnormal mental behavior, intelligence, and tendencies towards deceit. It signifies negative aspects such as cheating, abuse, theft, and various diseases.",
+      "fundamental_principles": [
+        "Rahu is considered the most malefic planet.",
+        "Rahu's effects depend on its positioning in the horoscope."
+      ],
+      "rules_and_conditions": [
+        "A badly placed Rahu can lead to serious health issues."
+      ],
+      "astrological_significance": "Rahu represents old sick persons and epidemics like malaria and cholera.",
+      "practical_applications": [
+        "Understanding the influence of Rahu can help in predicting health issues and behavioral tendencies."
+      ],
+      "related_concepts": [
+        "Ketu"
+      ],
+      "exceptions_and_limitations": "Rahu's influence is not always negative; it varies based on its placement.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:33"
+    },
+    {
+      "concept_name": "Ketu",
+      "domain": "Planets as Significators",
+      "definition": "Ketu is a non-existent shadow planet associated with mysteries and spiritual aspects.",
+      "detailed_explanation": "Ketu is linked to spies, scientists, and new inventions. It complicates medical diagnoses and represents spirituality and various professions.",
+      "fundamental_principles": [
+        "Ketu is always 180° away from Rahu.",
+        "Ketu is associated with negative tendencies such as harming others."
+      ],
+      "rules_and_conditions": [
+        "Ketu can signify epidemics and infections."
+      ],
+      "astrological_significance": "Ketu represents germs, wounds, and skin diseases.",
+      "practical_applications": [
+        "Ketu's influence can be analyzed for understanding psychological and health-related issues."
+      ],
+      "related_concepts": [
+        "Rahu"
+      ],
+      "exceptions_and_limitations": "Ketu's effects can also vary based on its placement in the horoscope.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:09"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significators of planets.",
+      "first_factors_examined": [
+        "Rahu",
+        "Ketu"
+      ],
+      "relationships_considered": [
+        "The relationship between Rahu and Ketu."
+      ],
+      "factor_combination_logic": "Analyzing the effects of each planet based on their characteristics.",
+      "conclusion_derivation": "The influence of planets varies based on their placement and aspects.",
+      "interpretation_modifiers": [
+        "Positioning in the horoscope."
+      ],
+      "exceptions_to_check": [
+        "Placement of Rahu and Ketu."
+      ],
+      "timestamp": "00:00:12"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "A non-existent shadow planet associated with unpredictability and malefic outcomes.",
+        "timestamp": "00:00:33"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "A non-existent shadow planet associated with mysteries and spiritual aspects.",
+        "timestamp": "00:02:09"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Rahu",
+        "relationship_type": "depends_on",
+        "target_name": "Ketu",
+        "conditions": [
+          "Rahu and Ketu are always 180° apart."
+        ],
+        "timestamp": "00:02:12"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

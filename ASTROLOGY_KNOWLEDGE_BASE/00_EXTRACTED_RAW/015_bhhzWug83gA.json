@@ -1,0 +1,259 @@
+{
+  "video_metadata": {
+    "sequence_number": 15,
+    "video_id": "bhhzWug83gA",
+    "title": "Vedic Astrology Classes - 15",
+    "url": "https://www.youtube.com/watch?v=bhhzWug83gA",
+    "duration_seconds": 306,
+    "duration_formatted": "00:05:06",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 64000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 76,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Characteristics of the 12 Signs in Vedic Astrology",
+  "subtopics": [
+    "Elements associated with signs",
+    "Varnas represented by signs"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of the 12 signs (rashis)",
+    "Basic knowledge of elements in astrology"
+  ],
+  "domains_covered": [
+    "Astrological Sign Characteristics",
+    "Elemental Associations",
+    "Vedic Social Structure"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Fire Element Signs",
+      "domain": "Astrological Sign Characteristics",
+      "definition": "Signs that represent the fire element.",
+      "detailed_explanation": "The signs Aries, Leo, and Sagittarius represent the fire element (Agni) and possess characteristics such as aggression, energy, and a hot temperament.",
+      "fundamental_principles": [
+        "Fire signs are dynamic and energetic.",
+        "They exhibit leadership qualities."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Fire signs are often seen as passionate and assertive.",
+      "practical_applications": [
+        "Understanding personality traits of individuals with strong fire sign placements."
+      ],
+      "related_concepts": [
+        "Aggression",
+        "Energy"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Aries, Leo, Sagittarius"
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:28"
+    },
+    {
+      "concept_name": "Earth Element Signs",
+      "domain": "Astrological Sign Characteristics",
+      "definition": "Signs that represent the earth element.",
+      "detailed_explanation": "The signs Taurus, Virgo, and Capricorn represent the earth element (Prvi) and exhibit endurance, simplicity, and a helping nature.",
+      "fundamental_principles": [
+        "Earth signs are practical and grounded.",
+        "They value stability and security."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Earth signs are often seen as reliable and hardworking.",
+      "practical_applications": [
+        "Understanding personality traits of individuals with strong earth sign placements."
+      ],
+      "related_concepts": [
+        "Endurance",
+        "Simplicity"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Taurus, Virgo, Capricorn"
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:10"
+    },
+    {
+      "concept_name": "Air Element Signs",
+      "domain": "Astrological Sign Characteristics",
+      "definition": "Signs that represent the air element.",
+      "detailed_explanation": "The signs Gemini, Libra, and Aquarius represent the air element (Vu) and exhibit a flickering nature, often changing their stance frequently.",
+      "fundamental_principles": [
+        "Air signs are intellectual and communicative.",
+        "They may struggle with commitment."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Air signs are often seen as social and adaptable.",
+      "practical_applications": [
+        "Understanding personality traits of individuals with strong air sign placements."
+      ],
+      "related_concepts": [
+        "Flickering nature",
+        "Changeability"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Gemini, Libra, Aquarius"
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:30"
+    },
+    {
+      "concept_name": "Water Element Signs",
+      "domain": "Astrological Sign Characteristics",
+      "definition": "Signs that represent the water element.",
+      "detailed_explanation": "The signs Cancer, Scorpio, and Pisces represent the water element (Jel) and may appear calm on the surface but often have underlying tension.",
+      "fundamental_principles": [
+        "Water signs are emotional and intuitive.",
+        "They can be sensitive and nurturing."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Water signs are often seen as empathetic and deep.",
+      "practical_applications": [
+        "Understanding personality traits of individuals with strong water sign placements."
+      ],
+      "related_concepts": [
+        "Calmness",
+        "Emotional depth"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Cancer, Scorpio, Pisces"
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:53"
+    },
+    {
+      "concept_name": "Varnas Represented by Signs",
+      "domain": "Vedic Social Structure",
+      "definition": "The classification of signs according to the four varnas.",
+      "detailed_explanation": "The 12 rashis represent the four varnas: Brahman, Kshatriya, Vaishya, and Sudra, with specific signs associated with each varna.",
+      "fundamental_principles": [
+        "Each varna has distinct characteristics and roles in society."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Understanding the varna association helps in analyzing personality traits and societal roles.",
+      "practical_applications": [
+        "Analyzing horoscopes to determine personality and societal roles."
+      ],
+      "related_concepts": [
+        "Brahman",
+        "Kshatriya",
+        "Vaishya",
+        "Sudra"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [
+        "Cancer, Scorpio, Pisces as Brahmans; Aries, Leo, Sagittarius as Kshatriyas; Taurus, Virgo, Capricorn as Vaishyas; Gemini, Libra, Aquarius as Sudras."
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:03:30"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Characteristics of the 12 signs (rashis)",
+      "first_factors_examined": [
+        "Elements associated with each sign",
+        "Varnas represented by each sign"
+      ],
+      "relationships_considered": [
+        "How elements influence sign characteristics",
+        "How varnas relate to sign traits"
+      ],
+      "factor_combination_logic": "Combining elemental characteristics with varna traits to analyze personality.",
+      "conclusion_derivation": "Understanding the elemental and varna associations provides insights into personality traits.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:05:04"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Aries",
+        "category": "ZodiacSign",
+        "description": "First sign of the zodiac representing fire element and Kshatriya varna.",
+        "timestamp": "00:01:52"
+      },
+      {
+        "name": "Taurus",
+        "category": "ZodiacSign",
+        "description": "Second sign of the zodiac representing earth element and Vaishya varna.",
+        "timestamp": "00:02:06"
+      },
+      {
+        "name": "Gemini",
+        "category": "ZodiacSign",
+        "description": "Third sign of the zodiac representing air element and Sudra varna.",
+        "timestamp": "00:02:24"
+      },
+      {
+        "name": "Cancer",
+        "category": "ZodiacSign",
+        "description": "Fourth sign of the zodiac representing water element and Brahman varna.",
+        "timestamp": "00:02:46"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [
+    {
+      "term": "Rashi",
+      "original_script_or_sanskrit": "राशि",
+      "definition": "Astrological sign in Vedic astrology.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:20"
+    },
+    {
+      "term": "Agni",
+      "original_script_or_sanskrit": "अग्नि",
+      "definition": "Fire element in Vedic astrology.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:50"
+    },
+    {
+      "term": "Prvi",
+      "original_script_or_sanskrit": "पृथ्वी",
+      "definition": "Earth element in Vedic astrology.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:55"
+    },
+    {
+      "term": "Vu",
+      "original_script_or_sanskrit": "वायु",
+      "definition": "Air element in Vedic astrology.",
+      "abbreviation": "N/A",
+      "timestamp": "00:01:00"
+    },
+    {
+      "term": "Jel",
+      "original_script_or_sanskrit": "जल",
+      "definition": "Water element in Vedic astrology.",
+      "abbreviation": "N/A",
+      "timestamp": "00:01:05"
+    },
+    {
+      "term": "Varnas",
+      "original_script_or_sanskrit": "वर्ण",
+      "definition": "Social classes in ancient Indian society.",
+      "abbreviation": "N/A",
+      "timestamp": "00:03:07"
+    }
+  ],
+  "potential_conflicts_or_exceptions": []
+}

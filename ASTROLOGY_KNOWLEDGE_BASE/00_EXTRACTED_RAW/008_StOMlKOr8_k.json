@@ -1,0 +1,233 @@
+{
+  "video_metadata": {
+    "sequence_number": 8,
+    "video_id": "StOMlKOr8_k",
+    "title": "Vedic Astrology Classes - 8",
+    "url": "https://www.youtube.com/watch?v=StOMlKOr8_k",
+    "duration_seconds": 364,
+    "duration_formatted": "00:06:04",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 113000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 106,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Natural Behavior of Planets in Vedic Astrology",
+  "subtopics": [
+    "Krishna Pak and Shukl Pak",
+    "Rahu and Ketu",
+    "Natural Benefic and Malefic Planets"
+  ],
+  "prerequisite_concepts": [
+    "Characteristics of planets",
+    "Ranks, directions, genders, elements, colors, metals, stones, vegetation, human relationships"
+  ],
+  "domains_covered": [
+    "Planetary Behavior",
+    "Astrological Timing"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Krishna Pak",
+      "domain": "Astrological Timing",
+      "definition": "The period of the waning moon from Full Moon to New Moon.",
+      "detailed_explanation": "Krishna Pak lasts for 15 days, starting from Full Moon (Pima) and ending on New Moon (Amavasya). It is characterized by the decreasing visibility of the moon.",
+      "fundamental_principles": [
+        "Moon phases influence astrological interpretations."
+      ],
+      "rules_and_conditions": [
+        "Begins on Full Moon day and culminates on New Moon day."
+      ],
+      "astrological_significance": "This period is associated with introspection and completion.",
+      "practical_applications": [
+        "Used for rituals and activities that require closure."
+      ],
+      "related_concepts": [
+        "Shukl Pak"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:19"
+    },
+    {
+      "concept_name": "Shukl Pak",
+      "domain": "Astrological Timing",
+      "definition": "The period of the waxing moon from New Moon to Full Moon.",
+      "detailed_explanation": "Shukl Pak lasts for 15 days, starting from New Moon (Amavasya) and culminating on Full Moon (Pima). It is characterized by the increasing visibility of the moon.",
+      "fundamental_principles": [
+        "Moon phases influence astrological interpretations."
+      ],
+      "rules_and_conditions": [
+        "Begins on New Moon day and culminates on Full Moon day."
+      ],
+      "astrological_significance": "This period is associated with growth and new beginnings.",
+      "practical_applications": [
+        "Used for initiating new projects and activities."
+      ],
+      "related_concepts": [
+        "Krishna Pak"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:41"
+    },
+    {
+      "concept_name": "Rahu and Ketu",
+      "domain": "Planetary Behavior",
+      "definition": "The North and South lunar nodes, representing points of intersection of the Sun and Moon's paths.",
+      "detailed_explanation": "In Vedic astrology, Rahu and Ketu are considered non-existent planets that are always positioned 180° apart from each other. Rahu represents the head of the snake, while Ketu represents the tail.",
+      "fundamental_principles": [
+        "Rahu and Ketu influence karmic lessons and spiritual growth."
+      ],
+      "rules_and_conditions": [
+        "Rahu and Ketu are always positioned at 180° from each other."
+      ],
+      "astrological_significance": "They signify important life lessons and transformations.",
+      "practical_applications": [
+        "Used in predictive astrology to understand karmic influences."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Ketu always exists in the 7th house from the position of Rahu."
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:24"
+    },
+    {
+      "concept_name": "Natural Benefic and Malefic Planets",
+      "domain": "Planetary Behavior",
+      "definition": "Classification of planets based on their inherent tendencies to do good (benefic) or harm (malefic).",
+      "detailed_explanation": "Natural benefic planets (Shubha Grahas) tend to do good, while natural malefic planets (Papa Grahas) tend to do harm. However, their behavior can change based on their position in a horoscope.",
+      "fundamental_principles": [
+        "Planetary behavior can be influenced by their associations."
+      ],
+      "rules_and_conditions": [
+        "A natural benefic can act malefic if positioned with a malefic planet."
+      ],
+      "astrological_significance": "Understanding this helps in interpreting the overall impact of planets in a chart.",
+      "practical_applications": [
+        "Used to analyze the effects of planetary combinations in a birth chart."
+      ],
+      "related_concepts": [
+        "Dual behavior of planets"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Mercury behaves as a benefic when alone but can act malefic when with a malefic planet."
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:03:37"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction of important facts about planetary behavior.",
+      "first_factors_examined": [
+        "Moon phases",
+        "Rahu and Ketu"
+      ],
+      "relationships_considered": [
+        "Positioning of planets",
+        "Influence of associations"
+      ],
+      "factor_combination_logic": "Behavior of planets can change based on their position and associations.",
+      "conclusion_derivation": "Understanding the natural tendencies and behaviors of planets helps in astrological analysis.",
+      "interpretation_modifiers": [
+        "Positioning with other planets"
+      ],
+      "exceptions_to_check": "None specified.",
+      "timestamp": "00:00:39"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Positioning of Rahu and Ketu",
+      "domain": "Planetary Behavior",
+      "description": "Rahu and Ketu are always positioned 180° apart in a horoscope.",
+      "conditions": [
+        "Rahu and Ketu cannot exist together."
+      ],
+      "interpretation": "Their positions influence the interpretation of the chart.",
+      "exceptions": [
+        "None specified."
+      ],
+      "dependencies": [
+        "Understanding of lunar nodes"
+      ],
+      "timestamp": "00:02:45"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Krishna Pak",
+        "category": "Concept",
+        "description": "The period of the waning moon from Full Moon to New Moon.",
+        "timestamp": "00:01:21"
+      },
+      {
+        "name": "Shukl Pak",
+        "category": "Concept",
+        "description": "The period of the waxing moon from New Moon to Full Moon.",
+        "timestamp": "00:01:53"
+      },
+      {
+        "name": "Rahu",
+        "category": "Planet",
+        "description": "The North lunar node, representing the head of the snake.",
+        "timestamp": "00:02:51"
+      },
+      {
+        "name": "Ketu",
+        "category": "Planet",
+        "description": "The South lunar node, representing the tail of the snake.",
+        "timestamp": "00:02:51"
+      },
+      {
+        "name": "Natural Benefic Planets",
+        "category": "Concept",
+        "description": "Planets that have a natural tendency to do good.",
+        "timestamp": "00:03:44"
+      },
+      {
+        "name": "Natural Malefic Planets",
+        "category": "Concept",
+        "description": "Planets that have a natural tendency to do harm.",
+        "timestamp": "00:03:53"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Rahu",
+        "relationship_type": "depends_on",
+        "target_name": "Ketu",
+        "conditions": [
+          "Always positioned 180° apart."
+        ],
+        "timestamp": "00:02:45"
+      },
+      {
+        "source_name": "Ketu",
+        "relationship_type": "depends_on",
+        "target_name": "Rahu",
+        "conditions": [
+          "Always positioned 180° apart."
+        ],
+        "timestamp": "00:02:45"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

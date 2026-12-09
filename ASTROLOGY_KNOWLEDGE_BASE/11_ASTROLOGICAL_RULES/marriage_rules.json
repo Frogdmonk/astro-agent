@@ -1,0 +1,28 @@
+[
+  {
+    "rule_id": "MARRIA-002",
+    "rule_name": "Saturn's Influence on Marriage",
+    "domain": "Marriage",
+    "description": "Saturn in the 7th house influences the nature of marriage and partnerships.",
+    "conditions": [
+      "Saturn is strong in the 7th house.",
+      "Saturn is afflicted or debilitated."
+    ],
+    "interpretation": "A strong Saturn leads to a responsible and mature partnership, while an afflicted Saturn can lead to trust issues and potential separation.",
+    "exceptions": [
+      "Afflicted Saturn may lead to divorce or separation."
+    ],
+    "dependencies": [
+      "The overall strength of Saturn in the chart."
+    ],
+    "source": {
+      "sequence_number": 71,
+      "video_id": "B8lRjIghcuM",
+      "video_title": "Vedic Astrology Classes - 70",
+      "video_url": "https://www.youtube.com/watch?v=B8lRjIghcuM",
+      "timestamp": "00:00:09"
+    },
+    "confidence": "source_verified",
+    "review_status": "pending"
+  }
+]

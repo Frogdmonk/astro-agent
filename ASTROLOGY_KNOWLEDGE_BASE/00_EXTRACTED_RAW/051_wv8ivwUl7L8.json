@@ -1,0 +1,182 @@
+{
+  "video_metadata": {
+    "sequence_number": 51,
+    "video_id": "wv8ivwUl7L8",
+    "title": "Vedic Astrology Classes - 50 Fourth House",
+    "url": "https://www.youtube.com/watch?v=wv8ivwUl7L8",
+    "duration_seconds": 353,
+    "duration_formatted": "00:05:53",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 12000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 71,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Fourth House in Vedic Astrology",
+  "subtopics": [
+    "Significations of the Fourth House",
+    "Influence of Jupiter in the Fourth House",
+    "Influence of Venus in the Fourth House",
+    "Influence of Saturn in the Fourth House"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Fourth House (Chaturth Bhava)",
+      "domain": "Vedic Astrology",
+      "definition": "The Fourth House represents happiness, homeland, worldly comforts, conveyance, property, and land.",
+      "detailed_explanation": "The Fourth House is also referred to as 'Sukh Bhava' and is significant for understanding aspects related to the mother and family life.",
+      "fundamental_principles": [
+        "Represents happiness and comforts",
+        "Indicates relationship with mother",
+        "Associated with property and conveyance"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The Fourth House is crucial for assessing family dynamics, emotional well-being, and material comforts.",
+      "practical_applications": [
+        "Analyzing family life and maternal influence",
+        "Understanding personal comforts and property ownership"
+      ],
+      "related_concepts": [
+        "Jupiter in Fourth House",
+        "Venus in Fourth House",
+        "Saturn in Fourth House"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:21"
+    },
+    {
+      "concept_name": "Jupiter in Fourth House",
+      "domain": "Vedic Astrology",
+      "definition": "Jupiter signifies knowledge, wisdom, and prosperity when placed in the Fourth House.",
+      "detailed_explanation": "A person with Jupiter in the Fourth House is characterized as wise, disciplined, and likely to have a spacious home filled with comforts.",
+      "fundamental_principles": [
+        "Indicates a happy family life",
+        "Mother is wise and caring",
+        "Promotes a successful career in teaching, finance, or law"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Jupiter enhances the positive attributes of the Fourth House, leading to a nurturing home environment.",
+      "practical_applications": [
+        "Career guidance in education and law",
+        "Understanding family dynamics"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:58"
+    },
+    {
+      "concept_name": "Venus in Fourth House",
+      "domain": "Vedic Astrology",
+      "definition": "Venus represents love, beauty, and luxury when placed in the Fourth House.",
+      "detailed_explanation": "Individuals with Venus in the Fourth House are often attractive, creative, and enjoy a comfortable home life.",
+      "fundamental_principles": [
+        "Indicates a love for beauty and artistic skills",
+        "Promotes a happy family life",
+        "Career opportunities in arts and design"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Venus enhances the aesthetic and emotional aspects of the Fourth House, leading to a harmonious home environment.",
+      "practical_applications": [
+        "Career guidance in arts and interior design",
+        "Understanding personal relationships with family"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:39"
+    },
+    {
+      "concept_name": "Saturn in Fourth House",
+      "domain": "Vedic Astrology",
+      "definition": "Saturn signifies discipline, sincerity, and structure when placed in the Fourth House.",
+      "detailed_explanation": "A person with Saturn in the Fourth House is disciplined and values the role of their mother in shaping their life.",
+      "fundamental_principles": [
+        "Indicates a strong sense of responsibility",
+        "Mother plays a crucial role in instilling values",
+        "Potential for a successful career in various fields"
+      ],
+      "rules_and_conditions": [
+        "Debilitated Saturn can lead to laziness and poor relationships with mother"
+      ],
+      "astrological_significance": "Saturn brings a serious and structured approach to the Fourth House, impacting family dynamics and personal discipline.",
+      "practical_applications": [
+        "Career guidance in law, politics, and administration",
+        "Understanding personal challenges with family"
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": [
+        "Debilitated Saturn leads to negative outcomes"
+      ],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:04:10"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the Fourth House and its significations.",
+      "first_factors_examined": [
+        "Planets in the Fourth House"
+      ],
+      "relationships_considered": [
+        "Influence of each planet on family and home life"
+      ],
+      "factor_combination_logic": "Analyzing the characteristics of each planet and their impact on the Fourth House.",
+      "conclusion_derivation": "Conclusions drawn based on the attributes of the planets and their placements.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [
+        "Debilitated planets and their negative impacts"
+      ],
+      "timestamp": "00:00:21"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Fourth House",
+        "category": "House",
+        "description": "Represents happiness, homeland, worldly comforts, and maternal influence.",
+        "timestamp": "00:00:21"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Signifies knowledge, wisdom, and prosperity.",
+        "timestamp": "00:00:58"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Represents love, beauty, and luxury.",
+        "timestamp": "00:02:39"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Signifies discipline, sincerity, and structure.",
+        "timestamp": "00:04:10"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

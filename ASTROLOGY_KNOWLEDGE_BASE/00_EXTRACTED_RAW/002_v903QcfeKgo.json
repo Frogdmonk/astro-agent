@@ -1,0 +1,193 @@
+{
+  "video_metadata": {
+    "sequence_number": 2,
+    "video_id": "v903QcfeKgo",
+    "title": "Vedic Astrology Classes - 2",
+    "url": "https://www.youtube.com/watch?v=v903QcfeKgo",
+    "duration_seconds": 397,
+    "duration_formatted": "00:06:37",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 220000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 116,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Introduction to Vedic Astrology",
+  "subtopics": [
+    "Horoscope Basics",
+    "Nine Planets",
+    "Twelve Zodiac Signs",
+    "Twenty-Seven Nakshatras"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrological Chart Analysis",
+    "Planetary Influence",
+    "Zodiac Sign Characteristics",
+    "Nakshatra Significance"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Horoscope",
+      "domain": "Astrological Chart Analysis",
+      "definition": "A horoscope is a picture or sketch that shows the position of stars, planets, and zodiac signs at the time of a child's birth.",
+      "detailed_explanation": "A horoscope is represented with the help of a square-shaped chart divided into 12 parts called houses. To read a horoscope, one must examine the 12 houses carefully.",
+      "fundamental_principles": [
+        "Position of celestial bodies at birth",
+        "Division of the chart into houses"
+      ],
+      "rules_and_conditions": [
+        "The placement of stars, planets, and zodiac signs in the 12 houses depends on the date, time, and place of birth."
+      ],
+      "astrological_significance": "The analysis of the horoscope provides insights into an individual's life and personality based on celestial positions.",
+      "practical_applications": [
+        "Personalized astrological readings",
+        "Life predictions based on planetary positions"
+      ],
+      "related_concepts": [
+        "Houses",
+        "Planets",
+        "Zodiac Signs"
+      ],
+      "exceptions_and_limitations": "The accuracy of the horoscope reading depends on the precision of the birth details provided.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:25"
+    },
+    {
+      "concept_name": "Nine Planets",
+      "domain": "Planetary Influence",
+      "definition": "The nine planets in Vedic astrology are Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, and Ketu.",
+      "detailed_explanation": "The first seven planets (Sun, Moon, Mars, Mercury, Jupiter, Venus, and Saturn) are physically present in the sky, while Rahu and Ketu are considered non-existent but influential in a horoscope.",
+      "fundamental_principles": [
+        "Physical presence of planets",
+        "Influence of non-existent planets"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Each planet has specific influences on an individual's life and personality traits.",
+      "practical_applications": [
+        "Understanding planetary influences in a birth chart",
+        "Predictive astrology based on planetary positions"
+      ],
+      "related_concepts": [
+        "Houses",
+        "Zodiac Signs"
+      ],
+      "exceptions_and_limitations": "Rahu and Ketu, while non-existent, play a major role in astrological analysis.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:01:24"
+    },
+    {
+      "concept_name": "Twelve Zodiac Signs",
+      "domain": "Zodiac Sign Characteristics",
+      "definition": "The twelve zodiac signs in Vedic astrology are Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius, and Pisces.",
+      "detailed_explanation": "Each zodiac sign has a specific order and number assigned to it, which is crucial for reading a horoscope.",
+      "fundamental_principles": [
+        "Order of zodiac signs",
+        "Number assignment to zodiac signs"
+      ],
+      "rules_and_conditions": [
+        "The numbers 1 to 12 represent the placement of different zodiac signs in a horoscope."
+      ],
+      "astrological_significance": "Zodiac signs influence personality traits and life events based on their placement in the houses.",
+      "practical_applications": [
+        "Identifying zodiac sign placements in a birth chart",
+        "Understanding personality traits associated with each sign"
+      ],
+      "related_concepts": [
+        "Houses",
+        "Planets"
+      ],
+      "exceptions_and_limitations": "The order and numbers assigned to zodiac signs must be remembered for accurate horoscope readings.",
+      "instructor_examples": [
+        "If number seven is found in a house, it means that house is occupied by Libra."
+      ],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:02:43"
+    },
+    {
+      "concept_name": "Twenty-Seven Nakshatras",
+      "domain": "Nakshatra Significance",
+      "definition": "The twenty-seven nakshatras (stars) in Vedic astrology are Ashwini, Bharani, Krittika, Rohini, Mrigashira, Ardra, Punarvasu, Pushya, Ashlesha, Magha, Purva Phalguni, Uttara Phalguni, Hasta, Chitra, Swati, Vishakha, Anuradha, Jyeshtha, Mula, Purva Ashadha, Uttara Ashadha, Shravana, Dhanishta, Shatabhisha, Purva Bhadrapada, Uttara Bhadrapada, and Revati.",
+      "detailed_explanation": "The order of these stars is significant for deeper analysis of a horoscope.",
+      "fundamental_principles": [
+        "Order of nakshatras",
+        "Influence of nakshatras in astrology"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "Nakshatras provide additional layers of meaning in astrological readings.",
+      "practical_applications": [
+        "Detailed horoscope analysis",
+        "Understanding the influence of nakshatras on personality and events"
+      ],
+      "related_concepts": [
+        "Zodiac Signs",
+        "Planets"
+      ],
+      "exceptions_and_limitations": "The stars should not be considered less significant; they play a crucial role in astrological analysis.",
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:05:57"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction to the basic components of Vedic astrology.",
+      "first_factors_examined": [
+        "Nine planets",
+        "Twelve zodiac signs",
+        "Twenty-seven nakshatras"
+      ],
+      "relationships_considered": [
+        "The relationship between planets and zodiac signs",
+        "The influence of nakshatras on horoscopes"
+      ],
+      "factor_combination_logic": "Understanding how the placement of planets and signs in houses affects astrological readings.",
+      "conclusion_derivation": "Conclusions are drawn based on the analysis of the positions and relationships of celestial bodies.",
+      "interpretation_modifiers": [],
+      "exceptions_to_check": [],
+      "timestamp": "00:00:14"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Horoscope",
+        "category": "Concept",
+        "description": "A chart representing the positions of celestial bodies at the time of birth.",
+        "timestamp": "00:00:25"
+      },
+      {
+        "name": "Nine Planets",
+        "category": "Concept",
+        "description": "The nine celestial bodies influencing astrology: Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, Ketu.",
+        "timestamp": "00:01:24"
+      },
+      {
+        "name": "Twelve Zodiac Signs",
+        "category": "Concept",
+        "description": "The twelve signs that represent different personality traits and life events.",
+        "timestamp": "00:02:43"
+      },
+      {
+        "name": "Twenty-Seven Nakshatras",
+        "category": "Concept",
+        "description": "The twenty-seven stars that provide deeper insights in astrology.",
+        "timestamp": "00:05:57"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

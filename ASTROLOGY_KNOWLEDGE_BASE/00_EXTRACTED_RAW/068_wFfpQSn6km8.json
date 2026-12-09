@@ -1,0 +1,175 @@
+{
+  "video_metadata": {
+    "sequence_number": 68,
+    "video_id": "wFfpQSn6km8",
+    "title": "Vedic Astrology Classes - 67",
+    "url": "https://www.youtube.com/watch?v=wFfpQSn6km8",
+    "duration_seconds": 325,
+    "duration_formatted": "00:05:25",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 7300,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 62,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Seventh House in Vedic Astrology",
+  "subtopics": [
+    "Mercury in the Seventh House",
+    "Marriage and Partnerships"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of the Birth Chart",
+    "Role of Houses in Vedic Astrology"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Relationship Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Mercury in the Seventh House",
+      "domain": "Vedic Astrology",
+      "definition": "The placement of Mercury in the seventh house of a birth chart.",
+      "detailed_explanation": "Mercury in the seventh house signifies intelligence, communication skills, and a business-minded approach in relationships and partnerships.",
+      "fundamental_principles": [
+        "Seventh house represents partnerships, including marriage and business.",
+        "Mercury signifies intelligence, communication, and commerce."
+      ],
+      "rules_and_conditions": [
+        "If Mercury is well-placed, it indicates a peaceful married life.",
+        "If Mercury is afflicted, it can lead to negative outcomes in relationships."
+      ],
+      "astrological_significance": "Indicates the nature of relationships and partnerships, both personal and professional.",
+      "practical_applications": [
+        "Analyzing marriage compatibility.",
+        "Evaluating business partnership potential."
+      ],
+      "related_concepts": [
+        "Seventh House",
+        "Mercury",
+        "Marriage",
+        "Business Partnerships"
+      ],
+      "exceptions_and_limitations": "Afflicted Mercury can lead to poor relationship outcomes.",
+      "instructor_examples": [
+        "A person with Mercury in the seventh house is practical and logical, focusing on work over romance."
+      ],
+      "important_observations": "Presence of Mercury in the seventh house can lead to a strong focus on communication with a partner.",
+      "common_mistakes": "Assuming all placements of Mercury in the seventh house are positive without considering afflictions.",
+      "timestamp": "00:01:20"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the role of the seventh house in relationships.",
+      "first_factors_examined": [
+        "Presence of Mercury",
+        "Condition of Mercury"
+      ],
+      "relationships_considered": [
+        "Mercury's influence on the seventh house"
+      ],
+      "factor_combination_logic": "Combining the characteristics of Mercury with the nature of the seventh house.",
+      "conclusion_derivation": "Determining the quality of relationships based on Mercury's placement and condition.",
+      "interpretation_modifiers": [
+        "Afflictions to Mercury"
+      ],
+      "exceptions_to_check": [
+        "Afflicted Mercury"
+      ],
+      "timestamp": "00:01:20"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Mercury's Influence on Relationships",
+      "domain": "Vedic Astrology",
+      "description": "The condition of Mercury in the seventh house affects the nature of relationships.",
+      "conditions": [
+        "Mercury is well-placed",
+        "Mercury is afflicted"
+      ],
+      "interpretation": "Well-placed Mercury indicates positive relationship dynamics; afflicted Mercury indicates challenges.",
+      "exceptions": [
+        "Afflicted Mercury leads to negative outcomes."
+      ],
+      "dependencies": [
+        "The overall condition of Mercury"
+      ],
+      "timestamp": "00:04:01"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Mercury in Seventh House Analysis",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Mercury in the seventh house of a birth chart.",
+      "analytical_steps": [
+        "Identify the placement of Mercury.",
+        "Evaluate the condition of Mercury (afflicted or well-placed).",
+        "Analyze the implications for marriage and partnerships."
+      ],
+      "rules_applied": [
+        "Mercury's Influence on Relationships"
+      ],
+      "conclusion": "A well-placed Mercury in the seventh house indicates a harmonious relationship, while an afflicted Mercury suggests potential issues.",
+      "timestamp": "00:04:01"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Represents intelligence, communication, and business acumen.",
+        "timestamp": "00:01:20"
+      },
+      {
+        "name": "Seventh House",
+        "category": "House",
+        "description": "Represents partnerships, including marriage and business.",
+        "timestamp": "00:01:20"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Mercury",
+        "relationship_type": "modifies",
+        "target_name": "Seventh House",
+        "conditions": [
+          "Mercury is well-placed",
+          "Mercury is afflicted"
+        ],
+        "timestamp": "00:01:20"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Seventh House",
+      "original_script_or_sanskrit": "सप्तम भाव (Saptama Bhava)",
+      "definition": "The house representing partnerships and marriage.",
+      "abbreviation": "7H",
+      "timestamp": "00:01:20"
+    },
+    {
+      "term": "Mercury",
+      "original_script_or_sanskrit": "बुध (Budha)",
+      "definition": "The planet representing intelligence and communication.",
+      "abbreviation": "Me",
+      "timestamp": "00:01:20"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Afflicted Mercury",
+      "statement": "Afflicted Mercury can lead to poor relationship outcomes.",
+      "condition_or_context": "When analyzing the seventh house.",
+      "timestamp": "00:04:01"
+    }
+  ]
+}

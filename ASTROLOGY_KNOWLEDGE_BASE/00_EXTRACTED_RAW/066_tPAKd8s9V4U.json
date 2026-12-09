@@ -1,0 +1,147 @@
+{
+  "video_metadata": {
+    "sequence_number": 66,
+    "video_id": "tPAKd8s9V4U",
+    "title": "Vedic Astrology Classes - 65 Seventh House",
+    "url": "https://www.youtube.com/watch?v=tPAKd8s9V4U",
+    "duration_seconds": 265,
+    "duration_formatted": "00:04:25",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 8400,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 53,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Seventh House in Vedic Astrology",
+  "subtopics": [
+    "Marriage",
+    "Partnerships",
+    "Moon's Influence"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Marriage",
+    "Business Partnerships",
+    "Emotional Well-being"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Seventh House",
+      "domain": "Vedic Astrology",
+      "definition": "The seventh house is primarily associated with marriage, partnerships, and legal agreements.",
+      "detailed_explanation": "The seventh house in a birth chart is consulted for insights into marriage, married life, love, sexual relations, business partnerships, and legal contracts. It represents the individual's partner or spouse.",
+      "fundamental_principles": [
+        "Marriage is a legal agreement.",
+        "Business partnerships are based on legal contracts."
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The placement of the Moon in the seventh house significantly influences the nature of relationships and partnerships.",
+      "practical_applications": [
+        "Assessing marital compatibility.",
+        "Evaluating business partnership potential."
+      ],
+      "related_concepts": [
+        "Moon",
+        "Partnerships",
+        "Legal Agreements"
+      ],
+      "exceptions_and_limitations": "If the Moon is not well-placed, the expected positive outcomes related to the seventh house may not manifest.",
+      "instructor_examples": [
+        "A well-placed Moon indicates a beautiful and harmonious spouse.",
+        "A debilitated Moon may lead to restlessness and suspicion in relationships."
+      ],
+      "important_observations": "A strong Moon in the seventh house can lead to a happy married life and positive business partnerships.",
+      "common_mistakes": "Assuming that a weak Moon will not affect relationships.",
+      "timestamp": "00:00:25"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the seventh house.",
+      "first_factors_examined": [
+        "Placement of the Moon"
+      ],
+      "relationships_considered": [
+        "Moon's influence on marriage and partnerships"
+      ],
+      "factor_combination_logic": "Evaluating the strength of the Moon to determine relationship outcomes.",
+      "conclusion_derivation": "A well-placed Moon leads to positive relationship dynamics, while a debilitated Moon indicates challenges.",
+      "interpretation_modifiers": [
+        "Strength of the Moon's placement"
+      ],
+      "exceptions_to_check": [
+        "Afflictions to the Moon"
+      ],
+      "timestamp": "00:00:25"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Moon's Placement in Seventh House",
+      "domain": "Vedic Astrology",
+      "description": "The placement of the Moon in the seventh house affects marital and partnership dynamics.",
+      "conditions": [
+        "Moon is well-placed",
+        "Moon is debilitated or afflicted"
+      ],
+      "interpretation": "A well-placed Moon signifies harmony and beauty in relationships, while a debilitated Moon indicates restlessness and suspicion.",
+      "exceptions": [
+        "Afflicted Moon may lead to sudden ups and downs in family life."
+      ],
+      "dependencies": [
+        "Overall strength of the Moon"
+      ],
+      "timestamp": "00:03:01"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Impact of Moon's Placement on Marriage",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Moon's placement in the seventh house.",
+      "analytical_steps": [
+        "Evaluate the strength of the Moon.",
+        "Assess the implications for marriage and partnerships."
+      ],
+      "rules_applied": [
+        "Moon's Placement in Seventh House"
+      ],
+      "conclusion": "A strong Moon leads to a happy married life, while a weak Moon results in challenges.",
+      "timestamp": "00:02:45"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Seventh House",
+        "category": "House",
+        "description": "Represents marriage, partnerships, and legal agreements.",
+        "timestamp": "00:00:25"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Signifies mind, imagination, feelings, and happiness.",
+        "timestamp": "00:01:03"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Moon",
+        "relationship_type": "modifies",
+        "target_name": "Seventh House",
+        "conditions": [
+          "Well-placed Moon indicates positive outcomes.",
+          "Debilitated Moon indicates challenges."
+        ],
+        "timestamp": "00:02:53"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

@@ -1,0 +1,202 @@
+{
+  "video_metadata": {
+    "sequence_number": 23,
+    "video_id": "Z1ODswO3G_A",
+    "title": "Vedic Astrology Classes - 23",
+    "url": "https://www.youtube.com/watch?v=Z1ODswO3G_A",
+    "duration_seconds": 256,
+    "duration_formatted": "00:04:16",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 49000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 73,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "South Indian Birth Chart Preparation and Reading",
+  "subtopics": [
+    "South Indian Birth Chart Format",
+    "House Assignments in South Indian Charts"
+  ],
+  "prerequisite_concepts": [
+    "North Indian Birth Chart Format"
+  ],
+  "domains_covered": [
+    "Birth Chart Preparation",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "South Indian Birth Chart Format",
+      "domain": "Birth Chart Preparation",
+      "definition": "A square diagram divided into 12 divisions representing the 12 houses in a South Indian birth chart.",
+      "detailed_explanation": "In the South Indian format, the 12 houses are fixed and represent specific signs (rashis) that do not change for each birth chart. Each house covers a space of 30°.",
+      "fundamental_principles": [
+        "Fixed positions of signs",
+        "Clockwise house numbering"
+      ],
+      "rules_and_conditions": [
+        "The first house is determined by the ascendant (lagna)."
+      ],
+      "astrological_significance": "The arrangement of houses and signs is crucial for interpreting the birth chart.",
+      "practical_applications": [
+        "Used for astrological readings and predictions based on the birth chart."
+      ],
+      "related_concepts": [
+        "Ascendant (lagna)",
+        "Houses (bhavas)",
+        "Signs (rashis)"
+      ],
+      "exceptions_and_limitations": [
+        "The first house varies based on the individual's birth details."
+      ],
+      "instructor_examples": [
+        "If the ascendant is Leo (simha), it is placed in the fifth house."
+      ],
+      "important_observations": [
+        "Each sign occupies a fixed slot in the chart."
+      ],
+      "common_mistakes": [
+        "Confusing the order of houses or signs."
+      ],
+      "timestamp": "00:00:25"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction to South Indian birth chart format.",
+      "first_factors_examined": [
+        "Drawing the square diagram with 12 divisions."
+      ],
+      "relationships_considered": [
+        "The relationship between the ascendant and the first house."
+      ],
+      "factor_combination_logic": "Identifying the first house based on the ascendant and marking subsequent houses in a clockwise manner.",
+      "conclusion_derivation": "Understanding the fixed nature of house assignments in the South Indian format.",
+      "interpretation_modifiers": [
+        "Clockwise movement for house identification."
+      ],
+      "exceptions_to_check": [
+        "Variability of the first house based on individual birth details."
+      ],
+      "timestamp": "00:00:25"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "House Assignment in South Indian Birth Chart",
+      "domain": "Birth Chart Preparation",
+      "description": "The first house is determined by the position of the ascendant (lagna).",
+      "conditions": [
+        "Ascendant must be identified first."
+      ],
+      "interpretation": "The house containing the ascendant is marked as the first house, with subsequent houses numbered clockwise.",
+      "exceptions": [
+        "The first house varies for each individual."
+      ],
+      "dependencies": [
+        "Accurate identification of the ascendant."
+      ],
+      "timestamp": "00:01:19"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Identifying Houses with Leo Ascendant",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Ascendant is Leo (simha), which is sign number five.",
+      "analytical_steps": [
+        "Draw the South Indian birth chart format.",
+        "Locate sign number five for Leo.",
+        "Mark the first house based on the ascendant."
+      ],
+      "rules_applied": [
+        "House Assignment in South Indian Birth Chart"
+      ],
+      "conclusion": "The house containing Leo is identified as the first house, with subsequent houses marked accordingly.",
+      "timestamp": "00:01:53"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "South Indian Birth Chart",
+        "category": "Concept",
+        "description": "A fixed format for preparing and reading birth charts in Vedic astrology.",
+        "timestamp": "00:00:25"
+      },
+      {
+        "name": "Ascendant (Lagna)",
+        "category": "Concept",
+        "description": "The zodiac sign rising on the eastern horizon at the time of birth.",
+        "timestamp": "00:01:19"
+      },
+      {
+        "name": "Houses (Bhavas)",
+        "category": "Concept",
+        "description": "The divisions in a birth chart that represent different areas of life.",
+        "timestamp": "00:00:25"
+      },
+      {
+        "name": "Signs (Rashis)",
+        "category": "Concept",
+        "description": "The twelve zodiac signs used in astrology.",
+        "timestamp": "00:00:25"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Ascendant (Lagna)",
+        "relationship_type": "signifies",
+        "target_name": "First House",
+        "conditions": [
+          "Ascendant determines the first house."
+        ],
+        "timestamp": "00:01:19"
+      },
+      {
+        "source_name": "South Indian Birth Chart",
+        "relationship_type": "modifies",
+        "target_name": "Houses (Bhavas)",
+        "conditions": [
+          "Fixed positions of signs in the chart."
+        ],
+        "timestamp": "00:00:25"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Ascendant",
+      "original_script_or_sanskrit": "Lagna",
+      "definition": "The zodiac sign rising on the eastern horizon at the time of birth.",
+      "abbreviation": "L",
+      "timestamp": "00:01:19"
+    },
+    {
+      "term": "House",
+      "original_script_or_sanskrit": "Bhava",
+      "definition": "Divisions in a birth chart representing different life areas.",
+      "abbreviation": "B",
+      "timestamp": "00:00:25"
+    },
+    {
+      "term": "Sign",
+      "original_script_or_sanskrit": "Rashi",
+      "definition": "The twelve zodiac signs used in astrology.",
+      "abbreviation": "R",
+      "timestamp": "00:00:25"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "First House Assignment",
+      "statement": "The first house varies based on individual birth details.",
+      "condition_or_context": "Different ascendants lead to different first house placements.",
+      "timestamp": "00:03:51"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "video_metadata": {
+    "sequence_number": 16,
+    "video_id": "KW9stZySe_w",
+    "title": "Vedic Astrology Classes - 16",
+    "url": "https://www.youtube.com/watch?v=KW9stZySe_w",
+    "duration_seconds": 291,
+    "duration_formatted": "00:04:51",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 58000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 72,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Characteristics of Rashis and Body Types",
+  "subtopics": [
+    "Doas (Body Types)",
+    "Male and Female Rashis"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Rashis",
+    "Four Elements and Four Vedas"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Health and Lifestyle"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Doas (Body Types)",
+      "domain": "Vedic Astrology",
+      "definition": "Doas refer to the unique body types of individuals.",
+      "detailed_explanation": "According to Vedic astrology, every individual has a unique body type, which is essential for maintaining a healthy body and mind. There are three types of Doas: Pitta, Vata, and Kapha.",
+      "fundamental_principles": [
+        "Each body type has specific characteristics and health considerations.",
+        "Lifestyle should align with one's body type for optimal health."
+      ],
+      "rules_and_conditions": [
+        "Pitta individuals should avoid acidic, oily, and spicy foods.",
+        "Vata individuals may have irregular eating habits.",
+        "Kapha individuals tend to be slow learners but have good memory."
+      ],
+      "astrological_significance": "The body types are associated with specific Rashis, which influence personality and health.",
+      "practical_applications": [
+        "Guidance on diet and lifestyle based on body type.",
+        "Understanding personal traits and tendencies."
+      ],
+      "related_concepts": [
+        "Rashis",
+        "Health and Lifestyle"
+      ],
+      "exceptions_and_limitations": "Individuals may not fit perfectly into one category and can exhibit traits from multiple body types.",
+      "instructor_examples": [
+        "Pitta individuals are medium-built, ambitious, and prone to sunburns.",
+        "Vata individuals are slim, active, and talkative.",
+        "Kapha individuals are heavy-built, comfort-loving, and prefer traditions."
+      ],
+      "important_observations": "The characteristics of each body type can influence health and lifestyle choices.",
+      "common_mistakes": "Assuming all individuals fit neatly into one body type without considering mixed traits.",
+      "timestamp": "00:00:39"
+    },
+    {
+      "concept_name": "Male and Female Rashis",
+      "domain": "Vedic Astrology",
+      "definition": "Rashis are categorized as male or female based on their astrological characteristics.",
+      "detailed_explanation": "In Vedic astrology, Rashis are classified into male and female categories, which influence their nature and interactions.",
+      "fundamental_principles": [
+        "Male Rashis are considered to be more active and dynamic.",
+        "Female Rashis are seen as more nurturing and passive."
+      ],
+      "rules_and_conditions": [
+        "Male Rashis include Aries, Gemini, Leo, Libra, Sagittarius, and Aquarius.",
+        "Female Rashis include Taurus, Cancer, Virgo, Scorpio, Capricorn, and Pisces."
+      ],
+      "astrological_significance": "The classification of Rashis affects their compatibility and interactions in astrology.",
+      "practical_applications": [
+        "Understanding relationship dynamics based on Rashi classification.",
+        "Guidance in compatibility assessments."
+      ],
+      "related_concepts": [
+        "Doas",
+        "Astrological Compatibility"
+      ],
+      "exceptions_and_limitations": "Not all characteristics may apply universally to individuals of a particular Rashi.",
+      "instructor_examples": [
+        "Male Rashis are associated with active traits.",
+        "Female Rashis are associated with nurturing traits."
+      ],
+      "important_observations": "The classification helps in understanding the nature of planets and their influences.",
+      "common_mistakes": "Overgeneralizing traits based on Rashi classification without considering individual differences.",
+      "timestamp": "00:03:50"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Discussion of Rashis and their characteristics.",
+      "first_factors_examined": [
+        "Body types (Doas)",
+        "Characteristics of Rashis"
+      ],
+      "relationships_considered": [
+        "Connection between body types and Rashis.",
+        "Influence of Rashis on personality and health."
+      ],
+      "factor_combination_logic": "Combining characteristics of body types with Rashis to derive insights.",
+      "conclusion_derivation": "Understanding how body types and Rashis influence individual traits and health.",
+      "interpretation_modifiers": [
+        "Consideration of mixed body types."
+      ],
+      "exceptions_to_check": "Individuals may not fit perfectly into one category.",
+      "timestamp": "00:00:35"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Dietary Guidelines for Body Types",
+      "domain": "Vedic Astrology",
+      "description": "Specific dietary recommendations based on body type.",
+      "conditions": [
+        "Pitta individuals should avoid acidic, oily, and spicy foods.",
+        "Vata individuals may have irregular eating habits.",
+        "Kapha individuals enjoy cooking and eating."
+      ],
+      "interpretation": "Diet should align with body type to maintain health.",
+      "exceptions": [
+        "Individuals may have unique dietary needs."
+      ],
+      "dependencies": [
+        "Understanding of body types and their characteristics."
+      ],
+      "timestamp": "00:02:01"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Characteristics of Pitta Body Type",
+      "category": "body_type",
+      "origin": "video_provided",
+      "inputs": "Pitta body type characteristics.",
+      "analytical_steps": [
+        "Identified traits of Pitta individuals.",
+        "Discussed health implications."
+      ],
+      "rules_applied": [
+        "Dietary guidelines for Pitta individuals."
+      ],
+      "conclusion": "Pitta individuals are medium-built, ambitious, and should avoid certain foods.",
+      "timestamp": "00:01:31"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Pitta",
+        "category": "Doa",
+        "description": "A body type characterized by medium build and high body heat.",
+        "timestamp": "00:01:31"
+      },
+      {
+        "name": "Vata",
+        "category": "Doa",
+        "description": "A body type characterized by slim build and fast metabolism.",
+        "timestamp": "00:02:17"
+      },
+      {
+        "name": "Kapha",
+        "category": "Doa",
+        "description": "A body type characterized by heavy build and slow digestion.",
+        "timestamp": "00:02:44"
+      },
+      {
+        "name": "Male Rashis",
+        "category": "Rashi",
+        "description": "Rashis that are considered active and dynamic.",
+        "timestamp": "00:04:08"
+      },
+      {
+        "name": "Female Rashis",
+        "category": "Rashi",
+        "description": "Rashis that are considered nurturing and passive.",
+        "timestamp": "00:04:25"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Pitta",
+        "relationship_type": "signifies",
+        "target_name": "Male Rashis",
+        "conditions": [],
+        "timestamp": "00:01:31"
+      },
+      {
+        "source_name": "Vata",
+        "relationship_type": "signifies",
+        "target_name": "Mixed Body Type",
+        "conditions": [],
+        "timestamp": "00:02:40"
+      },
+      {
+        "source_name": "Kapha",
+        "relationship_type": "signifies",
+        "target_name": "Female Rashis",
+        "conditions": [],
+        "timestamp": "00:03:08"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Doa",
+      "original_script_or_sanskrit": "दोष",
+      "definition": "Body type in Vedic astrology.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:39"
+    },
+    {
+      "term": "Rashi",
+      "original_script_or_sanskrit": "राशि",
+      "definition": "Zodiac sign in Vedic astrology.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:39"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Body Types",
+      "statement": "Individuals may exhibit traits from multiple body types.",
+      "condition_or_context": "Mixed traits in personality and health.",
+      "timestamp": "00:03:40"
+    }
+  ]
+}

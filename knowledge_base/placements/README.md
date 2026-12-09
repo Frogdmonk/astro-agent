@@ -1,0 +1,97 @@
+---
+type: "index"
+title: "Placements"
+entries: 87
+---
+
+# Placements
+
+Planet-in-house and lord-in-house pages, for matching against a computed chart.
+
+- [Jupiter in house 1](jupiter-in-house-01.md): placement
+- [Jupiter in house 2](jupiter-in-house-02.md): placement
+- [Jupiter in house 3](jupiter-in-house-03.md): placement
+- [Jupiter in house 4](jupiter-in-house-04.md): placement
+- [Jupiter in house 5](jupiter-in-house-05.md): placement
+- [Jupiter in house 6](jupiter-in-house-06.md): placement
+- [Jupiter in house 7](jupiter-in-house-07.md): placement
+- [Jupiter in house 8](jupiter-in-house-08.md): placement
+- [Jupiter in house 9](jupiter-in-house-09.md): placement
+- [Jupiter in house 10](jupiter-in-house-10.md): placement
+- [Ketu in house 1](ketu-in-house-01.md): placement
+- [Ketu in house 2](ketu-in-house-02.md): placement
+- [Ketu in house 3](ketu-in-house-03.md): placement
+- [Ketu in house 4](ketu-in-house-04.md): placement
+- [Ketu in house 7](ketu-in-house-07.md): placement
+- [Ketu in house 8](ketu-in-house-08.md): placement
+- [Ketu in house 9](ketu-in-house-09.md): placement
+- [Ketu in house 10](ketu-in-house-10.md): placement
+- [Lord of house 6 in house 6](lord-06-in-house-06.md): placement
+- [Lord of house 8 in house 8](lord-08-in-house-08.md): placement
+- [Lord of house 12 in house 12](lord-12-in-house-12.md): placement
+- [Mars in house 1](mars-in-house-01.md): placement
+- [Mars in house 2](mars-in-house-02.md): placement
+- [Mars in house 5](mars-in-house-05.md): placement
+- [Mars in house 6](mars-in-house-06.md): placement
+- [Mars in house 7](mars-in-house-07.md): placement
+- [Mars in house 8](mars-in-house-08.md): placement
+- [Mars in house 10](mars-in-house-10.md): placement
+- [Mercury in house 1](mercury-in-house-01.md): placement
+- [Mercury in house 2](mercury-in-house-02.md): placement
+- [Mercury in house 5](mercury-in-house-05.md): placement
+- [Mercury in house 6](mercury-in-house-06.md): placement
+- [Mercury in house 7](mercury-in-house-07.md): placement
+- [Mercury in house 8](mercury-in-house-08.md): placement
+- [Mercury in house 9](mercury-in-house-09.md): placement
+- [Mercury in house 10](mercury-in-house-10.md): placement
+- [Moon in house 1](moon-in-house-01.md): placement
+- [Moon in house 2](moon-in-house-02.md): placement
+- [Moon in house 3](moon-in-house-03.md): placement
+- [Moon in house 4](moon-in-house-04.md): placement
+- [Moon in house 5](moon-in-house-05.md): placement
+- [Moon in house 6](moon-in-house-06.md): placement
+- [Moon in house 7](moon-in-house-07.md): placement
+- [Moon in house 8](moon-in-house-08.md): placement
+- [Moon in house 9](moon-in-house-09.md): placement
+- [Moon in house 10](moon-in-house-10.md): placement
+- [Moon in house 11](moon-in-house-11.md): placement
+- [Rahu in house 1](rahu-in-house-01.md): placement
+- [Rahu in house 2](rahu-in-house-02.md): placement
+- [Rahu in house 3](rahu-in-house-03.md): placement
+- [Rahu in house 4](rahu-in-house-04.md): placement
+- [Rahu in house 7](rahu-in-house-07.md): placement
+- [Rahu in house 8](rahu-in-house-08.md): placement
+- [Rahu in house 9](rahu-in-house-09.md): placement
+- [Rahu in house 10](rahu-in-house-10.md): placement
+- [Rahu in house 11](rahu-in-house-11.md): placement
+- [Saturn in house 1](saturn-in-house-01.md): placement
+- [Saturn in house 2](saturn-in-house-02.md): placement
+- [Saturn in house 3](saturn-in-house-03.md): placement
+- [Saturn in house 4](saturn-in-house-04.md): placement
+- [Saturn in house 6](saturn-in-house-06.md): placement
+- [Saturn in house 7](saturn-in-house-07.md): placement
+- [Saturn in house 8](saturn-in-house-08.md): placement
+- [Saturn in house 9](saturn-in-house-09.md): placement
+- [Saturn in house 10](saturn-in-house-10.md): placement
+- [Saturn in house 11](saturn-in-house-11.md): placement
+- [Sun in house 1](sun-in-house-01.md): placement
+- [Sun in house 2](sun-in-house-02.md): placement
+- [Sun in house 3](sun-in-house-03.md): placement
+- [Sun in house 4](sun-in-house-04.md): placement
+- [Sun in house 5](sun-in-house-05.md): placement
+- [Sun in house 6](sun-in-house-06.md): placement
+- [Sun in house 7](sun-in-house-07.md): placement
+- [Sun in house 8](sun-in-house-08.md): placement
+- [Sun in house 9](sun-in-house-09.md): placement
+- [Sun in house 10](sun-in-house-10.md): placement
+- [Sun in house 11](sun-in-house-11.md): placement
+- [Venus in house 1](venus-in-house-01.md): placement
+- [Venus in house 2](venus-in-house-02.md): placement
+- [Venus in house 3](venus-in-house-03.md): placement
+- [Venus in house 4](venus-in-house-04.md): placement
+- [Venus in house 5](venus-in-house-05.md): placement
+- [Venus in house 6](venus-in-house-06.md): placement
+- [Venus in house 7](venus-in-house-07.md): placement
+- [Venus in house 8](venus-in-house-08.md): placement
+- [Venus in house 9](venus-in-house-09.md): placement
+- [Venus in house 10](venus-in-house-10.md): placement

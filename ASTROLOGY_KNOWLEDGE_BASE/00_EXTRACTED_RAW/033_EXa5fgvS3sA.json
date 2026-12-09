@@ -1,0 +1,257 @@
+{
+  "video_metadata": {
+    "sequence_number": 33,
+    "video_id": "EXa5fgvS3sA",
+    "title": "Vedic Astrology Classes - 33",
+    "url": "https://www.youtube.com/watch?v=EXa5fgvS3sA",
+    "duration_seconds": 444,
+    "duration_formatted": "00:07:24",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 35000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 99,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Judging Planetary Strength in Vedic Astrology",
+  "subtopics": [
+    "Six Stages of Planetary Strength",
+    "Strength by Position (Stan Bulb)",
+    "Strength by Time (Kal Bulb)",
+    "Strength by Direction (Dig Bulb)",
+    "Strength by Motion (Astock Bulb)",
+    "Natural Strength (Prakriti Bulb)",
+    "Strength by Aspect (Dribble)"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of planetary positions",
+    "Basic knowledge of Vedic astrology terms"
+  ],
+  "domains_covered": [
+    "Planetary Strength",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Stan Bulb",
+      "domain": "Planetary Strength",
+      "definition": "Strength acquired by a planet due to its position or placement in a horoscope.",
+      "detailed_explanation": "A planet has more power to deliver results if it is exalted, in Moultrie cone, or in its own sign.",
+      "fundamental_principles": [
+        "Exalted planets deliver better results.",
+        "Planets in Moultrie cone or own sign are strong."
+      ],
+      "rules_and_conditions": [
+        "Sun, Mars, Mercury, Jupiter, and Saturn are stronger in odd signs.",
+        "Moon and Venus are stronger in even signs."
+      ],
+      "astrological_significance": "The position of a planet significantly influences its ability to deliver results.",
+      "practical_applications": [
+        "Assessing the strength of planets in a birth chart."
+      ],
+      "related_concepts": [
+        "Exaltation",
+        "Moultrie Cone"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Planets in odd signs (1, 3, 5, 7, 9, 11) are stronger for certain planets."
+      ],
+      "important_observations": "Remember the significance of positions discussed in previous sessions.",
+      "common_mistakes": "Ignoring the importance of sign placement.",
+      "timestamp": "00:00:41"
+    },
+    {
+      "concept_name": "Kal Bulb",
+      "domain": "Planetary Strength",
+      "definition": "Strength acquired by a planet due to the time of birth.",
+      "detailed_explanation": "Day births favor Sun, Jupiter, and Venus, while night births favor Moon, Mars, and Saturn.",
+      "fundamental_principles": [
+        "Time of birth affects planetary strength."
+      ],
+      "rules_and_conditions": [
+        "Day births enhance the strength of Sun, Jupiter, and Venus.",
+        "Night births enhance the strength of Moon, Mars, and Saturn."
+      ],
+      "astrological_significance": "The time of birth is crucial in determining the strength of planets.",
+      "practical_applications": [
+        "Evaluating the strength of planets based on birth time."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [],
+      "important_observations": "Consider the time of day when analyzing planetary strength.",
+      "common_mistakes": "Neglecting the impact of day/night on planetary strength.",
+      "timestamp": "00:03:11"
+    },
+    {
+      "concept_name": "Dig Bulb",
+      "domain": "Planetary Strength",
+      "definition": "Strength acquired by a planet due to its direction in the horoscope.",
+      "detailed_explanation": "Planets have varying strengths based on their directional placement.",
+      "fundamental_principles": [
+        "Direction influences planetary power."
+      ],
+      "rules_and_conditions": [
+        "Mercury and Jupiter are stronger in the East.",
+        "Saturn is stronger in the West.",
+        "Sun and Mars are stronger in the North.",
+        "Moon and Venus are stronger in the South."
+      ],
+      "astrological_significance": "The direction of planets can enhance their effectiveness.",
+      "practical_applications": [
+        "Analyzing the directional placement of planets in a chart."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [],
+      "important_observations": "Note the significance of directional placements.",
+      "common_mistakes": "Overlooking the impact of direction on strength.",
+      "timestamp": "00:03:52"
+    },
+    {
+      "concept_name": "Astock Bulb",
+      "domain": "Planetary Strength",
+      "definition": "Strength acquired by a planet due to its motion.",
+      "detailed_explanation": "Planets can gain strength when they are in retrograde motion.",
+      "fundamental_principles": [
+        "Retrograde motion enhances certain planets."
+      ],
+      "rules_and_conditions": [
+        "Benefic planets become more beneficial when retrograde.",
+        "Malefic planets become more malefic when retrograde."
+      ],
+      "astrological_significance": "The motion of planets can significantly alter their strength.",
+      "practical_applications": [
+        "Evaluating the effects of retrograde planets in a chart."
+      ],
+      "related_concepts": [
+        "Retrograde motion"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [],
+      "important_observations": "Refer to previous sessions for details on retrograde effects.",
+      "common_mistakes": "Misunderstanding the implications of retrograde motion.",
+      "timestamp": "00:04:38"
+    },
+    {
+      "concept_name": "Prakriti Bulb",
+      "domain": "Planetary Strength",
+      "definition": "Natural strength of planets based on their inherent qualities.",
+      "detailed_explanation": "The Sun is considered the most powerful planet by nature.",
+      "fundamental_principles": [
+        "Natural qualities define planetary strength."
+      ],
+      "rules_and_conditions": [
+        "Sun is the most powerful, followed by Venus, Jupiter, Mercury, Mars, and Saturn."
+      ],
+      "astrological_significance": "Understanding natural strengths helps in chart analysis.",
+      "practical_applications": [
+        "Assessing the inherent strengths of planets."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [],
+      "important_observations": "Refer to combust planets for further understanding.",
+      "common_mistakes": "Ignoring the natural strengths of planets.",
+      "timestamp": "00:05:21"
+    },
+    {
+      "concept_name": "Dribble",
+      "domain": "Planetary Strength",
+      "definition": "Strength acquired by a planet due to aspects from other planets.",
+      "detailed_explanation": "A planet gains strength when aspected by benefic planets.",
+      "fundamental_principles": [
+        "Aspects influence planetary power."
+      ],
+      "rules_and_conditions": [
+        "Benefic aspects enhance a planet's power.",
+        "Malefic aspects diminish a planet's power."
+      ],
+      "astrological_significance": "Aspects can significantly alter the effectiveness of planets.",
+      "practical_applications": [
+        "Analyzing aspects in a horoscope for strength evaluation."
+      ],
+      "related_concepts": [],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [],
+      "important_observations": "Future sessions will cover aspects in detail.",
+      "common_mistakes": "Overlooking the impact of aspects on planetary strength.",
+      "timestamp": "00:06:09"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the strength of planets.",
+      "first_factors_examined": [
+        "Position",
+        "Time",
+        "Direction",
+        "Motion",
+        "Natural qualities",
+        "Aspects"
+      ],
+      "relationships_considered": [
+        "How each factor influences planetary strength."
+      ],
+      "factor_combination_logic": "Each factor contributes to the overall strength of a planet.",
+      "conclusion_derivation": "By analyzing these factors, one can judge the strength of different planets.",
+      "interpretation_modifiers": "Consider the context of each factor.",
+      "exceptions_to_check": "Look for specific conditions that may alter strength.",
+      "timestamp": "00:00:15"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Most powerful planet in the zodiac.",
+        "timestamp": "00:05:26"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Considered powerful in even signs.",
+        "timestamp": "00:02:51"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Gains strength in specific directions.",
+        "timestamp": "00:04:23"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Strength varies based on position and direction.",
+        "timestamp": "00:04:06"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Strength varies based on position and direction.",
+        "timestamp": "00:04:06"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Strength varies based on position and direction.",
+        "timestamp": "00:04:06"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Strength varies based on position and direction.",
+        "timestamp": "00:04:06"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

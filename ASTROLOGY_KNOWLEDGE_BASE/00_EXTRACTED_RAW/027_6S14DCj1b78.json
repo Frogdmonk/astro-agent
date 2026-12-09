@@ -1,0 +1,502 @@
+{
+  "video_metadata": {
+    "sequence_number": 27,
+    "video_id": "6S14DCj1b78",
+    "title": "Vedic Astrology Classes - 27",
+    "url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+    "duration_seconds": 481,
+    "duration_formatted": "00:08:01",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 55000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 174,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Strength and Weakness of Planets in Vedic Astrology",
+  "subtopics": [
+    "Exaltation and Debilitation of Planets",
+    "Mool Trikon and Own House"
+  ],
+  "prerequisite_concepts": [
+    "Birth Chart",
+    "Dashas and Antar Dashas"
+  ],
+  "domains_covered": [
+    "Planetary Strength",
+    "Astrological Interpretation"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Exaltation of Planets",
+      "domain": "Planetary Strength",
+      "definition": "The state in which a planet is considered to be at its strongest.",
+      "detailed_explanation": "A planet is exalted when it is in a specific sign and degree, allowing it to deliver its best results.",
+      "fundamental_principles": [
+        "Exalted planets deliver favorable results.",
+        "Exaltation occurs in specific signs and degrees."
+      ],
+      "rules_and_conditions": [
+        "Sun is exalted in Aries up to 10 degrees.",
+        "Moon is exalted in Taurus up to 3 degrees.",
+        "Mars is exalted in Capricorn up to 28 degrees.",
+        "Mercury is exalted in Virgo up to 15 degrees.",
+        "Jupiter is exalted in Cancer up to 5 degrees.",
+        "Venus is exalted in Pisces up to 27 degrees.",
+        "Saturn is exalted in Libra up to 20 degrees."
+      ],
+      "astrological_significance": "An exalted planet is considered the strongest in a horoscope and is in a position to deliver its 100%.",
+      "practical_applications": [
+        "Assessing the strength of planets in a birth chart.",
+        "Predicting favorable outcomes based on exaltation."
+      ],
+      "related_concepts": [
+        "Debilitation of Planets",
+        "Mool Trikon",
+        "Own House"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Sun is exalted in Aries but debilitates in Libra.",
+        "Moon is exalted in Taurus but debilitates in Scorpio."
+      ],
+      "important_observations": "A planet gets debilitated in the seventh house from the point of exaltation.",
+      "common_mistakes": "Confusing exaltation with debilitation.",
+      "timestamp": "00:01:28"
+    },
+    {
+      "concept_name": "Debilitation of Planets",
+      "domain": "Planetary Strength",
+      "definition": "The state in which a planet is considered to be at its weakest.",
+      "detailed_explanation": "A planet is debilitated when it is in a specific sign and degree, causing it to lose its powers.",
+      "fundamental_principles": [
+        "Debilitated planets deliver unfavorable results.",
+        "Debilitation occurs in specific signs and degrees."
+      ],
+      "rules_and_conditions": [
+        "Sun debilitates in Libra.",
+        "Moon debilitates in Scorpio up to 3 degrees.",
+        "Mars debilitates in Cancer up to 28 degrees.",
+        "Mercury debilitates in Pisces up to 15 degrees.",
+        "Jupiter debilitates in Capricorn.",
+        "Venus debilitates in Virgo up to 27 degrees.",
+        "Saturn debilitates in Aries up to 20 degrees."
+      ],
+      "astrological_significance": "A debilitated planet is considered weak and can hardly deliver any good result.",
+      "practical_applications": [
+        "Identifying weak planets in a birth chart.",
+        "Predicting unfavorable outcomes based on debilitation."
+      ],
+      "related_concepts": [
+        "Exaltation of Planets",
+        "Mool Trikon",
+        "Own House"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Mars gets exalted in Capricorn but debilitates in Cancer.",
+        "Mercury gets exalted in Virgo but gets debilitated in Pisces."
+      ],
+      "important_observations": "A planet loses all its powers when debilitated.",
+      "common_mistakes": "Misinterpreting the effects of debilitation.",
+      "timestamp": "00:04:08"
+    },
+    {
+      "concept_name": "Mool Trikon",
+      "domain": "Planetary Strength",
+      "definition": "The state in which a planet is considered strong when placed in specific signs.",
+      "detailed_explanation": "Mool Trikon refers to the signs where planets are in their best positions, delivering favorable results.",
+      "fundamental_principles": [
+        "Planets in Mool Trikon deliver favorable results."
+      ],
+      "rules_and_conditions": [
+        "Sun is in Mool Trikon in Leo up to 20 degrees.",
+        "Moon is in Mool Trikon in Taurus up to 27 degrees.",
+        "Mars is in Mool Trikon in Aries up to 12 degrees.",
+        "Mercury is in Mool Trikon in Virgo up to 20 degrees.",
+        "Jupiter is in Mool Trikon in Sagittarius up to 10 degrees.",
+        "Venus is in Mool Trikon in Libra up to 15 degrees.",
+        "Saturn is in Mool Trikon in Aquarius up to 20 degrees."
+      ],
+      "astrological_significance": "Planets in Mool Trikon are considered to be in a happy state.",
+      "practical_applications": [
+        "Evaluating the strength of planets in a birth chart."
+      ],
+      "related_concepts": [
+        "Exaltation of Planets",
+        "Own House"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Sun is in Mool Trikon in Leo.",
+        "Moon is in Mool Trikon in Taurus."
+      ],
+      "important_observations": "Mool Trikon is a significant factor in determining planetary strength.",
+      "common_mistakes": "Overlooking Mool Trikon when assessing planetary strength.",
+      "timestamp": "00:05:20"
+    },
+    {
+      "concept_name": "Own House (Swarashi)",
+      "domain": "Planetary Strength",
+      "definition": "The state in which a planet is in the sign it rules.",
+      "detailed_explanation": "A planet is in its own house when it is placed in the sign that it governs, enhancing its strength.",
+      "fundamental_principles": [
+        "Planets in their own house deliver favorable results."
+      ],
+      "rules_and_conditions": [
+        "Sun is in its own house in Leo from 20 degrees to 30 degrees.",
+        "Moon is in its own house in Cancer.",
+        "Mars is in its own house in Aries and Scorpio.",
+        "Mercury is in its own house in Gemini or Virgo.",
+        "Jupiter is in its own house in Sagittarius or Pisces.",
+        "Venus is in its own house in Libra or Taurus.",
+        "Saturn is in its own house in Capricorn or Aquarius."
+      ],
+      "astrological_significance": "Planets in their own house are considered strong and favorable.",
+      "practical_applications": [
+        "Assessing the strength of planets in a birth chart."
+      ],
+      "related_concepts": [
+        "Exaltation of Planets",
+        "Mool Trikon"
+      ],
+      "exceptions_and_limitations": "None specified.",
+      "instructor_examples": [
+        "Sun is in its own house in Leo.",
+        "Moon is in its own house in Cancer."
+      ],
+      "important_observations": "Planets in their own house are in a position to deliver favorable results.",
+      "common_mistakes": "Failing to recognize the significance of own house placement.",
+      "timestamp": "00:07:00"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Placement of planets in the birth chart.",
+      "first_factors_examined": [
+        "Exaltation and debilitation of planets."
+      ],
+      "relationships_considered": [
+        "The relationship between exaltation and debilitation."
+      ],
+      "factor_combination_logic": "Planets are evaluated based on their positions in signs and degrees.",
+      "conclusion_derivation": "Strong planets are identified through their exaltation and placement in Mool Trikon or own house.",
+      "interpretation_modifiers": "Consideration of the specific degrees of exaltation and debilitation.",
+      "exceptions_to_check": "Debilitation occurring in the seventh house from exaltation.",
+      "timestamp": "00:01:14"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Exaltation Rule",
+      "domain": "Planetary Strength",
+      "description": "Planets are considered strong when exalted.",
+      "conditions": [
+        "Specific signs and degrees for each planet."
+      ],
+      "interpretation": "An exalted planet delivers favorable results.",
+      "exceptions": [
+        "None specified."
+      ],
+      "dependencies": [
+        "Understanding of planetary positions."
+      ],
+      "timestamp": "00:01:28"
+    },
+    {
+      "rule_name": "Debilitation Rule",
+      "domain": "Planetary Strength",
+      "description": "Planets are considered weak when debilitated.",
+      "conditions": [
+        "Specific signs and degrees for each planet."
+      ],
+      "interpretation": "A debilitated planet loses its powers and delivers unfavorable results.",
+      "exceptions": [
+        "None specified."
+      ],
+      "dependencies": [
+        "Understanding of planetary positions."
+      ],
+      "timestamp": "00:04:08"
+    },
+    {
+      "rule_name": "Mool Trikon Rule",
+      "domain": "Planetary Strength",
+      "description": "Planets in Mool Trikon are considered strong.",
+      "conditions": [
+        "Specific signs and degrees for each planet."
+      ],
+      "interpretation": "Planets in Mool Trikon deliver favorable results.",
+      "exceptions": [
+        "None specified."
+      ],
+      "dependencies": [
+        "Understanding of planetary positions."
+      ],
+      "timestamp": "00:05:20"
+    },
+    {
+      "rule_name": "Own House Rule",
+      "domain": "Planetary Strength",
+      "description": "Planets in their own house are considered strong.",
+      "conditions": [
+        "Specific signs for each planet."
+      ],
+      "interpretation": "Planets in their own house deliver favorable results.",
+      "exceptions": [
+        "None specified."
+      ],
+      "dependencies": [
+        "Understanding of planetary positions."
+      ],
+      "timestamp": "00:07:00"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Sun's Exaltation and Debilitation",
+      "category": "planetary_combination",
+      "origin": "video_provided",
+      "inputs": "Sun's position in Aries and Libra.",
+      "analytical_steps": [
+        "Identify Sun's exaltation in Aries up to 10 degrees.",
+        "Identify Sun's debilitation in Libra."
+      ],
+      "rules_applied": [
+        "Exaltation Rule",
+        "Debilitation Rule"
+      ],
+      "conclusion": "Sun is strong in Aries and weak in Libra.",
+      "timestamp": "00:01:28"
+    },
+    {
+      "example_title": "Moon's Exaltation and Debilitation",
+      "category": "planetary_combination",
+      "origin": "video_provided",
+      "inputs": "Moon's position in Taurus and Scorpio.",
+      "analytical_steps": [
+        "Identify Moon's exaltation in Taurus up to 3 degrees.",
+        "Identify Moon's debilitation in Scorpio."
+      ],
+      "rules_applied": [
+        "Exaltation Rule",
+        "Debilitation Rule"
+      ],
+      "conclusion": "Moon is strong in Taurus and weak in Scorpio.",
+      "timestamp": "00:02:14"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "Exalted in Aries, debilitated in Libra.",
+        "timestamp": "00:01:28"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Exalted in Taurus, debilitated in Scorpio.",
+        "timestamp": "00:02:14"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Exalted in Capricorn, debilitated in Cancer.",
+        "timestamp": "00:02:30"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Exalted in Virgo, debilitated in Pisces.",
+        "timestamp": "00:02:41"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Exalted in Cancer, debilitated in Capricorn.",
+        "timestamp": "00:03:01"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Exalted in Pisces, debilitated in Virgo.",
+        "timestamp": "00:03:13"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Exalted in Libra, debilitated in Aries.",
+        "timestamp": "00:03:23"
+      },
+      {
+        "name": "Mool Trikon",
+        "category": "Concept",
+        "description": "The state where planets are in their best positions.",
+        "timestamp": "00:05:20"
+      },
+      {
+        "name": "Own House (Swarashi)",
+        "category": "Concept",
+        "description": "The state where planets are in the signs they rule.",
+        "timestamp": "00:07:00"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Sun",
+        "relationship_type": "exalted_in",
+        "target_name": "Aries",
+        "conditions": [
+          "Up to 10 degrees"
+        ],
+        "timestamp": "00:01:28"
+      },
+      {
+        "source_name": "Sun",
+        "relationship_type": "debilitated_in",
+        "target_name": "Libra",
+        "conditions": [],
+        "timestamp": "00:01:28"
+      },
+      {
+        "source_name": "Moon",
+        "relationship_type": "exalted_in",
+        "target_name": "Taurus",
+        "conditions": [
+          "Up to 3 degrees"
+        ],
+        "timestamp": "00:02:14"
+      },
+      {
+        "source_name": "Moon",
+        "relationship_type": "debilitated_in",
+        "target_name": "Scorpio",
+        "conditions": [],
+        "timestamp": "00:02:14"
+      },
+      {
+        "source_name": "Mars",
+        "relationship_type": "exalted_in",
+        "target_name": "Capricorn",
+        "conditions": [
+          "Up to 28 degrees"
+        ],
+        "timestamp": "00:02:30"
+      },
+      {
+        "source_name": "Mars",
+        "relationship_type": "debilitated_in",
+        "target_name": "Cancer",
+        "conditions": [
+          "Up to 28 degrees"
+        ],
+        "timestamp": "00:02:30"
+      },
+      {
+        "source_name": "Mercury",
+        "relationship_type": "exalted_in",
+        "target_name": "Virgo",
+        "conditions": [
+          "Up to 15 degrees"
+        ],
+        "timestamp": "00:02:41"
+      },
+      {
+        "source_name": "Mercury",
+        "relationship_type": "debilitated_in",
+        "target_name": "Pisces",
+        "conditions": [
+          "Up to 15 degrees"
+        ],
+        "timestamp": "00:02:41"
+      },
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "exalted_in",
+        "target_name": "Cancer",
+        "conditions": [
+          "Up to 5 degrees"
+        ],
+        "timestamp": "00:03:01"
+      },
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "debilitated_in",
+        "target_name": "Capricorn",
+        "conditions": [],
+        "timestamp": "00:03:01"
+      },
+      {
+        "source_name": "Venus",
+        "relationship_type": "exalted_in",
+        "target_name": "Pisces",
+        "conditions": [
+          "Up to 27 degrees"
+        ],
+        "timestamp": "00:03:13"
+      },
+      {
+        "source_name": "Venus",
+        "relationship_type": "debilitated_in",
+        "target_name": "Virgo",
+        "conditions": [
+          "Up to 27 degrees"
+        ],
+        "timestamp": "00:03:13"
+      },
+      {
+        "source_name": "Saturn",
+        "relationship_type": "exalted_in",
+        "target_name": "Libra",
+        "conditions": [
+          "Up to 20 degrees"
+        ],
+        "timestamp": "00:03:23"
+      },
+      {
+        "source_name": "Saturn",
+        "relationship_type": "debilitated_in",
+        "target_name": "Aries",
+        "conditions": [
+          "Up to 20 degrees"
+        ],
+        "timestamp": "00:03:23"
+      },
+      {
+        "source_name": "Mool Trikon",
+        "relationship_type": "signifies",
+        "target_name": "Planets in their best positions",
+        "conditions": [],
+        "timestamp": "00:05:20"
+      },
+      {
+        "source_name": "Own House (Swarashi)",
+        "relationship_type": "signifies",
+        "target_name": "Planets in the signs they rule",
+        "conditions": [],
+        "timestamp": "00:07:00"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Swarashi",
+      "original_script_or_sanskrit": "स्वराशि",
+      "definition": "Own house of a planet.",
+      "abbreviation": "N/A",
+      "timestamp": "00:05:33"
+    },
+    {
+      "term": "Mool Trikon",
+      "original_script_or_sanskrit": "मूल त्रिकोण",
+      "definition": "The sign where a planet is in its best position.",
+      "abbreviation": "N/A",
+      "timestamp": "00:05:20"
+    }
+  ],
+  "potential_conflicts_or_exceptions": []
+}

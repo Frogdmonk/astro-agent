@@ -1,0 +1,170 @@
+{
+  "video_metadata": {
+    "sequence_number": 87,
+    "video_id": "JlfGX_53edo",
+    "title": "Vedic Astrology Classes - 86 Ninth house in Astrology",
+    "url": "https://www.youtube.com/watch?v=JlfGX_53edo",
+    "duration_seconds": 388,
+    "duration_formatted": "00:06:28",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 4900,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 85,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Ninth House in Vedic Astrology",
+  "subtopics": [
+    "Luck",
+    "Religion",
+    "Higher Learning",
+    "Mercury in the Ninth House"
+  ],
+  "prerequisite_concepts": [],
+  "domains_covered": [
+    "Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Ninth House",
+      "domain": "Astrology",
+      "definition": "The house of luck, fortune, religion, and higher learning in a birth chart.",
+      "detailed_explanation": "The ninth house is primarily consulted for matters related to luck, religion, religious activities, law, father, teacher, higher learning, and grandchildren.",
+      "fundamental_principles": [
+        "Luck",
+        "Religion",
+        "Higher Learning"
+      ],
+      "rules_and_conditions": [],
+      "astrological_significance": "The ninth house signifies long journeys and pilgrimages, and it is associated with one's fortune and spiritual beliefs.",
+      "practical_applications": [
+        "Consulting for luck",
+        "Understanding religious inclinations",
+        "Higher education pursuits"
+      ],
+      "related_concepts": [
+        "Mercury",
+        "Higher Learning"
+      ],
+      "exceptions_and_limitations": [],
+      "instructor_examples": [],
+      "important_observations": [],
+      "common_mistakes": [],
+      "timestamp": "00:00:20"
+    },
+    {
+      "concept_name": "Mercury in the Ninth House",
+      "domain": "Astrology",
+      "definition": "The presence of Mercury in the ninth house of a birth chart.",
+      "detailed_explanation": "Mercury is a benefic planet that signifies speech, intelligence, mathematics, commerce, communication, analytical skills, and artistic talent. Its presence in the ninth house enhances intelligence, creativity, and a strong inclination towards religious and social customs.",
+      "fundamental_principles": [
+        "Intelligence",
+        "Creativity",
+        "Religious Inclination"
+      ],
+      "rules_and_conditions": [
+        "If Mercury is exalted, expect positive results related to the ninth house.",
+        "If Mercury is afflicted, expect challenges in utilizing knowledge for financial gain."
+      ],
+      "astrological_significance": "Mercury in the ninth house indicates a person who is lucky, kind-hearted, and financially sound, with interests in religious texts and astrology.",
+      "practical_applications": [
+        "Pursuing higher education",
+        "Teaching",
+        "Writing and publishing books"
+      ],
+      "related_concepts": [
+        "Ninth House",
+        "Afflicted Mercury"
+      ],
+      "exceptions_and_limitations": "If Mercury is afflicted but the ninth house is influenced by benefic planets, there may still be positive outcomes.",
+      "instructor_examples": [],
+      "important_observations": [
+        "These individuals are curious and restless, constantly seeking new knowledge and projects."
+      ],
+      "common_mistakes": [],
+      "timestamp": "00:00:50"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of the ninth house and Mercury's placement.",
+      "first_factors_examined": [
+        "Ninth house characteristics",
+        "Mercury's qualities"
+      ],
+      "relationships_considered": [
+        "Mercury's influence on the ninth house"
+      ],
+      "factor_combination_logic": "Assessing the effects of Mercury's placement and condition in the ninth house.",
+      "conclusion_derivation": "Determining the overall impact of Mercury in the ninth house based on its condition (exalted or afflicted).",
+      "interpretation_modifiers": [
+        "Condition of Mercury",
+        "Influence of benefic planets"
+      ],
+      "exceptions_to_check": [
+        "Afflicted Mercury with benefic influences"
+      ],
+      "timestamp": "00:00:10"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Mercury's Exaltation in the Ninth House",
+      "domain": "Astrology",
+      "description": "Positive outcomes are expected when Mercury is exalted in the ninth house.",
+      "conditions": [
+        "Mercury must be in an exalted position."
+      ],
+      "interpretation": "The individual will be very religious, ritualistic, and business-minded.",
+      "exceptions": [],
+      "dependencies": [],
+      "timestamp": "00:04:48"
+    },
+    {
+      "rule_name": "Afflicted Mercury in the Ninth House",
+      "domain": "Astrology",
+      "description": "Negative outcomes are expected when Mercury is afflicted in the ninth house.",
+      "conditions": [
+        "Mercury must be in an afflicted position."
+      ],
+      "interpretation": "The individual may struggle to utilize their knowledge for financial gain.",
+      "exceptions": [
+        "If the ninth house is influenced by benefic planets."
+      ],
+      "dependencies": [],
+      "timestamp": "00:05:39"
+    }
+  ],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Ninth House",
+        "category": "House",
+        "description": "The house of luck, fortune, religion, and higher learning.",
+        "timestamp": "00:00:20"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "A benefic planet signifying intelligence, communication, and analytical skills.",
+        "timestamp": "00:00:50"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Mercury",
+        "relationship_type": "modifies",
+        "target_name": "Ninth House",
+        "conditions": [
+          "Mercury's condition (exalted or afflicted) affects the outcomes related to the ninth house."
+        ],
+        "timestamp": "00:00:50"
+      }
+    ]
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

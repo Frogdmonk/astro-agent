@@ -1,0 +1,181 @@
+{
+  "video_metadata": {
+    "sequence_number": 76,
+    "video_id": "9D5XGBM14jI",
+    "title": "Mars in Eighth House in Astrology/Vedic Astrology Classes - 75",
+    "url": "https://www.youtube.com/watch?v=9D5XGBM14jI",
+    "duration_seconds": 422,
+    "duration_formatted": "00:07:02",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 7800,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 86,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Mars in Eighth House in Vedic Astrology",
+  "subtopics": [
+    "Effects of Mars in Eighth House",
+    "Mangal Dosh (Manglik Dosh)",
+    "Influence on Relationships",
+    "Financial Implications",
+    "Health Concerns"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of the Eighth House",
+    "Basic characteristics of Mars"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Relationship Astrology",
+    "Health Astrology",
+    "Financial Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Mars in Eighth House",
+      "domain": "Vedic Astrology",
+      "definition": "The placement of Mars in the eighth house of a birth chart.",
+      "detailed_explanation": "When Mars is present in the eighth house, it influences various aspects of life including relationships, finances, and health. It is associated with a dominating personality and can lead to harsh communication.",
+      "fundamental_principles": [
+        "Mars represents courage, energy, and action.",
+        "The eighth house relates to secrets, inherited wealth, and sudden changes."
+      ],
+      "rules_and_conditions": [
+        "Mars in the eighth house is considered for marriage purposes (Mangal Dosh).",
+        "The presence of afflicted or debilitated Mars can lead to negative outcomes."
+      ],
+      "astrological_significance": "Indicates a strong personality with potential for both positive and negative traits, especially in relationships and financial dealings.",
+      "practical_applications": [
+        "Assessing compatibility in marriage.",
+        "Understanding potential health issues.",
+        "Evaluating financial secrecy and dealings."
+      ],
+      "related_concepts": [
+        "Mangal Dosh",
+        "Eighth House significations",
+        "Mars characteristics"
+      ],
+      "exceptions_and_limitations": "Mangal Dosh is primarily significant for marriage; otherwise, the effects may vary.",
+      "instructor_examples": [
+        "A person with Mars in the eighth house may dominate family dynamics and use harsh language."
+      ],
+      "important_observations": "Mars aspects the second house (speech) and third house (siblings), influencing communication and relationships.",
+      "common_mistakes": "Overemphasizing Mangal Dosh without considering other chart factors.",
+      "timestamp": "00:00:55"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the placement of Mars in the eighth house.",
+      "first_factors_examined": [
+        "Characteristics of Mars",
+        "Significations of the eighth house"
+      ],
+      "relationships_considered": [
+        "Mars's aspects to the second and third houses",
+        "Influence on spouse and family dynamics"
+      ],
+      "factor_combination_logic": "Combining the traits of Mars with the significations of the eighth house.",
+      "conclusion_derivation": "Mars in the eighth house leads to a dominating personality with potential for harshness in communication and secrecy in financial matters.",
+      "interpretation_modifiers": [
+        "Afflictions or debilitation of Mars can alter outcomes."
+      ],
+      "exceptions_to_check": "Consider the overall chart for a comprehensive analysis.",
+      "timestamp": "00:01:07"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Mangal Dosh",
+      "domain": "Vedic Astrology",
+      "description": "The presence of Mars in the eighth house is termed Mangal Dosh, significant for marriage.",
+      "conditions": [
+        "Mars must be in the eighth house."
+      ],
+      "interpretation": "Can lead to challenges in marriage unless mitigated.",
+      "exceptions": [
+        "Effects may not be significant outside of marriage considerations."
+      ],
+      "dependencies": [
+        "Overall chart analysis is required for accurate interpretation."
+      ],
+      "timestamp": "00:01:11"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Impact of Mars in Eighth House on Relationships",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Mars in the eighth house.",
+      "analytical_steps": [
+        "Identify Mars's placement in the eighth house.",
+        "Analyze aspects to the second and third houses.",
+        "Evaluate the implications for family and spouse."
+      ],
+      "rules_applied": [
+        "Mangal Dosh considerations."
+      ],
+      "conclusion": "The individual may exhibit dominating behavior and harsh communication, affecting relationships.",
+      "timestamp": "00:02:55"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Represents courage, energy, and action.",
+        "timestamp": "00:01:33"
+      },
+      {
+        "name": "Eighth House",
+        "category": "House",
+        "description": "Represents secrets, inherited wealth, and sudden changes.",
+        "timestamp": "00:00:11"
+      },
+      {
+        "name": "Mangal Dosh",
+        "category": "Concept",
+        "description": "A condition arising from Mars's placement in the eighth house, significant for marriage.",
+        "timestamp": "00:01:11"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Mars",
+        "relationship_type": "placed_in",
+        "target_name": "Eighth House",
+        "conditions": [],
+        "timestamp": "00:00:55"
+      },
+      {
+        "source_name": "Eighth House",
+        "relationship_type": "signifies",
+        "target_name": "Mangal Dosh",
+        "conditions": [],
+        "timestamp": "00:01:11"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Mangal Dosh",
+      "original_script_or_sanskrit": "मंगल दोष",
+      "definition": "A condition related to Mars's placement in the eighth house, affecting marriage.",
+      "abbreviation": "MD",
+      "timestamp": "00:01:11"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Mangal Dosh",
+      "statement": "Mangal Dosh is primarily significant for marriage.",
+      "condition_or_context": "Outside of marriage considerations, its significance may diminish.",
+      "timestamp": "00:01:20"
+    }
+  ]
+}

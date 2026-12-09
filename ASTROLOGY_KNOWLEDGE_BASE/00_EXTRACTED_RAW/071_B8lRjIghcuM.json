@@ -1,0 +1,171 @@
+{
+  "video_metadata": {
+    "sequence_number": 71,
+    "video_id": "B8lRjIghcuM",
+    "title": "Vedic Astrology Classes - 70",
+    "url": "https://www.youtube.com/watch?v=B8lRjIghcuM",
+    "duration_seconds": 285,
+    "duration_formatted": "00:04:45",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 8200,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 57,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Saturn in the 7th House",
+  "subtopics": [
+    "Marriage",
+    "Partnerships",
+    "Legal Agreements"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of planetary significations",
+    "Basic knowledge of house meanings in Vedic Astrology"
+  ],
+  "domains_covered": [
+    "Marriage",
+    "Partnerships",
+    "Astrological Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Saturn in the 7th House",
+      "domain": "Marriage and Partnerships",
+      "definition": "The placement of Saturn in the 7th house of a birth chart.",
+      "detailed_explanation": "Saturn in the 7th house indicates a disciplined and responsible approach to marriage and partnerships. It signifies maturity and a serious attitude towards relationships.",
+      "fundamental_principles": [
+        "Saturn represents discipline, responsibility, and hard work.",
+        "The 7th house relates to marriage, partnerships, and legal agreements."
+      ],
+      "rules_and_conditions": [
+        "Saturn causes delays in marriage.",
+        "The presence of Saturn indicates a late marriage."
+      ],
+      "astrological_significance": "Saturn's placement in the 7th house is a strong indicator of the nature of marital relationships, emphasizing responsibility over romance.",
+      "practical_applications": [
+        "Analyzing marriage prospects based on Saturn's placement.",
+        "Understanding the dynamics of partnerships."
+      ],
+      "related_concepts": [
+        "7th house significations",
+        "Saturn's aspects",
+        "Marriage longevity"
+      ],
+      "exceptions_and_limitations": "If Saturn is afflicted or debilitated in the 7th house, it can lead to trust issues and potential separation.",
+      "instructor_examples": [
+        "Spouse being older and more mature.",
+        "Both partners viewing marriage as a responsibility."
+      ],
+      "important_observations": "Saturn's influence can lead to a long-lasting marriage if not afflicted.",
+      "common_mistakes": "Assuming that Saturn in the 7th house always leads to negative outcomes without considering its strength or afflictions.",
+      "timestamp": "00:00:09"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the role of Saturn in the 7th house.",
+      "first_factors_examined": [
+        "Saturn's characteristics",
+        "The nature of the 7th house"
+      ],
+      "relationships_considered": [
+        "Saturn's aspects to the 1st and 4th houses"
+      ],
+      "factor_combination_logic": "Combining the significations of Saturn with the 7th house to derive insights about marriage.",
+      "conclusion_derivation": "Saturn's placement leads to a disciplined and responsible approach to marriage.",
+      "interpretation_modifiers": "Consideration of Saturn's afflictions or strengths.",
+      "exceptions_to_check": "Afflictions to Saturn in the 7th house.",
+      "timestamp": "00:00:09"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Saturn's Influence on Marriage",
+      "domain": "Marriage",
+      "description": "Saturn in the 7th house influences the nature of marriage and partnerships.",
+      "conditions": [
+        "Saturn is strong in the 7th house.",
+        "Saturn is afflicted or debilitated."
+      ],
+      "interpretation": "A strong Saturn leads to a responsible and mature partnership, while an afflicted Saturn can lead to trust issues and potential separation.",
+      "exceptions": [
+        "Afflicted Saturn may lead to divorce or separation."
+      ],
+      "dependencies": [
+        "The overall strength of Saturn in the chart."
+      ],
+      "timestamp": "00:00:09"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Marriage Dynamics with Saturn in 7th House",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Saturn in the 7th house.",
+      "analytical_steps": [
+        "Identify Saturn's placement.",
+        "Analyze its aspects to other houses."
+      ],
+      "rules_applied": [
+        "Saturn's influence on marriage dynamics."
+      ],
+      "conclusion": "The couple will have a mature and responsible approach to their marriage.",
+      "timestamp": "00:00:09"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Represents discipline, responsibility, and hard work.",
+        "timestamp": "00:01:00"
+      },
+      {
+        "name": "7th House",
+        "category": "House",
+        "description": "Represents marriage, partnerships, and legal agreements.",
+        "timestamp": "00:00:17"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Saturn",
+        "relationship_type": "placed_in",
+        "target_name": "7th House",
+        "conditions": [
+          "Saturn is strong"
+        ],
+        "timestamp": "00:01:00"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Saturn",
+      "original_script_or_sanskrit": "शनि (Shani)",
+      "definition": "A planet representing discipline, responsibility, and hard work.",
+      "abbreviation": "N/A",
+      "timestamp": "00:01:00"
+    },
+    {
+      "term": "7th House",
+      "original_script_or_sanskrit": "सप्तम भाव (Saptam Bhava)",
+      "definition": "The house representing marriage, partnerships, and legal agreements.",
+      "abbreviation": "N/A",
+      "timestamp": "00:00:17"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Saturn's Affliction",
+      "statement": "Afflicted Saturn in the 7th house may lead to trust issues.",
+      "condition_or_context": "When Saturn is debilitated or under bad influence.",
+      "timestamp": "00:04:05"
+    }
+  ]
+}

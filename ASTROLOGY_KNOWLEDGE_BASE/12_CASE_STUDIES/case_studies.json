@@ -1,0 +1,1197 @@
+[
+  {
+    "case_id": "CASE-001",
+    "example_title": "Understanding Zodiac Signs and Rulership",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Zodiac signs and their symbols.",
+    "analytical_steps": [
+      "Identify each zodiac sign.",
+      "Associate each sign with its ruling planet."
+    ],
+    "rules_applied": [
+      "Ruling Planet Assignment"
+    ],
+    "conclusion": "Each zodiac sign has unique characteristics influenced by its ruling planet.",
+    "timestamp": "00:12:21",
+    "source": {
+      "sequence_number": 13,
+      "video_id": "fvugtaTahbk",
+      "video_url": "https://www.youtube.com/watch?v=fvugtaTahbk",
+      "timestamp": "00:12:21"
+    }
+  },
+  {
+    "case_id": "CASE-002",
+    "example_title": "Characteristics of Pitta Body Type",
+    "category": "body_type",
+    "origin": "video_provided",
+    "inputs": "Pitta body type characteristics.",
+    "analytical_steps": [
+      "Identified traits of Pitta individuals.",
+      "Discussed health implications."
+    ],
+    "rules_applied": [
+      "Dietary guidelines for Pitta individuals."
+    ],
+    "conclusion": "Pitta individuals are medium-built, ambitious, and should avoid certain foods.",
+    "timestamp": "00:01:31",
+    "source": {
+      "sequence_number": 16,
+      "video_id": "KW9stZySe_w",
+      "video_url": "https://www.youtube.com/watch?v=KW9stZySe_w",
+      "timestamp": "00:01:31"
+    }
+  },
+  {
+    "case_id": "CASE-003",
+    "example_title": "Sun's Transition to Capricorn",
+    "category": "planetary_combination",
+    "origin": "video_provided",
+    "inputs": "Sun enters Capricorn on January 14.",
+    "analytical_steps": [
+      "Identify the zodiac sign",
+      "Determine the transition date"
+    ],
+    "rules_applied": [
+      "Sun's Transit Dates"
+    ],
+    "conclusion": "The Sun's entry into Capricorn influences the characteristics associated with this sign.",
+    "timestamp": "00:01:24",
+    "source": {
+      "sequence_number": 18,
+      "video_id": "jRl4RmREWos",
+      "video_url": "https://www.youtube.com/watch?v=jRl4RmREWos",
+      "timestamp": "00:01:24"
+    }
+  },
+  {
+    "case_id": "CASE-004",
+    "example_title": "Placement of Signs with Leo Ascendant",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Ascendant is Leo (Simha Rashi).",
+    "analytical_steps": [
+      "Identify Leo as the first house.",
+      "Place the remaining signs in ascending order."
+    ],
+    "rules_applied": [
+      "Houses are filled in an anticlockwise direction."
+    ],
+    "conclusion": "The signs are placed in the respective houses based on the ascendant.",
+    "timestamp": "00:03:12",
+    "source": {
+      "sequence_number": 22,
+      "video_id": "SHmlLfohc_I",
+      "video_url": "https://www.youtube.com/watch?v=SHmlLfohc_I",
+      "timestamp": "00:03:12"
+    }
+  },
+  {
+    "case_id": "CASE-005",
+    "example_title": "Placement of Signs with Pisces Ascendant",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Ascendant is Pisces (Meena Rashi).",
+    "analytical_steps": [
+      "Identify Pisces as the first house.",
+      "Place the remaining signs in ascending order."
+    ],
+    "rules_applied": [
+      "Houses are filled in an anticlockwise direction."
+    ],
+    "conclusion": "The signs are placed in the respective houses based on the ascendant.",
+    "timestamp": "00:04:30",
+    "source": {
+      "sequence_number": 22,
+      "video_id": "SHmlLfohc_I",
+      "video_url": "https://www.youtube.com/watch?v=SHmlLfohc_I",
+      "timestamp": "00:04:30"
+    }
+  },
+  {
+    "case_id": "CASE-006",
+    "example_title": "Identifying Houses with Leo Ascendant",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Ascendant is Leo (simha), which is sign number five.",
+    "analytical_steps": [
+      "Draw the South Indian birth chart format.",
+      "Locate sign number five for Leo.",
+      "Mark the first house based on the ascendant."
+    ],
+    "rules_applied": [
+      "House Assignment in South Indian Birth Chart"
+    ],
+    "conclusion": "The house containing Leo is identified as the first house, with subsequent houses marked accordingly.",
+    "timestamp": "00:01:53",
+    "source": {
+      "sequence_number": 23,
+      "video_id": "Z1ODswO3G_A",
+      "video_url": "https://www.youtube.com/watch?v=Z1ODswO3G_A",
+      "timestamp": "00:01:53"
+    }
+  },
+  {
+    "case_id": "CASE-007",
+    "example_title": "Birth Chart Analysis",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Date of birth: January 28th, 1935; Time of birth: 17:11:01; Place of birth: LNO, Uttar Pradesh, India.",
+    "analytical_steps": [
+      "Prepare North Indian and South Indian birth charts using the provided data.",
+      "Identify the positions of the ascendant and nine planets."
+    ],
+    "rules_applied": [
+      "Fixed positions of houses in North Indian format",
+      "Fixed positions of signs in South Indian format"
+    ],
+    "conclusion": "Both charts provide the same astrological insights despite their different presentations.",
+    "timestamp": "00:01:31",
+    "source": {
+      "sequence_number": 24,
+      "video_id": "PpNO8jAxnTw",
+      "video_url": "https://www.youtube.com/watch?v=PpNO8jAxnTw",
+      "timestamp": "00:01:31"
+    }
+  },
+  {
+    "case_id": "CASE-008",
+    "example_title": "Birth Chart Analysis",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Date of birth: January 28th, 1935; Time of birth: 17:11:01; Place of birth: lnno, Uttar Pradesh, India.",
+    "analytical_steps": [
+      "Identify the ascendant and the signs occupying each house.",
+      "Determine the Lords based on the signs."
+    ],
+    "rules_applied": [
+      "Identification of House Lords based on sign placements."
+    ],
+    "conclusion": "The Lords of the houses are Moon (1st), Sun (2nd), Mercury (3rd), Venus (4th), Mars (5th), Jupiter (6th), Saturn (7th & 8th), Jupiter (9th), Mars (10th), Venus (11th), Mercury (12th).",
+    "timestamp": "00:05:03",
+    "source": {
+      "sequence_number": 25,
+      "video_id": "R0jXfm3dpwI",
+      "video_url": "https://www.youtube.com/watch?v=R0jXfm3dpwI",
+      "timestamp": "00:05:03"
+    }
+  },
+  {
+    "case_id": "CASE-009",
+    "example_title": "Sun's Exaltation and Debilitation",
+    "category": "planetary_combination",
+    "origin": "video_provided",
+    "inputs": "Sun's position in Aries and Libra.",
+    "analytical_steps": [
+      "Identify Sun's exaltation in Aries up to 10 degrees.",
+      "Identify Sun's debilitation in Libra."
+    ],
+    "rules_applied": [
+      "Exaltation Rule",
+      "Debilitation Rule"
+    ],
+    "conclusion": "Sun is strong in Aries and weak in Libra.",
+    "timestamp": "00:01:28",
+    "source": {
+      "sequence_number": 27,
+      "video_id": "6S14DCj1b78",
+      "video_url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+      "timestamp": "00:01:28"
+    }
+  },
+  {
+    "case_id": "CASE-010",
+    "example_title": "Moon's Exaltation and Debilitation",
+    "category": "planetary_combination",
+    "origin": "video_provided",
+    "inputs": "Moon's position in Taurus and Scorpio.",
+    "analytical_steps": [
+      "Identify Moon's exaltation in Taurus up to 3 degrees.",
+      "Identify Moon's debilitation in Scorpio."
+    ],
+    "rules_applied": [
+      "Exaltation Rule",
+      "Debilitation Rule"
+    ],
+    "conclusion": "Moon is strong in Taurus and weak in Scorpio.",
+    "timestamp": "00:02:14",
+    "source": {
+      "sequence_number": 27,
+      "video_id": "6S14DCj1b78",
+      "video_url": "https://www.youtube.com/watch?v=6S14DCj1b78",
+      "timestamp": "00:02:14"
+    }
+  },
+  {
+    "case_id": "CASE-011",
+    "example_title": "Moon Combustion Example",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Sun at 10° in Gemini, Moon at 18° in Gemini.",
+    "analytical_steps": [
+      "Calculate the distance between Sun and Moon."
+    ],
+    "rules_applied": [
+      "Combustion distance for Moon."
+    ],
+    "conclusion": "Moon is combust as it is 8° away from the Sun.",
+    "timestamp": "00:03:00",
+    "source": {
+      "sequence_number": 29,
+      "video_id": "d-RedDHVuTQ",
+      "video_url": "https://www.youtube.com/watch?v=d-RedDHVuTQ",
+      "timestamp": "00:03:00"
+    }
+  },
+  {
+    "case_id": "CASE-012",
+    "example_title": "Mercury's Position Relative to the Sun",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Sun in the fourth house.",
+    "analytical_steps": [
+      "Check the position of Mercury in relation to the Sun."
+    ],
+    "rules_applied": [
+      "Retrograde Condition for Mercury"
+    ],
+    "conclusion": "Mercury can be in the third, fourth, or fifth house based on its distance from the Sun.",
+    "timestamp": "00:02:27",
+    "source": {
+      "sequence_number": 30,
+      "video_id": "XVNRmHhNsPI",
+      "video_url": "https://www.youtube.com/watch?v=XVNRmHhNsPI",
+      "timestamp": "00:02:27"
+    }
+  },
+  {
+    "case_id": "CASE-013",
+    "example_title": "Tkic Mitra of Sun",
+    "category": "planetary_combination",
+    "origin": "video_provided",
+    "inputs": "Sun placed in the 7th house.",
+    "analytical_steps": [
+      "Identify the houses from the 7th house.",
+      "Determine which planets are in the 2nd, 3rd, 4th, 10th, 11th, and 12th houses."
+    ],
+    "rules_applied": [
+      "Tkic Mitra Identification"
+    ],
+    "conclusion": "Venus, Mercury, Saturn, Moon, and Jupiter are Tkic Mitra of the Sun.",
+    "timestamp": "00:04:27",
+    "source": {
+      "sequence_number": 31,
+      "video_id": "A6z6D4UMtcs",
+      "video_url": "https://www.youtube.com/watch?v=A6z6D4UMtcs",
+      "timestamp": "00:04:27"
+    }
+  },
+  {
+    "case_id": "CASE-014",
+    "example_title": "Puncha Mitra Analysis for Sun",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Birth chart of Sun with relationships to Moon, Mars, Mercury, Jupiter, Venus, and Saturn.",
+    "analytical_steps": [
+      "Identify Neric and Talic relationships for each planet.",
+      "Classify each planet as Adhi Mitra, Sum, or Adhi Shatru."
+    ],
+    "rules_applied": [
+      "Classification of Planets"
+    ],
+    "conclusion": "The relationships indicate how each planet will influence Sun in the horoscope.",
+    "timestamp": "00:04:46",
+    "source": {
+      "sequence_number": 32,
+      "video_id": "cAaR2WJfZPc",
+      "video_url": "https://www.youtube.com/watch?v=cAaR2WJfZPc",
+      "timestamp": "00:04:46"
+    }
+  },
+  {
+    "case_id": "CASE-015",
+    "example_title": "Characteristics of Lagna Aries",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Lagna in Aries",
+    "analytical_steps": [
+      "Identify the Lagna as Aries.",
+      "Analyze traits associated with fire signs."
+    ],
+    "rules_applied": [
+      "Zodiac Signs in the First House"
+    ],
+    "conclusion": "The person is energetic, confident, and possesses leadership skills.",
+    "timestamp": "00:03:39",
+    "source": {
+      "sequence_number": 34,
+      "video_id": "bKIAAB6DnKA",
+      "video_url": "https://www.youtube.com/watch?v=bKIAAB6DnKA",
+      "timestamp": "00:03:39"
+    }
+  },
+  {
+    "case_id": "CASE-016",
+    "example_title": "Characteristics of Lagna Taurus",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Lagna in Taurus",
+    "analytical_steps": [
+      "Identify the Lagna as Taurus.",
+      "Analyze traits associated with earth signs."
+    ],
+    "rules_applied": [
+      "Zodiac Signs in the First House"
+    ],
+    "conclusion": "The person is practical, systematic, and exhibits patience.",
+    "timestamp": "00:04:40",
+    "source": {
+      "sequence_number": 34,
+      "video_id": "bKIAAB6DnKA",
+      "video_url": "https://www.youtube.com/watch?v=bKIAAB6DnKA",
+      "timestamp": "00:04:40"
+    }
+  },
+  {
+    "case_id": "CASE-017",
+    "example_title": "Sun's Placement Impact",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Sun in the first house.",
+    "analytical_steps": [
+      "Identify Sun's placement in the first house.",
+      "Assess personality traits based on Sun's characteristics."
+    ],
+    "rules_applied": [
+      "Sun's Influence in First House"
+    ],
+    "conclusion": "The individual may exhibit dominating and authoritative traits.",
+    "timestamp": "00:02:28",
+    "source": {
+      "sequence_number": 35,
+      "video_id": "N1sQGCPJiBA",
+      "video_url": "https://www.youtube.com/watch?v=N1sQGCPJiBA",
+      "timestamp": "00:02:28"
+    }
+  },
+  {
+    "case_id": "CASE-018",
+    "example_title": "Moon's Placement Impact",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Moon in the first house.",
+    "analytical_steps": [
+      "Identify Moon's placement in the first house.",
+      "Assess emotional traits based on Moon's characteristics."
+    ],
+    "rules_applied": [
+      "Moon's Influence in First House"
+    ],
+    "conclusion": "The individual may be kind-hearted and imaginative but may experience mood swings.",
+    "timestamp": "00:05:55",
+    "source": {
+      "sequence_number": 35,
+      "video_id": "N1sQGCPJiBA",
+      "video_url": "https://www.youtube.com/watch?v=N1sQGCPJiBA",
+      "timestamp": "00:05:55"
+    }
+  },
+  {
+    "case_id": "CASE-019",
+    "example_title": "Mars' Placement Impact",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Mars in the first house.",
+    "analytical_steps": [
+      "Identify Mars' placement in the first house.",
+      "Assess energetic traits based on Mars' characteristics."
+    ],
+    "rules_applied": [
+      "Mars' Influence in First House"
+    ],
+    "conclusion": "The individual may be energetic and independent but may also be hot-tempered.",
+    "timestamp": "00:07:13",
+    "source": {
+      "sequence_number": 35,
+      "video_id": "N1sQGCPJiBA",
+      "video_url": "https://www.youtube.com/watch?v=N1sQGCPJiBA",
+      "timestamp": "00:07:13"
+    }
+  },
+  {
+    "case_id": "CASE-020",
+    "example_title": "Saturn's Influence on Personality",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Saturn in the first house with Lagna as 10.",
+    "analytical_steps": [
+      "Identify Lagna position.",
+      "Assess Saturn's placement."
+    ],
+    "rules_applied": [
+      "Saturn acts beneficially."
+    ],
+    "conclusion": "The individual is likely to have a serious and disciplined personality.",
+    "timestamp": "00:02:40",
+    "source": {
+      "sequence_number": 37,
+      "video_id": "7QnQEq_J5N0",
+      "video_url": "https://www.youtube.com/watch?v=7QnQEq_J5N0",
+      "timestamp": "00:02:40"
+    }
+  },
+  {
+    "case_id": "CASE-021",
+    "example_title": "Rahu's Unpredictability",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Rahu in the first house with Lagna as 3.",
+    "analytical_steps": [
+      "Identify Lagna position.",
+      "Assess Rahu's placement."
+    ],
+    "rules_applied": [
+      "Rahu acts negatively."
+    ],
+    "conclusion": "The individual may exhibit unpredictable behavior and health issues.",
+    "timestamp": "00:04:06",
+    "source": {
+      "sequence_number": 37,
+      "video_id": "7QnQEq_J5N0",
+      "video_url": "https://www.youtube.com/watch?v=7QnQEq_J5N0",
+      "timestamp": "00:04:06"
+    }
+  },
+  {
+    "case_id": "CASE-022",
+    "example_title": "Ketu's Positive Influence",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Ketu in the first house with Lagna as 5.",
+    "analytical_steps": [
+      "Identify Lagna position.",
+      "Assess Ketu's placement."
+    ],
+    "rules_applied": [
+      "Ketu acts beneficially."
+    ],
+    "conclusion": "The individual may be wealthy and intellectually inclined.",
+    "timestamp": "00:05:31",
+    "source": {
+      "sequence_number": 37,
+      "video_id": "7QnQEq_J5N0",
+      "video_url": "https://www.youtube.com/watch?v=7QnQEq_J5N0",
+      "timestamp": "00:05:31"
+    }
+  },
+  {
+    "case_id": "CASE-023",
+    "example_title": "Influence of Benefics on Speaking Skills",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Second house influenced by benefics.",
+    "analytical_steps": [
+      "Identify the planets influencing the second house.",
+      "Evaluate their nature (benefic or malefic)."
+    ],
+    "rules_applied": [
+      "Benefic influence leads to good speaking skills."
+    ],
+    "conclusion": "The person possesses good speaking skills and communicates politely.",
+    "timestamp": "00:01:43",
+    "source": {
+      "sequence_number": 38,
+      "video_id": "DRTntqD0wgA",
+      "video_url": "https://www.youtube.com/watch?v=DRTntqD0wgA",
+      "timestamp": "00:01:43"
+    }
+  },
+  {
+    "case_id": "CASE-024",
+    "example_title": "Impact of Planetary Placement in Third House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Presence of Jupiter, Sun, Mars, or Saturn in the third house.",
+    "analytical_steps": [
+      "Identify the planets in the third house",
+      "Evaluate their significance based on traditional interpretations"
+    ],
+    "rules_applied": [
+      "Favorable Occupation of Third House"
+    ],
+    "conclusion": "Sun, Mars, or Saturn yield better results than Jupiter in the third house.",
+    "timestamp": "00:03:06",
+    "source": {
+      "sequence_number": 42,
+      "video_id": "TdwdlB2n2fs",
+      "video_url": "https://www.youtube.com/watch?v=TdwdlB2n2fs",
+      "timestamp": "00:03:06"
+    }
+  },
+  {
+    "case_id": "CASE-025",
+    "example_title": "Rahu's Impact on Relocation",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Rahu in Fourth House",
+    "analytical_steps": [
+      "Identify placement of Rahu",
+      "Analyze family dynamics",
+      "Assess potential for relocation"
+    ],
+    "rules_applied": [
+      "Rahu's Influence on Family Life"
+    ],
+    "conclusion": "The individual may need to relocate for work, impacting family relationships.",
+    "timestamp": "00:00:59",
+    "source": {
+      "sequence_number": 52,
+      "video_id": "0xCzbyQr1PM",
+      "video_url": "https://www.youtube.com/watch?v=0xCzbyQr1PM",
+      "timestamp": "00:00:59"
+    }
+  },
+  {
+    "case_id": "CASE-026",
+    "example_title": "Ketu's Financial Independence",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Ketu in Fourth House",
+    "analytical_steps": [
+      "Identify placement of Ketu",
+      "Evaluate marital financial dynamics"
+    ],
+    "rules_applied": [
+      "Ketu's Influence on Independence"
+    ],
+    "conclusion": "The couple may prefer to keep their finances separate.",
+    "timestamp": "00:02:31",
+    "source": {
+      "sequence_number": 52,
+      "video_id": "0xCzbyQr1PM",
+      "video_url": "https://www.youtube.com/watch?v=0xCzbyQr1PM",
+      "timestamp": "00:02:31"
+    }
+  },
+  {
+    "case_id": "CASE-027",
+    "example_title": "Jupiter in Fifth House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Jupiter in the fifth house.",
+    "analytical_steps": [
+      "Assess the condition of Jupiter.",
+      "Evaluate the implications for education and children."
+    ],
+    "rules_applied": [
+      "Jupiter in favorable condition yields positive results."
+    ],
+    "conclusion": "The individual is likely to pursue higher education and have wise children.",
+    "timestamp": "00:01:32",
+    "source": {
+      "sequence_number": 56,
+      "video_id": "jIbiF6GzG2M",
+      "video_url": "https://www.youtube.com/watch?v=jIbiF6GzG2M",
+      "timestamp": "00:01:32"
+    }
+  },
+  {
+    "case_id": "CASE-028",
+    "example_title": "Venus in Fifth House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Venus in the fifth house.",
+    "analytical_steps": [
+      "Check the condition of Venus.",
+      "Determine potential for success in entertainment."
+    ],
+    "rules_applied": [
+      "Venus in favorable condition indicates talent and creativity."
+    ],
+    "conclusion": "The individual may excel in artistic fields and have a joyful family life.",
+    "timestamp": "00:05:05",
+    "source": {
+      "sequence_number": 56,
+      "video_id": "jIbiF6GzG2M",
+      "video_url": "https://www.youtube.com/watch?v=jIbiF6GzG2M",
+      "timestamp": "00:05:05"
+    }
+  },
+  {
+    "case_id": "CASE-029",
+    "example_title": "Impact of Moon's Placement on Marriage",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Moon's placement in the seventh house.",
+    "analytical_steps": [
+      "Evaluate the strength of the Moon.",
+      "Assess the implications for marriage and partnerships."
+    ],
+    "rules_applied": [
+      "Moon's Placement in Seventh House"
+    ],
+    "conclusion": "A strong Moon leads to a happy married life, while a weak Moon results in challenges.",
+    "timestamp": "00:02:45",
+    "source": {
+      "sequence_number": 66,
+      "video_id": "tPAKd8s9V4U",
+      "video_url": "https://www.youtube.com/watch?v=tPAKd8s9V4U",
+      "timestamp": "00:02:45"
+    }
+  },
+  {
+    "case_id": "CASE-030",
+    "example_title": "Mercury in Seventh House Analysis",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Mercury in the seventh house of a birth chart.",
+    "analytical_steps": [
+      "Identify the placement of Mercury.",
+      "Evaluate the condition of Mercury (afflicted or well-placed).",
+      "Analyze the implications for marriage and partnerships."
+    ],
+    "rules_applied": [
+      "Mercury's Influence on Relationships"
+    ],
+    "conclusion": "A well-placed Mercury in the seventh house indicates a harmonious relationship, while an afflicted Mercury suggests potential issues.",
+    "timestamp": "00:04:01",
+    "source": {
+      "sequence_number": 68,
+      "video_id": "wFfpQSn6km8",
+      "video_url": "https://www.youtube.com/watch?v=wFfpQSn6km8",
+      "timestamp": "00:04:01"
+    }
+  },
+  {
+    "case_id": "CASE-031",
+    "example_title": "Positive Outcomes of Jupiter in Seventh House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Jupiter in the seventh house, not afflicted or debilitated.",
+    "analytical_steps": [
+      "Identify Jupiter's placement",
+      "Assess its condition"
+    ],
+    "rules_applied": [
+      "Condition of Jupiter"
+    ],
+    "conclusion": "The individual experiences a happy marriage and successful partnerships.",
+    "timestamp": "00:03:29",
+    "source": {
+      "sequence_number": 69,
+      "video_id": "hj5NkrIK3UY",
+      "video_url": "https://www.youtube.com/watch?v=hj5NkrIK3UY",
+      "timestamp": "00:03:29"
+    }
+  },
+  {
+    "case_id": "CASE-032",
+    "example_title": "Positive Outcomes of Venus in Seventh House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Male with Venus in the seventh house.",
+    "analytical_steps": [
+      "Evaluate the placement of Venus.",
+      "Assess the individual's social nature and relationship dynamics."
+    ],
+    "rules_applied": [
+      "Well-Placed Venus"
+    ],
+    "conclusion": "The individual enjoys a happy and fulfilling married life.",
+    "timestamp": "00:04:05",
+    "source": {
+      "sequence_number": 70,
+      "video_id": "GliChnTQMtA",
+      "video_url": "https://www.youtube.com/watch?v=GliChnTQMtA",
+      "timestamp": "00:04:05"
+    }
+  },
+  {
+    "case_id": "CASE-033",
+    "example_title": "Marriage Dynamics with Saturn in 7th House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Saturn in the 7th house.",
+    "analytical_steps": [
+      "Identify Saturn's placement.",
+      "Analyze its aspects to other houses."
+    ],
+    "rules_applied": [
+      "Saturn's influence on marriage dynamics."
+    ],
+    "conclusion": "The couple will have a mature and responsible approach to their marriage.",
+    "timestamp": "00:00:09",
+    "source": {
+      "sequence_number": 71,
+      "video_id": "B8lRjIghcuM",
+      "video_url": "https://www.youtube.com/watch?v=B8lRjIghcuM",
+      "timestamp": "00:00:09"
+    }
+  },
+  {
+    "case_id": "CASE-034",
+    "example_title": "Health Issues from Afflicted Moon",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Moon placed in the eighth house and afflicted.",
+    "analytical_steps": [
+      "Identify the Moon's condition in the eighth house.",
+      "Assess health implications based on affliction."
+    ],
+    "rules_applied": [
+      "Afflicted Moon in Eighth House"
+    ],
+    "conclusion": "The individual may suffer from serious health problems in childhood.",
+    "timestamp": "00:01:10",
+    "source": {
+      "sequence_number": 75,
+      "video_id": "mZNv6UUe4I4",
+      "video_url": "https://www.youtube.com/watch?v=mZNv6UUe4I4",
+      "timestamp": "00:01:10"
+    }
+  },
+  {
+    "case_id": "CASE-035",
+    "example_title": "Impact of Mars in Eighth House on Relationships",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Mars in the eighth house.",
+    "analytical_steps": [
+      "Identify Mars's placement in the eighth house.",
+      "Analyze aspects to the second and third houses.",
+      "Evaluate the implications for family and spouse."
+    ],
+    "rules_applied": [
+      "Mangal Dosh considerations."
+    ],
+    "conclusion": "The individual may exhibit dominating behavior and harsh communication, affecting relationships.",
+    "timestamp": "00:02:55",
+    "source": {
+      "sequence_number": 76,
+      "video_id": "9D5XGBM14jI",
+      "video_url": "https://www.youtube.com/watch?v=9D5XGBM14jI",
+      "timestamp": "00:02:55"
+    }
+  },
+  {
+    "case_id": "CASE-036",
+    "example_title": "Behavioral Traits of Individuals with Rahu in Eighth House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Rahu in eighth house",
+    "analytical_steps": [
+      "Identify the placement of Rahu.",
+      "Analyze the implications of the eighth house."
+    ],
+    "rules_applied": [
+      "Rahu and Ketu Placement Rule"
+    ],
+    "conclusion": "Individuals may exhibit a calm demeanor but can become aggressive and manipulative when provoked.",
+    "timestamp": "00:04:22",
+    "source": {
+      "sequence_number": 81,
+      "video_id": "H81uFkA3aA0",
+      "video_url": "https://www.youtube.com/watch?v=H81uFkA3aA0",
+      "timestamp": "00:04:22"
+    }
+  },
+  {
+    "case_id": "CASE-037",
+    "example_title": "Influence of Rahu in 9th House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Rahu in the 9th house",
+    "analytical_steps": [
+      "Identify characteristics of Rahu.",
+      "Analyze the implications of the 9th house."
+    ],
+    "rules_applied": [
+      "Rahu and Ketu placement rule."
+    ],
+    "conclusion": "Individuals may pursue unconventional paths in spirituality and may challenge traditional beliefs.",
+    "timestamp": "00:03:01",
+    "source": {
+      "sequence_number": 91,
+      "video_id": "ag4VHwEit3M",
+      "video_url": "https://www.youtube.com/watch?v=ag4VHwEit3M",
+      "timestamp": "00:03:01"
+    }
+  },
+  {
+    "case_id": "CASE-038",
+    "example_title": "Assessing Career Potential through the 10th House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Analysis of the 10th house and its planetary influences.",
+    "analytical_steps": [
+      "Identify the planets in the 10th house",
+      "Evaluate the strength of the 10th lord"
+    ],
+    "rules_applied": [
+      "Influence of benefic planets on the 10th house"
+    ],
+    "conclusion": "A strong 10th house indicates a successful career and good financial position.",
+    "timestamp": "00:04:10",
+    "source": {
+      "sequence_number": 93,
+      "video_id": "v0rmdzWeuEc",
+      "video_url": "https://www.youtube.com/watch?v=v0rmdzWeuEc",
+      "timestamp": "00:04:10"
+    }
+  },
+  {
+    "case_id": "CASE-039",
+    "example_title": "Career Paths for Venus in 10th House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Venus in 10th house.",
+    "analytical_steps": [
+      "Identify Venus's placement.",
+      "Analyze the characteristics of the 10th house."
+    ],
+    "rules_applied": [
+      "Venus's benefic nature."
+    ],
+    "conclusion": "Individuals may excel in careers related to luxury, arts, and social services.",
+    "timestamp": "00:02:51",
+    "source": {
+      "sequence_number": 99,
+      "video_id": "NMRbP5LrKac",
+      "video_url": "https://www.youtube.com/watch?v=NMRbP5LrKac",
+      "timestamp": "00:02:51"
+    }
+  },
+  {
+    "case_id": "CASE-040",
+    "example_title": "Professional Success with Saturn in Tenth House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Saturn in the tenth house.",
+    "analytical_steps": [
+      "Analyze Saturn's placement and aspects.",
+      "Evaluate the individual's professional life."
+    ],
+    "rules_applied": [
+      "Saturn's influence on discipline and hard work."
+    ],
+    "conclusion": "Individuals with Saturn in the tenth house often achieve professional success through dedication.",
+    "timestamp": "00:03:00",
+    "source": {
+      "sequence_number": 100,
+      "video_id": "YrKig3plEQY",
+      "video_url": "https://www.youtube.com/watch?v=YrKig3plEQY",
+      "timestamp": "00:03:00"
+    }
+  },
+  {
+    "case_id": "CASE-041",
+    "example_title": "Career Choices with Ketu in 10th House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Ketu in 10th house.",
+    "analytical_steps": [
+      "Analyze Ketu's characteristics.",
+      "Evaluate the 10th house's significance."
+    ],
+    "rules_applied": [
+      "Ketu's influence on career decisions."
+    ],
+    "conclusion": "Individuals may find it challenging to stick to one profession and may experience financial instability.",
+    "timestamp": "00:02:48",
+    "source": {
+      "sequence_number": 102,
+      "video_id": "v-tJ_MWU5BM",
+      "video_url": "https://www.youtube.com/watch?v=v-tJ_MWU5BM",
+      "timestamp": "00:02:48"
+    }
+  },
+  {
+    "case_id": "CASE-042",
+    "example_title": "Impact of Planets in the Eleventh House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Presence of multiple planets in the eleventh house.",
+    "analytical_steps": [
+      "Evaluate the number of planets in the eleventh house.",
+      "Assess the nature of these planets (benefic or malefic)."
+    ],
+    "rules_applied": [
+      "Profit and Gains from the Eleventh House"
+    ],
+    "conclusion": "More planets in the eleventh house with less malefic influence indicate greater profits.",
+    "timestamp": "00:03:10",
+    "source": {
+      "sequence_number": 103,
+      "video_id": "mougbG_vsrQ",
+      "video_url": "https://www.youtube.com/watch?v=mougbG_vsrQ",
+      "timestamp": "00:03:10"
+    }
+  },
+  {
+    "case_id": "CASE-043",
+    "example_title": "Government Job with Sun in Eleventh House",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Sun placed in the Eleventh House",
+    "analytical_steps": [
+      "Analyze the Sun's characteristics.",
+      "Evaluate the Eleventh House significations."
+    ],
+    "rules_applied": [
+      "Sun's placement yields gains."
+    ],
+    "conclusion": "The individual may achieve a high position in government or earn from government projects.",
+    "timestamp": "00:04:25",
+    "source": {
+      "sequence_number": 104,
+      "video_id": "PT5aPcZsSbY",
+      "video_url": "https://www.youtube.com/watch?v=PT5aPcZsSbY",
+      "timestamp": "00:04:25"
+    }
+  },
+  {
+    "case_id": "CASE-044",
+    "example_title": "Moon in 11th House with Taurus Ascendant",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Ascendant Taurus, Moon in 11th house.",
+    "analytical_steps": [
+      "Analyze the 11th house for gains and social networks.",
+      "Examine the Moon's aspects on the 5th house."
+    ],
+    "rules_applied": [
+      "Well-placed Moon benefits.",
+      "Influence of Moon on emotional well-being."
+    ],
+    "conclusion": "The native achieves success and emotional fulfillment through social networks.",
+    "timestamp": "00:05:54",
+    "source": {
+      "sequence_number": 105,
+      "video_id": "3XIIldGIpSI",
+      "video_url": "https://www.youtube.com/watch?v=3XIIldGIpSI",
+      "timestamp": "00:05:54"
+    }
+  },
+  {
+    "case_id": "CASE-045",
+    "example_title": "Analysis of Pandit Jawaharlal Nehru's Chart",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Birth chart of Pandit Jawaharlal Nehru.",
+    "analytical_steps": [
+      "Identified Lagna as Cancer.",
+      "Analyzed placements of Mars and Jupiter."
+    ],
+    "rules_applied": [
+      "Functional benefics and their impact."
+    ],
+    "conclusion": "Nehru had a strong Lagna and benefic placements leading to positive outcomes despite challenges.",
+    "timestamp": "00:10:11",
+    "source": {
+      "sequence_number": 117,
+      "video_id": "DGyx29soh7E",
+      "video_url": "https://www.youtube.com/watch?v=DGyx29soh7E",
+      "timestamp": "00:10:11"
+    }
+  },
+  {
+    "case_id": "CASE-046",
+    "example_title": "Venus as Kendra Lord for Aries Ascendant",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Aries Ascendant with Venus ruling the seventh house.",
+    "analytical_steps": [
+      "Identify Venus as the lord of the seventh house.",
+      "Assess its placement in Kendra houses."
+    ],
+    "rules_applied": [
+      "Kendra lords behave as neutrals."
+    ],
+    "conclusion": "Venus behaves neutrally, providing favorable results when placed in Kendra houses.",
+    "timestamp": "00:03:15",
+    "source": {
+      "sequence_number": 120,
+      "video_id": "kLvypTx8o5A",
+      "video_url": "https://www.youtube.com/watch?v=kLvypTx8o5A",
+      "timestamp": "00:03:15"
+    }
+  },
+  {
+    "case_id": "CASE-047",
+    "example_title": "Budh-Aditya Yoga",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Mercury and Sun placed together in a house.",
+    "analytical_steps": [
+      "Identify the house where Mercury and Sun are placed.",
+      "Analyze the implications of this placement."
+    ],
+    "rules_applied": [
+      "Formation of yogas through conjunction."
+    ],
+    "conclusion": "This yoga can lead to favorable outcomes in the individual's life.",
+    "timestamp": "00:01:14",
+    "source": {
+      "sequence_number": 121,
+      "video_id": "v9GvoB5KK6k",
+      "video_url": "https://www.youtube.com/watch?v=v9GvoB5KK6k",
+      "timestamp": "00:01:14"
+    }
+  },
+  {
+    "case_id": "CASE-048",
+    "example_title": "Example of Gaj Kesari Yoga Formation",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Moon in 4th house, Jupiter in 10th house.",
+    "analytical_steps": [
+      "Identify the positions of Moon and Jupiter.",
+      "Check if they are in Kendra from each other."
+    ],
+    "rules_applied": [
+      "Formation of Gaj Kesari Yoga"
+    ],
+    "conclusion": "Gaj Kesari Yoga is formed.",
+    "timestamp": "00:04:10",
+    "source": {
+      "sequence_number": 123,
+      "video_id": "HEDFM4XgxpM",
+      "video_url": "https://www.youtube.com/watch?v=HEDFM4XgxpM",
+      "timestamp": "00:04:10"
+    }
+  },
+  {
+    "case_id": "CASE-049",
+    "example_title": "Strong Gajkesari Yoga",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Jupiter at 9°, Moon at 11° in the 5th house.",
+    "analytical_steps": [
+      "Check the conjunction of Jupiter and Moon.",
+      "Evaluate aspects from benefic planets."
+    ],
+    "rules_applied": [
+      "Effectiveness of Gajkesari Yoga",
+      "Strength of dispositor"
+    ],
+    "conclusion": "This configuration yields strong results in life.",
+    "timestamp": "00:02:29",
+    "source": {
+      "sequence_number": 125,
+      "video_id": "JEuroO1STQw",
+      "video_url": "https://www.youtube.com/watch?v=JEuroO1STQw",
+      "timestamp": "00:02:29"
+    }
+  },
+  {
+    "case_id": "CASE-050",
+    "example_title": "Mahatma Gandhi's Birth Chart Analysis",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Birth chart of Mahatma Gandhi with Libra ascendant.",
+    "analytical_steps": [
+      "Identify the lords of the center and trine houses.",
+      "Check for relationships between these lords."
+    ],
+    "rules_applied": [
+      "Formation of Rajyoga through conjunctions and aspects."
+    ],
+    "conclusion": "Presence of multiple Rajyogas confirms Gandhi's leadership and recognition.",
+    "timestamp": "00:12:23",
+    "source": {
+      "sequence_number": 129,
+      "video_id": "_-_Czfl-tQI",
+      "video_url": "https://www.youtube.com/watch?v=_-_Czfl-tQI",
+      "timestamp": "00:12:23"
+    }
+  },
+  {
+    "case_id": "CASE-051",
+    "example_title": "Example of Harsha Vipreet Rajyoga",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Cancer ascendant, Jupiter in the eighth house, Mars in the eighth house.",
+    "analytical_steps": [
+      "Identify the sixth lord and its placement.",
+      "Check for afflictions from malefic planets."
+    ],
+    "rules_applied": [
+      "Formation of Harsha Vipreet Rajyoga"
+    ],
+    "conclusion": "Harsha Vipreet Rajyoga is formed leading to positive outcomes.",
+    "timestamp": "00:02:04",
+    "source": {
+      "sequence_number": 131,
+      "video_id": "JQPscBu7Ucg",
+      "video_url": "https://www.youtube.com/watch?v=JQPscBu7Ucg",
+      "timestamp": "00:02:04"
+    }
+  },
+  {
+    "case_id": "CASE-052",
+    "example_title": "Example of Saral Vipreet Rajyoga",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Sagittarius ascendant, Moon in the sixth house, Saturn in the sixth house.",
+    "analytical_steps": [
+      "Identify the eighth lord and its placement.",
+      "Check for afflictions."
+    ],
+    "rules_applied": [
+      "Formation of Saral Vipreet Rajyoga"
+    ],
+    "conclusion": "Saral Vipreet Rajyoga is formed leading to easier life circumstances.",
+    "timestamp": "00:07:21",
+    "source": {
+      "sequence_number": 131,
+      "video_id": "JQPscBu7Ucg",
+      "video_url": "https://www.youtube.com/watch?v=JQPscBu7Ucg",
+      "timestamp": "00:07:21"
+    }
+  },
+  {
+    "case_id": "CASE-053",
+    "example_title": "Example of Vimal Vipreet Rajyoga",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Capricorn ascendant, Saturn in the second house, Jupiter in the sixth house.",
+    "analytical_steps": [
+      "Identify the twelfth lord and its placement.",
+      "Check for afflictions."
+    ],
+    "rules_applied": [
+      "Formation of Vimal Vipreet Rajyoga"
+    ],
+    "conclusion": "Vimal Vipreet Rajyoga is formed leading to protection from losses.",
+    "timestamp": "00:10:28",
+    "source": {
+      "sequence_number": 131,
+      "video_id": "JQPscBu7Ucg",
+      "video_url": "https://www.youtube.com/watch?v=JQPscBu7Ucg",
+      "timestamp": "00:10:28"
+    }
+  },
+  {
+    "case_id": "CASE-054",
+    "example_title": "Cancellation of Sun's Debilitation",
+    "category": "birth_chart",
+    "origin": "video_provided",
+    "inputs": "Sun placed in Libra (debilitated) in the 5th house.",
+    "analytical_steps": [
+      "Identify the lord of the house where Sun is placed (Venus).",
+      "Check if Venus is in Kendra from the Moon."
+    ],
+    "rules_applied": [
+      "Cancellation of debilitation rule."
+    ],
+    "conclusion": "If Venus is in Kendra from the Moon, Sun's debilitation will be canceled, leading to good results.",
+    "timestamp": "00:05:04",
+    "source": {
+      "sequence_number": 133,
+      "video_id": "QUqqelTAn28",
+      "video_url": "https://www.youtube.com/watch?v=QUqqelTAn28",
+      "timestamp": "00:05:04"
+    }
+  }
+]

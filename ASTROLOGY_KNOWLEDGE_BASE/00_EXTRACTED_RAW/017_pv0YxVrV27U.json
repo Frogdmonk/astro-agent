@@ -1,0 +1,276 @@
+{
+  "video_metadata": {
+    "sequence_number": 17,
+    "video_id": "pv0YxVrV27U",
+    "title": "Vedic Astrology Classes - 17",
+    "url": "https://www.youtube.com/watch?v=pv0YxVrV27U",
+    "duration_seconds": 251,
+    "duration_formatted": "00:04:11",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 55000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 48,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Characteristics of Zodiac Signs in Vedic Astrology",
+  "subtopics": [
+    "Day and Night Zodiac Signs",
+    "Dvipad and Chatushpad Zodiac Signs",
+    "Jal (Water) Zodiac Signs",
+    "Prishtoday and Shishoday Zodiac Signs",
+    "Ubhayoday Zodiac Signs"
+  ],
+  "prerequisite_concepts": [
+    "Understanding of Zodiac Signs",
+    "Basic Vedic Astrology Terminology"
+  ],
+  "domains_covered": [
+    "Zodiac Sign Characteristics",
+    "Astrological Timing"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Day Zodiac Signs",
+      "domain": "Zodiac Sign Characteristics",
+      "definition": "Zodiac signs that are stronger during the daytime.",
+      "detailed_explanation": "Day zodiac signs are those that exhibit more strength and influence when the sun is above the horizon.",
+      "fundamental_principles": [
+        "Daytime is defined as the period between sunrise and sunset."
+      ],
+      "rules_and_conditions": [
+        "Day zodiac signs include 5, 6, 7, 8, 11, and 12."
+      ],
+      "astrological_significance": "These signs are believed to have more positive attributes during the day.",
+      "practical_applications": [
+        "Used in determining auspicious timings for activities."
+      ],
+      "related_concepts": [
+        "Night Zodiac Signs"
+      ],
+      "exceptions_and_limitations": "",
+      "instructor_examples": [],
+      "important_observations": "",
+      "common_mistakes": "",
+      "timestamp": "00:00:50"
+    },
+    {
+      "concept_name": "Night Zodiac Signs",
+      "domain": "Zodiac Sign Characteristics",
+      "definition": "Zodiac signs that are stronger during the nighttime.",
+      "detailed_explanation": "Night zodiac signs are those that exhibit more strength and influence when the sun is below the horizon.",
+      "fundamental_principles": [
+        "Nighttime is defined as the period from sunset until the next sunrise."
+      ],
+      "rules_and_conditions": [
+        "Night zodiac signs include 1, 2, 3, 4, 9, and 10."
+      ],
+      "astrological_significance": "These signs are believed to have more positive attributes during the night.",
+      "practical_applications": [
+        "Used in determining auspicious timings for activities."
+      ],
+      "related_concepts": [
+        "Day Zodiac Signs"
+      ],
+      "exceptions_and_limitations": "",
+      "instructor_examples": [],
+      "important_observations": "",
+      "common_mistakes": "",
+      "timestamp": "00:01:03"
+    },
+    {
+      "concept_name": "Dvipad Zodiac Signs",
+      "domain": "Zodiac Sign Characteristics",
+      "definition": "Zodiac signs that have two legs.",
+      "detailed_explanation": "Dvipad zodiac signs are characterized by their representation of beings with two legs.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [
+        "Dvipad zodiac signs include 3, 6, 7, and the upper half of 11."
+      ],
+      "astrological_significance": "These signs are associated with certain traits and behaviors.",
+      "practical_applications": [],
+      "related_concepts": [
+        "Chatushpad Zodiac Signs"
+      ],
+      "exceptions_and_limitations": "",
+      "instructor_examples": [],
+      "important_observations": "",
+      "common_mistakes": "",
+      "timestamp": "00:01:57"
+    },
+    {
+      "concept_name": "Chatushpad Zodiac Signs",
+      "domain": "Zodiac Sign Characteristics",
+      "definition": "Zodiac signs that have four legs.",
+      "detailed_explanation": "Chatushpad zodiac signs are characterized by their representation of beings with four legs.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [
+        "Chatushpad zodiac signs include 1, 2, 5, and the upper half of 9 and 10."
+      ],
+      "astrological_significance": "These signs are associated with certain traits and behaviors.",
+      "practical_applications": [],
+      "related_concepts": [
+        "Dvipad Zodiac Signs"
+      ],
+      "exceptions_and_limitations": "",
+      "instructor_examples": [],
+      "important_observations": "",
+      "common_mistakes": "",
+      "timestamp": "00:02:02"
+    },
+    {
+      "concept_name": "Jal (Water) Zodiac Signs",
+      "domain": "Zodiac Sign Characteristics",
+      "definition": "Zodiac signs associated with water.",
+      "detailed_explanation": "Jal zodiac signs are those that are connected to the element of water.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [
+        "Jal zodiac signs include 4, 12, and the lower half of 10."
+      ],
+      "astrological_significance": "These signs are believed to embody fluidity and adaptability.",
+      "practical_applications": [],
+      "related_concepts": [],
+      "exceptions_and_limitations": "",
+      "instructor_examples": [],
+      "important_observations": "",
+      "common_mistakes": "",
+      "timestamp": "00:02:38"
+    },
+    {
+      "concept_name": "Prishtoday Zodiac Signs",
+      "domain": "Zodiac Sign Characteristics",
+      "definition": "Zodiac signs that rise from the lower half.",
+      "detailed_explanation": "Prishtoday zodiac signs refer to those that are associated with the lower half of the zodiac.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [
+        "Prishtoday zodiac signs include 1, 2, 4, and 10."
+      ],
+      "astrological_significance": "These signs are believed to have specific characteristics when rising.",
+      "practical_applications": [],
+      "related_concepts": [
+        "Shishoday Zodiac Signs"
+      ],
+      "exceptions_and_limitations": "",
+      "instructor_examples": [],
+      "important_observations": "",
+      "common_mistakes": "",
+      "timestamp": "00:02:54"
+    },
+    {
+      "concept_name": "Shishoday Zodiac Signs",
+      "domain": "Zodiac Sign Characteristics",
+      "definition": "Zodiac signs that rise from the upper half.",
+      "detailed_explanation": "Shishoday zodiac signs refer to those that are associated with the upper half of the zodiac.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [
+        "Shishoday zodiac signs include 5, 6, 7, and 11."
+      ],
+      "astrological_significance": "These signs are believed to have specific characteristics when rising.",
+      "practical_applications": [],
+      "related_concepts": [
+        "Prishtoday Zodiac Signs"
+      ],
+      "exceptions_and_limitations": "",
+      "instructor_examples": [],
+      "important_observations": "",
+      "common_mistakes": "",
+      "timestamp": "00:03:11"
+    },
+    {
+      "concept_name": "Ubhayoday Zodiac Signs",
+      "domain": "Zodiac Sign Characteristics",
+      "definition": "Zodiac signs that can rise from either half.",
+      "detailed_explanation": "Ubhayoday zodiac signs refer to those that can rise from both the upper and lower halves of the zodiac.",
+      "fundamental_principles": [],
+      "rules_and_conditions": [
+        "Ubhayoday zodiac signs include 3 and 12."
+      ],
+      "astrological_significance": "These signs are versatile in their characteristics.",
+      "practical_applications": [],
+      "related_concepts": [],
+      "exceptions_and_limitations": "",
+      "instructor_examples": [],
+      "important_observations": "",
+      "common_mistakes": "",
+      "timestamp": "00:03:21"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Introduction to different characteristics of zodiac signs.",
+      "first_factors_examined": [
+        "Day and Night characteristics",
+        "Dvipad and Chatushpad classifications",
+        "Jal (Water) associations"
+      ],
+      "relationships_considered": [
+        "How different signs relate to day and night",
+        "Physical characteristics of signs"
+      ],
+      "factor_combination_logic": "Combining characteristics based on their elemental and physical traits.",
+      "conclusion_derivation": "Understanding the strengths and weaknesses of each sign based on the time of day and physical attributes.",
+      "interpretation_modifiers": "Consideration of the specific context of the chart being analyzed.",
+      "exceptions_to_check": "",
+      "timestamp": "00:00:38"
+    }
+  ],
+  "rules": [],
+  "practical_examples": [],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Day Zodiac Signs",
+        "category": "Concept",
+        "description": "Zodiac signs that are stronger during the daytime.",
+        "timestamp": "00:00:50"
+      },
+      {
+        "name": "Night Zodiac Signs",
+        "category": "Concept",
+        "description": "Zodiac signs that are stronger during the nighttime.",
+        "timestamp": "00:01:03"
+      },
+      {
+        "name": "Dvipad Zodiac Signs",
+        "category": "Concept",
+        "description": "Zodiac signs that have two legs.",
+        "timestamp": "00:01:57"
+      },
+      {
+        "name": "Chatushpad Zodiac Signs",
+        "category": "Concept",
+        "description": "Zodiac signs that have four legs.",
+        "timestamp": "00:02:02"
+      },
+      {
+        "name": "Jal (Water) Zodiac Signs",
+        "category": "Concept",
+        "description": "Zodiac signs associated with water.",
+        "timestamp": "00:02:38"
+      },
+      {
+        "name": "Prishtoday Zodiac Signs",
+        "category": "Concept",
+        "description": "Zodiac signs that rise from the lower half.",
+        "timestamp": "00:02:54"
+      },
+      {
+        "name": "Shishoday Zodiac Signs",
+        "category": "Concept",
+        "description": "Zodiac signs that rise from the upper half.",
+        "timestamp": "00:03:11"
+      },
+      {
+        "name": "Ubhayoday Zodiac Signs",
+        "category": "Concept",
+        "description": "Zodiac signs that can rise from either half.",
+        "timestamp": "00:03:21"
+      }
+    ],
+    "relationships": []
+  },
+  "glossary_terms": [],
+  "potential_conflicts_or_exceptions": []
+}

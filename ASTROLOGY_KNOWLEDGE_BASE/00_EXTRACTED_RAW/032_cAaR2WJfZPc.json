@@ -1,0 +1,269 @@
+{
+  "video_metadata": {
+    "sequence_number": 32,
+    "video_id": "cAaR2WJfZPc",
+    "title": "Vedic Astrology Classes - 32",
+    "url": "https://www.youtube.com/watch?v=cAaR2WJfZPc",
+    "duration_seconds": 526,
+    "duration_formatted": "00:08:46",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 34000,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "en",
+    "segment_count": 136,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Identifying Strong and Weak Planets in a Birth Chart",
+  "subtopics": [
+    "Planetary Friendship",
+    "Puncha Mitra"
+  ],
+  "prerequisite_concepts": [
+    "Neric Mitra",
+    "Talic Mitra",
+    "Shatru"
+  ],
+  "domains_covered": [
+    "Vedic Astrology"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Puncha Mitra",
+      "domain": "Vedic Astrology",
+      "definition": "The classification of planets based on their friendship and enmity relationships in a horoscope.",
+      "detailed_explanation": "Puncha Mitra categorizes planets as friends (Mitra), fast friends (Adhi Mitra), neutral (Sum), enemies (Shatru), and hardcore enemies (Adhi Shatru) based on their relationships with each other in a birth chart.",
+      "fundamental_principles": [
+        "Neric Mitra indicates a friendly relationship.",
+        "Talic Mitra indicates a close friendship.",
+        "Shatru indicates enmity."
+      ],
+      "rules_and_conditions": [
+        "If a planet is both Neric Mitra and Talic Mitra, it is considered Adhi Mitra.",
+        "If a planet is Neric Shatru but Talic Mitra, it is considered Sum.",
+        "If a planet is Neric Shatru and Talic Shatru, it is considered Adhi Shatru."
+      ],
+      "astrological_significance": "Understanding these relationships helps predict the outcomes during planetary Dasha periods.",
+      "practical_applications": [
+        "Evaluating the strength of planets in a horoscope.",
+        "Predicting favorable or unfavorable results based on planetary relationships."
+      ],
+      "related_concepts": [
+        "Dasha",
+        "Planetary Aspects"
+      ],
+      "exceptions_and_limitations": "The effects can vary based on the overall chart context and other planetary placements.",
+      "instructor_examples": [
+        "Moon is Adhi Mitra of Sun in the given horoscope.",
+        "Mars is Sum for Sun in the given horoscope."
+      ],
+      "important_observations": "Planets placed with or aspected by friends become stronger and can yield better results.",
+      "common_mistakes": "Misinterpreting the relationships without considering the full context of the horoscope.",
+      "timestamp": "00:00:40"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Identifying the relationships between planets in a birth chart.",
+      "first_factors_examined": [
+        "Neric Mitra",
+        "Talic Mitra",
+        "Shatru"
+      ],
+      "relationships_considered": [
+        "Friendship",
+        "Enmity"
+      ],
+      "factor_combination_logic": "Combining the classifications of planets to determine their overall influence.",
+      "conclusion_derivation": "The nature of the relationships dictates the expected outcomes during planetary Dasha.",
+      "interpretation_modifiers": "The strength of a planet can be enhanced or diminished based on its relationships.",
+      "exceptions_to_check": "Consider the overall chart context and other planetary influences.",
+      "timestamp": "00:00:40"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Classification of Planets",
+      "domain": "Vedic Astrology",
+      "description": "Planets are classified based on their relationships with each other.",
+      "conditions": [
+        "Neric Mitra and Talic Mitra lead to Adhi Mitra.",
+        "Neric Shatru and Talic Mitra lead to Sum.",
+        "Neric Shatru and Talic Shatru lead to Adhi Shatru."
+      ],
+      "interpretation": "These classifications affect the strength and influence of planets in a horoscope.",
+      "exceptions": [
+        "The overall chart context may alter the expected outcomes."
+      ],
+      "dependencies": [
+        "Understanding of planetary relationships."
+      ],
+      "timestamp": "00:00:40"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Puncha Mitra Analysis for Sun",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Birth chart of Sun with relationships to Moon, Mars, Mercury, Jupiter, Venus, and Saturn.",
+      "analytical_steps": [
+        "Identify Neric and Talic relationships for each planet.",
+        "Classify each planet as Adhi Mitra, Sum, or Adhi Shatru."
+      ],
+      "rules_applied": [
+        "Classification of Planets"
+      ],
+      "conclusion": "The relationships indicate how each planet will influence Sun in the horoscope.",
+      "timestamp": "00:04:46"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Sun",
+        "category": "Planet",
+        "description": "The central planet in the analysis, used to determine relationships with other planets.",
+        "timestamp": "00:04:46"
+      },
+      {
+        "name": "Moon",
+        "category": "Planet",
+        "description": "Neric Mitra and Talic Mitra of Sun, classified as Adhi Mitra.",
+        "timestamp": "00:05:31"
+      },
+      {
+        "name": "Mars",
+        "category": "Planet",
+        "description": "Neric Mitra and Talic Shatru of Sun, classified as Sum.",
+        "timestamp": "00:05:56"
+      },
+      {
+        "name": "Mercury",
+        "category": "Planet",
+        "description": "Neric Sum and Talic Mitra of Sun, classified as Sum.",
+        "timestamp": "00:06:25"
+      },
+      {
+        "name": "Jupiter",
+        "category": "Planet",
+        "description": "Neric Mitra and Talic Mitra of Sun, classified as Adhi Mitra.",
+        "timestamp": "00:06:39"
+      },
+      {
+        "name": "Venus",
+        "category": "Planet",
+        "description": "Neric Shatru and Talic Mitra of Sun, classified as Sum.",
+        "timestamp": "00:07:12"
+      },
+      {
+        "name": "Saturn",
+        "category": "Planet",
+        "description": "Neric Shatru and Talic Mitra of Sun, classified as Sum.",
+        "timestamp": "00:07:31"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Moon",
+        "relationship_type": "rules",
+        "target_name": "Sun",
+        "conditions": [
+          "Adhi Mitra"
+        ],
+        "timestamp": "00:05:31"
+      },
+      {
+        "source_name": "Mars",
+        "relationship_type": "rules",
+        "target_name": "Sun",
+        "conditions": [
+          "Sum"
+        ],
+        "timestamp": "00:05:56"
+      },
+      {
+        "source_name": "Mercury",
+        "relationship_type": "rules",
+        "target_name": "Sun",
+        "conditions": [
+          "Sum"
+        ],
+        "timestamp": "00:06:25"
+      },
+      {
+        "source_name": "Jupiter",
+        "relationship_type": "rules",
+        "target_name": "Sun",
+        "conditions": [
+          "Adhi Mitra"
+        ],
+        "timestamp": "00:06:39"
+      },
+      {
+        "source_name": "Venus",
+        "relationship_type": "rules",
+        "target_name": "Sun",
+        "conditions": [
+          "Sum"
+        ],
+        "timestamp": "00:07:12"
+      },
+      {
+        "source_name": "Saturn",
+        "relationship_type": "rules",
+        "target_name": "Sun",
+        "conditions": [
+          "Sum"
+        ],
+        "timestamp": "00:07:31"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Neric Mitra",
+      "original_script_or_sanskrit": "नैरिक मित्र",
+      "definition": "A planet that is a friend to another planet.",
+      "abbreviation": "NM",
+      "timestamp": "00:00:28"
+    },
+    {
+      "term": "Talic Mitra",
+      "original_script_or_sanskrit": "तालीक मित्र",
+      "definition": "A planet that is a close friend to another planet.",
+      "abbreviation": "TM",
+      "timestamp": "00:00:28"
+    },
+    {
+      "term": "Shatru",
+      "original_script_or_sanskrit": "शत्रु",
+      "definition": "An enemy planet.",
+      "abbreviation": "S",
+      "timestamp": "00:00:28"
+    },
+    {
+      "term": "Adhi Mitra",
+      "original_script_or_sanskrit": "अधि मित्र",
+      "definition": "A fast friend planet.",
+      "abbreviation": "AM",
+      "timestamp": "00:01:07"
+    },
+    {
+      "term": "Sum",
+      "original_script_or_sanskrit": "सुम",
+      "definition": "A neutral planet.",
+      "abbreviation": "SU",
+      "timestamp": "00:01:33"
+    },
+    {
+      "term": "Adhi Shatru",
+      "original_script_or_sanskrit": "अधि शत्रु",
+      "definition": "A hardcore enemy planet.",
+      "abbreviation": "AS",
+      "timestamp": "00:02:24"
+    }
+  ],
+  "potential_conflicts_or_exceptions": []
+}

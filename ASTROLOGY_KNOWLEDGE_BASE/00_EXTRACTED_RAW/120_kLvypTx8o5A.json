@@ -1,0 +1,173 @@
+{
+  "video_metadata": {
+    "sequence_number": 120,
+    "video_id": "kLvypTx8o5A",
+    "title": "Kendradhipati Dosha in Birth Chart, Vedic Astrology Classes -119, Kendra Lords in Astrology",
+    "url": "https://www.youtube.com/watch?v=kLvypTx8o5A",
+    "duration_seconds": 797,
+    "duration_formatted": "00:13:17",
+    "channel": "Vasishtha Astrologer",
+    "upload_date": "",
+    "view_count": 795,
+    "playlist_title": "Astrology Classes",
+    "transcript_status": "acquired",
+    "transcript_language": "hi",
+    "segment_count": 253,
+    "analysis_status": "analyzed"
+  },
+  "main_topic": "Kendradhipati Dosha in Birth Chart",
+  "subtopics": [
+    "Significance of Kendradhipati Dosha",
+    "Behavior of Kendra Lords",
+    "Functional Benefits of Houses"
+  ],
+  "prerequisite_concepts": [
+    "Natural Benefic Planets",
+    "Malefic Planets",
+    "Kendra Houses"
+  ],
+  "domains_covered": [
+    "Vedic Astrology",
+    "Birth Chart Analysis"
+  ],
+  "concepts": [
+    {
+      "concept_name": "Kendradhipati Dosha",
+      "domain": "Vedic Astrology",
+      "definition": "A condition where natural benefic planets become lords of Kendra houses and lose their beneficence.",
+      "detailed_explanation": "When a natural benefic planet becomes the lord of a Kendra house, it behaves as a neutral planet, compromising its natural benefic qualities. Similarly, if a malefic planet becomes the lord of a Kendra house, it loses its malefic qualities and also behaves neutrally.",
+      "fundamental_principles": [
+        "Natural benefic planets lose their beneficence when they rule Kendra houses.",
+        "Malefic planets lose their maleficence when they rule Kendra houses.",
+        "The first house (Lagna) is not included in this analysis."
+      ],
+      "rules_and_conditions": [
+        "Kendra lords are treated as neutrals in the birth chart.",
+        "The first house lord is always auspicious."
+      ],
+      "astrological_significance": "Kendradhipati Dosha indicates that the behavior of planets in Kendra houses is neutral, which can affect the overall results in the birth chart.",
+      "practical_applications": [
+        "Assessing the impact of Kendra lords on the native's life.",
+        "Understanding the neutral behavior of planets in Kendra houses."
+      ],
+      "related_concepts": [
+        "Functional Benefic Planets",
+        "Yoga Karaka Planets"
+      ],
+      "exceptions_and_limitations": "Kendradhipati Dosha is not considered an affliction or curse; it merely compels planets to behave neutrally.",
+      "instructor_examples": [
+        "For Aries ascendant, Venus as the lord of the seventh house behaves neutrally when placed in Kendra houses."
+      ],
+      "important_observations": "The placement of planets in Kendra houses can yield favorable results if they are natural benefics.",
+      "common_mistakes": "Misinterpreting Kendradhipati Dosha as a negative affliction.",
+      "timestamp": "00:00:04"
+    }
+  ],
+  "teaching_methodologies": [
+    {
+      "analysis_start_point": "Understanding the significance of Kendra lords in a birth chart.",
+      "first_factors_examined": [
+        "Natural benefic and malefic planets",
+        "Kendra houses"
+      ],
+      "relationships_considered": [
+        "The relationship between planet ownership and behavior in Kendra houses."
+      ],
+      "factor_combination_logic": "Combining the nature of planets with their house placements.",
+      "conclusion_derivation": "Kendra lords behave neutrally, affecting their natural qualities.",
+      "interpretation_modifiers": [
+        "Placement and conjunction of planets."
+      ],
+      "exceptions_to_check": [
+        "Specific placements that may alter the expected behavior of planets."
+      ],
+      "timestamp": "00:00:04"
+    }
+  ],
+  "rules": [
+    {
+      "rule_name": "Behavior of Kendra Lords",
+      "domain": "Vedic Astrology",
+      "description": "Kendra lords behave as neutrals in the birth chart.",
+      "conditions": [
+        "If a natural benefic rules a Kendra house, it loses its benefic qualities.",
+        "If a malefic rules a Kendra house, it loses its malefic qualities."
+      ],
+      "interpretation": "The neutral behavior of Kendra lords can lead to different outcomes in the birth chart.",
+      "exceptions": [
+        "The first house lord is always auspicious."
+      ],
+      "dependencies": [
+        "The overall chart analysis and other planetary placements."
+      ],
+      "timestamp": "00:00:04"
+    }
+  ],
+  "practical_examples": [
+    {
+      "example_title": "Venus as Kendra Lord for Aries Ascendant",
+      "category": "birth_chart",
+      "origin": "video_provided",
+      "inputs": "Aries Ascendant with Venus ruling the seventh house.",
+      "analytical_steps": [
+        "Identify Venus as the lord of the seventh house.",
+        "Assess its placement in Kendra houses."
+      ],
+      "rules_applied": [
+        "Kendra lords behave as neutrals."
+      ],
+      "conclusion": "Venus behaves neutrally, providing favorable results when placed in Kendra houses.",
+      "timestamp": "00:03:15"
+    }
+  ],
+  "knowledge_graph": {
+    "nodes": [
+      {
+        "name": "Kendra Lords",
+        "category": "Concept",
+        "description": "Planets that rule Kendra houses in a birth chart.",
+        "timestamp": "00:00:04"
+      },
+      {
+        "name": "Natural Benefic Planets",
+        "category": "Planet",
+        "description": "Planets that inherently provide positive influences.",
+        "timestamp": "00:00:04"
+      },
+      {
+        "name": "Malefic Planets",
+        "category": "Planet",
+        "description": "Planets that inherently provide negative influences.",
+        "timestamp": "00:00:04"
+      }
+    ],
+    "relationships": [
+      {
+        "source_name": "Kendra Lords",
+        "relationship_type": "modifies",
+        "target_name": "Behavior in Birth Chart",
+        "conditions": [
+          "Kendra lords behave as neutrals."
+        ],
+        "timestamp": "00:00:04"
+      }
+    ]
+  },
+  "glossary_terms": [
+    {
+      "term": "Kendradhipati Dosha",
+      "original_script_or_sanskrit": "केंद्राधिपति दोष",
+      "definition": "The condition where Kendra lords behave neutrally, affecting their natural qualities.",
+      "abbreviation": "",
+      "timestamp": "00:00:04"
+    }
+  ],
+  "potential_conflicts_or_exceptions": [
+    {
+      "topic": "Kendradhipati Dosha",
+      "statement": "Kendradhipati Dosha is not an affliction.",
+      "condition_or_context": "It only compels natural benefic planets to behave neutrally.",
+      "timestamp": "00:02:50"
+    }
+  ]
+}
