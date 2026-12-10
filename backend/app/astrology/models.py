@@ -122,6 +122,13 @@ class ChartFacts:
     navamsa_signs: dict[str, str]
     input_sha256: str
     settings: dict[str, Any] = field(default_factory=dict)
+    # Calculated by the toolkit, kept so interpretation never has to infer them:
+    aspects_cast: dict[str, tuple[str, ...]] = field(default_factory=dict)  # planet -> signs it aspects (Parashari)
+    relationships: dict[str, dict[str, str]] = field(
+        default_factory=dict
+    )  # planet -> other -> own/friend/neutral/enemy
+    shadbala_ratio: dict[str, float | None] = field(default_factory=dict)  # total / required virupas
+    navamsa_dignity: dict[str, str | None] = field(default_factory=dict)  # dignity of the D9 sign
 
     def kb_keys(self) -> frozenset[str]:
         """Placement keys exactly as the knowledge base tags them: 'Moon@9', 'L9@10'."""
@@ -129,12 +136,21 @@ class ChartFacts:
         lords = {f"L{house}@{lord_house}" for house, (_, lord_house) in self.house_lords.items()}
         return frozenset(planets | lords)
 
+    def _rules_houses(self) -> dict[str, list[int]]:
+        """Planet to the houses it rules: the house_lords table read the other way round, which a model gets wrong
+        when it has to do it itself (it called Venus lord of the 2nd and 9th for an Aquarius ascendant: 4th and 9th)."""
+        ruled: dict[str, list[int]] = {}
+        for house, (lord, _placed) in sorted(self.house_lords.items()):
+            ruled.setdefault(lord, []).append(house)
+        return ruled
+
     def summary(self) -> dict[str, Any]:
         return {
             "ascendant": {"sign": self.ascendant_sign, "degree": self.ascendant_degree,
                           "nakshatra": self.ascendant_nakshatra},
             "planets": {n: asdict(p) for n, p in self.planets.items()},
             "house_lords": {h: {"lord": lord, "placed_in_house": lh} for h, (lord, lh) in self.house_lords.items()},
+            "rules_houses": self._rules_houses(),
             "yogas_met": [asdict(y) for y in self.yogas_met],
             "functional_nature": self.functional_nature,
             "navamsa_signs": self.navamsa_signs,

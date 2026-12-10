@@ -1,4 +1,4 @@
-"""One client for Groq and Gemini: both expose the OpenAI-compatible /chat/completions API with tool calling.
+"""One client for Groq, Gemini and Hugging Face: each exposes an OpenAI-compatible /chat/completions API with tools.
 
 Failures surface as LLMError with a kind the UI can explain. At a free-tier limit the error is reported; there is
 no switch to any paid service. Fallback only moves to the next configured (free) model when one is unavailable.
@@ -16,6 +16,7 @@ from pydantic import SecretStr
 
 RETRYABLE_STATUS = frozenset({500, 502, 503, 504})
 MODEL_UNAVAILABLE_STATUS = frozenset({404})
+CREDITS_EXHAUSTED_STATUS = 402
 TOO_LARGE_STATUS = 413  # Groq: one request bigger than the free tier's tokens-per-minute allowance
 MAX_RETRIES = 2
 BACKOFF_S = 1.5
@@ -44,7 +45,7 @@ class LLMReply:
 
 @dataclass(frozen=True)
 class ProviderConfig:
-    name: Literal["groq", "gemini"]
+    name: Literal["groq", "gemini", "glm", "huggingface"]
     base_url: str
     api_key: SecretStr
     models: tuple[str, ...]
@@ -124,6 +125,8 @@ class ChatProvider:
                 return _parse(r.json(), model, started)
             if r.status_code == 429:
                 raise LLMError("rate_limit", f"{self.name} free-tier limit reached", _retry_after(r))
+            if r.status_code == CREDITS_EXHAUSTED_STATUS:  # Hugging Face: monthly free credits are used up
+                raise LLMError("rate_limit", f"{self.name} free credits are used up for this month")
             if r.status_code == TOO_LARGE_STATUS:
                 raise LLMError("too_large", f"this question needed more tokens than {self.name}'s free tier allows per "
                                             "minute; start a new conversation or ask a narrower question")  # fmt: skip

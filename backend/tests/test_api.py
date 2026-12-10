@@ -4,7 +4,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from app.agent.tools import REGISTRY
-from app.api.main import create_app
+from app.api.main import build_models, create_app
 from app.config import PROJECT_ROOT, Settings
 
 from .fakes import ScriptedModel, reply
@@ -43,7 +43,7 @@ def test_index_serves_the_chat_page():
 def test_health_lists_configured_providers_and_never_the_keys():
     r = client({"groq": ScriptedModel(reply("hi"))}).get("/api/health")
     body = r.json()
-    assert list(body["providers"]) == ["groq"] and len(body["tools"]) == 10 and body["knowledge_items"] > 0
+    assert list(body["providers"]) == ["groq"] and len(body["tools"]) == 11 and body["knowledge_items"] > 0
     assert FAKE_KEY not in r.text
 
 
@@ -135,6 +135,22 @@ def test_last_message_must_come_from_the_user():
     msgs = [*ASK, {"role": "assistant", "content": "an answer"}]
     r = client({"groq": ScriptedModel(reply("x"))}).post("/api/chat", json={"messages": msgs})
     assert r.status_code == 422
+
+
+def test_a_long_earlier_answer_is_clipped_not_rejected():
+    """A full reading is far longer than one user message may be; the follow-up must still work."""
+    long_answer = "Conclusion. " * 1500  # 18,000 characters
+    model = ScriptedModel(reply("ok"))
+    msgs = [*ASK, {"role": "assistant", "content": long_answer}, {"role": "user", "content": "and wealth?"}]
+    r = client({"groq": model}).post("/api/chat", json={"messages": msgs})
+    assert r.status_code == 200
+    sent = [m for msgs_sent, _tools in model.calls for m in msgs_sent if m["role"] == "assistant"]
+    assert sent and all(len(m["content"]) <= 3100 for m in sent)
+
+
+def test_a_too_long_user_message_is_still_rejected():
+    msgs = [{"role": "user", "content": "x" * 4001}]
+    assert client({"groq": ScriptedModel(reply("x"))}).post("/api/chat", json={"messages": msgs}).status_code == 422
 
 
 def test_rate_limit_protects_the_free_tier():
@@ -279,3 +295,36 @@ def test_validation_errors_keep_the_location_and_message_the_page_shows():
     r = quick_client().post("/api/timezone", json={"latitude": 123, "longitude": 0})
     detail = r.json()["detail"]
     assert detail[0]["loc"] == ["body", "latitude"] and detail[0]["msg"]
+
+
+def test_huggingface_is_kept_to_general_questions_unless_the_user_allows_personal_data():
+    hf = ScriptedModel(reply("General answer."))
+    c = client({"huggingface": hf}, hf_token=FAKE_KEY)
+    assert c.post("/api/chat", json={"messages": ASK, "provider": "huggingface", "birth": BIRTH}).status_code == 400
+    assert hf.calls == []
+    assert c.post("/api/chat", json={"messages": ASK, "provider": "huggingface"}).status_code == 200
+    assert [t["function"]["name"] for t in hf.calls[0][1]] == ["search_knowledge"]
+    assert c.get("/api/health").json()["providers"]["huggingface"]["personal_data"] is False
+
+
+def test_huggingface_gets_every_tool_when_the_user_allows_personal_data():
+    hf = ScriptedModel(reply("Done."))
+    body = {"messages": ASK, "provider": "huggingface", "birth": BIRTH}
+    r = client({"huggingface": hf}, hf_token=FAKE_KEY, hf_receives_personal_data=True).post("/api/chat", json=body)
+    assert r.status_code == 200 and len(hf.calls[0][1]) == len(REGISTRY)
+
+
+def test_a_hugging_face_token_alone_is_enough_to_start():
+    s = Settings(_env_file=None, hf_token=FAKE_KEY, knowledge_dir=KB_DIR)
+    assert s.groq_api_key is None and s.hf_token is not None
+    assert set(build_models(s)) == {"huggingface"}
+
+
+def test_glm_is_kept_to_general_questions_unless_the_user_allows_personal_data():
+    glm = ScriptedModel(reply("General answer."))
+    c = client({"glm": glm}, glm_api_key=FAKE_KEY)
+    r = c.post("/api/chat", json={"messages": ASK, "provider": "glm", "birth": BIRTH})
+    assert r.status_code == 400 and "GLM_RECEIVES_PERSONAL_DATA" in r.text and glm.calls == []
+    assert c.post("/api/chat", json={"messages": ASK, "provider": "glm"}).status_code == 200
+    assert [t["function"]["name"] for t in glm.calls[0][1]] == ["search_knowledge"]
+    assert set(build_models(Settings(_env_file=None, glm_api_key=FAKE_KEY, knowledge_dir=KB_DIR))) == {"glm"}

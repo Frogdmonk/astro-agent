@@ -10,19 +10,23 @@ import json
 import time
 from collections.abc import Callable
 from dataclasses import asdict, dataclass, field
-from datetime import datetime
+from datetime import date, datetime
 from typing import Any, Literal
 from zoneinfo import ZoneInfo
 
-from pydantic import BaseModel, Field, ValidationError
+from pydantic import BaseModel, Field, ValidationError, model_validator
 
 from app.astrology.adapter import SUPPORTED_VARGAS, CalculationError, ToolkitAdapter
 from app.astrology.kuja import kuja_dosha
 from app.astrology.matching import match
 from app.astrology.models import BirthDetails
 from app.knowledge.retrieval import Evidence, KnowledgeIndex
+from app.reasoning.analysis import analyze_topic
+from app.reasoning.chart_factors import chart_factor_knowledge
+from app.reasoning.topics import TopicName
 
 MAX_CALLS_PER_REQUEST = 12
+MIN_DATE, MAX_DATE = date(1900, 1, 1), date(2200, 12, 31)  # the dasha table and ephemeris cover this span
 MANGAL_DOSH_QUERY = "Mangal Dosh Manglik Mars"
 BIRTH_FIELDS = ["date of birth", "time of birth", "birthplace"]
 Theme = Literal["marriage", "career", "wealth", "health", "education", "family", "spirituality", "personality",
@@ -51,6 +55,19 @@ class TransitArgs(BaseModel):
 
 class ChartKnowledgeArgs(BaseModel):
     themes: list[Theme] = Field(default_factory=list, description="Life areas the question is about")
+
+
+class TopicArgs(BaseModel):
+    topic: TopicName = Field(description="The life area the question is about")
+    from_date: date | None = Field(None, ge=MIN_DATE, le=MAX_DATE, description="Start of the period (default: today)")
+    to_date: date | None = Field(None, ge=MIN_DATE, le=MAX_DATE, description="End of the period (default: 2 years on)")
+    include_transits: bool = Field(False, description="Add slow-planet transits (Saturn, Jupiter, Rahu, Ketu) today")
+
+    @model_validator(mode="after")
+    def _ordered(self) -> TopicArgs:
+        if self.from_date and self.to_date and self.to_date <= self.from_date:
+            raise ValueError("to_date must be after from_date")
+        return self
 
 
 class SearchArgs(BaseModel):
@@ -138,8 +155,14 @@ def _transits(ctx: ToolContext, a: TransitArgs) -> dict[str, Any]:
 
 def _chart_knowledge(ctx: ToolContext, a: ChartKnowledgeArgs) -> dict[str, Any]:
     result = ctx.knowledge.for_chart(ctx.adapter.facts(ctx.birth), tuple(a.themes))
+    extra = chart_factor_knowledge(ctx.adapter, ctx.knowledge, ctx.birth, ctx.now(), tuple(a.themes))
     return {"evidence": _evidence_json(result.evidence), "matched_placements": result.matched_keys,
-            "gaps": result.gaps}  # fmt: skip
+            "gaps": [*result.gaps, *extra["factor_gaps"]], "factors": extra["factors"]}  # fmt: skip
+
+
+def _topic(ctx: ToolContext, a: TopicArgs) -> dict[str, Any]:
+    return analyze_topic(ctx.adapter, ctx.knowledge, ctx.birth, a.topic, ctx.now(), a.from_date, a.to_date,
+                         a.include_transits)  # fmt: skip
 
 
 def _search(ctx: ToolContext, a: SearchArgs) -> dict[str, Any]:
@@ -166,6 +189,13 @@ def _match(ctx: ToolContext, _: NoArgs) -> dict[str, Any]:
 
 
 REGISTRY: dict[str, ToolSpec] = {t.name: t for t in (
+    ToolSpec("analyze_chart_topic", "Evidence matrix for ONE life area of THIS person's chart: the relevant houses "
+             "with their lords, where each lord sits, occupants, aspects, dispositor chains, dignity, strength, "
+             "navamsa, the confirming divisional chart, the running dasha lords tied to those houses, dated dasha "
+             "windows, optional transits, and lecture teachings graded strong/moderate/limited/unsupported with "
+             "explicit gaps. Use it first for any personal question about career, marriage, wealth, education, "
+             "family, personality, spirituality or health, instead of calling the chart, divisional, dasha, "
+             "strength and knowledge tools separately.", TopicArgs, True, _topic),
     ToolSpec("calculate_kundli", "Compute the birth chart: ascendant, each planet's sign, house, nakshatra, pada, "
              "dignity, retrograde and combustion, house lords and where they sit, detected yogas, navamsa signs. "
              "Call first for any question about the user's chart.", NoArgs, True, _kundli),

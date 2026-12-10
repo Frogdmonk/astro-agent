@@ -147,3 +147,45 @@ def test_toolkit_and_lecture_yoga_names_match():
     assert match_key("Vipareeta_Raaja_base") == match_key("Vipreet Rajyoga")
     assert match_key("daridra_08") == match_key("Daridra Yoga")
     assert match_key("Vipareeta_Raaja_base") != match_key("Harsha Vipreet Rajyoga")
+
+
+def test_search_uses_hybrid_ranking_and_can_return_transcript_passages_when_it_is_attached(tmp_path):
+    from app.knowledge.hybrid import HybridSearch
+
+    from .kbfixture import build, entry
+
+    kb = build(tmp_path, [entry("rule", "R-1", "Saturn in 10", "strong", [10], ["Saturn"], ["career"])])
+    assert [e.title for e in kb.search("Saturn", 3)] == ["Saturn in 10"]  # legacy keyword search, no hybrid attached
+    kb.hybrid = HybridSearch.build(kb, None)
+    found = kb.search("saturn career", 3)
+    assert found and found[0].title == "Saturn in 10" and "keyword match" in found[0].reasons
+
+
+def test_loading_with_an_unavailable_embedder_falls_back_to_keyword_ranking(tmp_path):
+    from .kbfixture import build, entry
+
+    kb = build(tmp_path, [entry("rule", "R-1", "Saturn in 10", "strong", [10], ["Saturn"])])
+    loaded = KnowledgeIndex.load(tmp_path, embedding_model="not/a-real-model")
+    assert loaded.hybrid is not None and loaded.hybrid.embedder is None
+    assert kb.search("Saturn", 1)
+
+
+def test_chart_knowledge_grades_dasha_lords_and_dispositors_and_reports_gaps(ctx):
+    out = execute(ctx, "find_chart_knowledge", {"themes": ["career"]}, reason="career question")
+    assert out["ok"], out
+    factors = out["result"]["factors"]
+    kinds = [f["kind"] for f in factors]
+    assert kinds.count("dasha_lord") == 3 and kinds.count("dispositor") == 1
+    facts = ToolkitAdapter().facts(EXAMPLE_118)
+    for f in factors:
+        assert f["house"] == facts.planets[f["planet"]].house  # placements come from the calculation
+        assert f["knowledge"]["quality"] in {"strong", "moderate", "limited", "unsupported"}
+        if f["knowledge"]["quality"] == "unsupported":
+            assert f["gap"].startswith("The source material does not establish")
+            assert not f["knowledge"].get("teachings")
+    assert {f["gap"] for f in factors if "gap" in f} <= set(out["result"]["gaps"])
+
+
+def test_topic_dates_outside_the_supported_span_are_rejected_without_raising(ctx):
+    out = execute(ctx, "analyze_chart_topic", {"topic": "career", "from_date": "9999-12-20"}, reason="x")
+    assert out["ok"] is False

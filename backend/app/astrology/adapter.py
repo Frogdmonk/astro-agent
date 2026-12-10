@@ -77,6 +77,19 @@ def _dignity(d: dict[str, Any]) -> str | None:
     return None
 
 
+def sign_dignity(planet: str, sign: str) -> str | None:
+    """Dignity of `planet` in `sign` by the toolkit's own tables (used for the navamsa sign)."""
+    index = SIGN_NAMES.index(sign)
+    for table, label in ((core.EXALT, "exalted"), (core.DEBIL, "debilitated"), (core.MOOLA, "moolatrikona")):
+        if table.get(planet) == index:
+            return label
+    return "own" if core.LORDS[index] == planet else None
+
+
+def _relationships(c: dict[str, Any]) -> dict[str, dict[str, str]]:
+    return {p: {q: _COMPOUND_TO_SIMPLE[r] for q, r in row.items()} for p, row in c["compound_relationships"].items()}
+
+
 class ToolkitAdapter:
     """Typed facade over vedic_toolkit. Stateless apart from a small cache keyed by the full input."""
 
@@ -105,6 +118,7 @@ class ToolkitAdapter:
         )
         fn = c.get("yoga_review", {}).get("functional_nature", {})
         asc_nak = core.nakshatra(c["positions"]["Asc"]["longitude"])
+        navamsa = {p: sign_name(s) for p, s in c["divisional_charts"]["D9"]["signs"].items()}
         return ChartFacts(
             ascendant_sign=sign_name(c["positions"]["Asc"]["sign"]),
             ascendant_degree=_dms(c["positions"]["Asc"]),
@@ -113,9 +127,13 @@ class ToolkitAdapter:
             house_lords=lords,
             yogas_met=met,
             functional_nature={k: tuple(fn.get(k, ())) for k in ("benefics", "malefics", "neutrals", "yogakarakas")},
-            navamsa_signs={p: sign_name(s) for p, s in c["divisional_charts"]["D9"]["signs"].items()},
+            navamsa_signs=navamsa,
             input_sha256=c["input_sha256"],
             settings={k: c["calculation_settings"].get(k) for k in ("ayanamsa", "node", "engine", "houses")},
+            aspects_cast={p: tuple(sign_name(s) for s in signs) for p, signs in c["graha_aspects"].items()},
+            relationships=_relationships(c),
+            shadbala_ratio={p: v.get("ratio_to_requirement") for p, v in c["shadbala"]["planets"].items()},
+            navamsa_dignity={p: sign_dignity(p, s) for p, s in navamsa.items()},
         )
 
     @staticmethod
@@ -143,9 +161,10 @@ class ToolkitAdapter:
     def vimshottari(self, birth: BirthDetails, depth: int, year_model: str, as_of: datetime) -> dict[str, Any]:
         if year_model not in DASHA_YEAR_MODELS:
             raise CalculationError(f"year_model must be one of {DASHA_YEAR_MODELS}")
-        periods = _run(self._dated_vimshottari, json.dumps(birth.toolkit_spec()), depth, year_model)
-        return {"system": "vimshottari", "year_model": year_model, "periods": periods,
-                "running": _running(periods, as_of)}  # fmt: skip
+        born = birth.aware()
+        periods = _with_ages(_run(self._dated_vimshottari, json.dumps(birth.toolkit_spec()), depth, year_model), born)
+        return {"system": "vimshottari", "year_model": year_model, "age_now": _age(as_of, born),
+                "periods": periods, "running": _running(periods, as_of)}  # fmt: skip
 
     @staticmethod
     def _dated_vimshottari(spec_json: str, depth: int, year_model: str) -> list[dict[str, Any]]:
@@ -190,7 +209,27 @@ class ToolkitAdapter:
         return {"at": at.isoformat(), "planets": planets}
 
 
-def _running(periods: list[dict[str, Any]], as_of: datetime) -> list[dict[str, str]]:
+DAYS_PER_YEAR = 365.2425
+AGE_DIGITS = 1
+
+
+def _age(moment: datetime | str, born: datetime) -> float:
+    """Years from birth to `moment`; negative before birth (a dasha already running when the person was born)."""
+    when = datetime.fromisoformat(moment) if isinstance(moment, str) else moment
+    return round((when - born).total_seconds() / 86400 / DAYS_PER_YEAR, AGE_DIGITS)
+
+
+def _with_ages(periods: list[dict[str, Any]], born: datetime) -> list[dict[str, Any]]:
+    """Copies of the periods (and their sub-periods) with the age at start and end, so a model never has to subtract
+    dates itself: it misjudged which life stage a mahadasha covered when it did."""
+    return [
+        {**p, "age_at_start": _age(p["start"], born), "age_at_end": _age(p["end"], born),
+         **({"children": _with_ages(p["children"], born)} if p.get("children") else {})}
+        for p in periods
+    ]  # fmt: skip
+
+
+def _running(periods: list[dict[str, Any]], as_of: datetime) -> list[dict[str, Any]]:
     """The chain of periods containing `as_of` (mahadasha, then antardasha, ...)."""
     chain, level = [], periods
     while level:
@@ -198,6 +237,6 @@ def _running(periods: list[dict[str, Any]], as_of: datetime) -> list[dict[str, s
                     < datetime.fromisoformat(p["end"])), None)  # fmt: skip
         if hit is None:
             break
-        chain.append({"lord": hit["lord"], "start": hit["start"], "end": hit["end"]})
+        chain.append({k: hit[k] for k in ("lord", "start", "end", "age_at_start", "age_at_end") if k in hit})
         level = hit.get("children") or []
     return chain

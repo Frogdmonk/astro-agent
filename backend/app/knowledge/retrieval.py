@@ -68,16 +68,24 @@ def _body(text: str) -> str:
 
 class KnowledgeIndex:
     def __init__(self, kb_dir: Path, entries: list[dict[str, Any]]) -> None:
+        self.hybrid: Any = None  # a HybridSearch once attached by `load`; search() falls back to keywords without it
         self.kb_dir = kb_dir
         self.entries = [e for e in entries if e["type"] in (*TEACHING_TYPES, "lesson")]
         self._df = Counter(w for e in self.entries for w in set(self._words(e)))
 
     @classmethod
-    def load(cls, kb_dir: Path) -> KnowledgeIndex:
+    def load(cls, kb_dir: Path, embedding_model: str | None = None) -> KnowledgeIndex:
+        """Load the manifest and attach hybrid search (full text, raw transcript passages and, when the local
+        embedding model can be loaded, semantic similarity). Without a model it still ranks by full-text BM25."""
+        from .hybrid import HybridSearch
+        from .semantic import try_default_embedder
+
         manifest = kb_dir / "manifest.json"
         if not manifest.exists():
             raise FileNotFoundError(f"{manifest} missing: run `python -m app.knowledge.build` first")
-        return cls(kb_dir, json.loads(manifest.read_text(encoding="utf-8")))
+        index = cls(kb_dir, json.loads(manifest.read_text(encoding="utf-8")))
+        index.hybrid = HybridSearch.build(index, try_default_embedder(embedding_model), kb_dir / "_meta" / "embeddings")
+        return index
 
     def _evidence(self, entry: dict[str, Any], reasons: list[str], score: float) -> Evidence:
         text = (self.kb_dir / entry["path"]).read_text(encoding="utf-8")
@@ -127,7 +135,12 @@ class KnowledgeIndex:
         return re.findall(r"[a-z0-9]{2,}", text.lower())
 
     def search(self, query: str, limit: int = 8, types: tuple[str, ...] = TEACHING_TYPES) -> list[Evidence]:
-        """Keyword search for general questions that need no chart (e.g. 'meaning of the fifth house')."""
+        """Search for general questions that need no chart (e.g. 'meaning of the fifth house'): hybrid ranking over
+        teachings and transcript passages when attached, otherwise keyword scoring of titles, summaries and tags."""
+        if self.hybrid is not None:
+            return self.hybrid.search(
+                query, limit, (*types, "transcript_passage") if types == TEACHING_TYPES else types
+            )
         terms = set(re.findall(r"[a-z0-9]{2,}", query.lower()))
         n = len(self.entries)
         scored = []

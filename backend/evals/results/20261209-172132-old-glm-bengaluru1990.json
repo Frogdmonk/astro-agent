@@ -1,0 +1,132 @@
+[
+ {
+  "case": "generic-house",
+  "chart": "bengaluru1990",
+  "variant": "old",
+  "seconds": 15,
+  "tools": [
+   "search_knowledge",
+   "search_knowledge"
+  ],
+  "error": null,
+  "answer": "The tenth house is known in the lecture series as the **Karma Bhava** (also called Dasham Bhava) \u2014 the house of **deeds and profession**. The lectures define it as \"the house associated with deeds and profession\" (Lesson 21 at 00:02:14), and it is consistently presented as the career/profession house across the series (Lesson 93 at 00:20; Lesson 94 at 00:12; Lesson 96 at 00:12; Lessons 97\u201399).\n\nIn practice, the lectures treat it as the area of life governing:\n\n- **Career and profession** \u2014 what work you do and how you pursue it (Lesson 93 at 00:20)\n- **Karma / one's actions** \u2014 the house is literally named for action (Karma Bhava) (Lesson 94 at 00:12)\n- **Career stability and choices** \u2014 for example, the lectures teach that Ketu placed here tends to bring confusion and indecisiveness in career choices, with frequent changes of profession (Lesson 102 at 02:11)\n\nThe knowledge base covers this house mainly through a series of \"planet in the 10th house\" lessons (Sun, Mars, Mercury, Ketu, and others), each describing how a particular planet colours career and public life when placed there.\n\nIf you'd like, I can look up what a specific planet in the 10th house signifies \u2014 or, if you select a birth profile, I can check what sits in your own 10th house.",
+  "selection": 1.0
+ },
+ {
+  "case": "career",
+  "chart": "bengaluru1990",
+  "variant": "old",
+  "seconds": 55,
+  "tools": [
+   "calculate_kundli",
+   "get_vimshottari_dasha",
+   "get_divisional_chart",
+   "find_chart_knowledge",
+   "get_planetary_strengths"
+  ],
+  "error": null,
+  "answer": "## Your career signature (calculated from your chart)\n\n**Virgo ascendant**, so your career houses are read like this:\n\n- **Jupiter sits in the 10th house** (Gemini, Ardra nakshatra) \u2014 the strongest single career placement in your chart. It rules your 4th and 7th houses.\n- **Mercury is your lagna lord *and* 10th lord** (rules houses 1 and 10), placed in the 8th house (Aries).\n- **Venus is exalted** in the 7th house (Pisces) \u2014 the toolkit flags **Maalavya Yoga** (a Mahapurusha yoga) from this, plus **Amala, Parvata, Sankha and Kaahala** yogas.\n- **Saturn is in its own sign** Capricorn in the 5th (retrograde), with Moon and Rahu; Mars is in the 6th; Sun in the 9th; Ketu in the 11th.\n- **Strength scores:** Jupiter has the highest Shadbala ratio (1.52\u00d7 requirement), Saturn 1.57\u00d7, Venus 1.46\u00d7 \u2014 all well above threshold. In Vimsopaka, Saturn (18.4) and Mercury (17.15) score highest.\n- **Dashamsha (D10, the career divisional chart):** Gemini rises, with Moon and Venus in the D10 1st, Saturn in the 4th, Mars in the 5th, Jupiter in the 6th, Sun in the 8th.\n\n## What the lectures teach about these placements\n\n- **Jupiter in the 10th** \"influences professional success and personal values,\" and a well-placed Jupiter \"leads to professional success and respect\" \u2014 with the exception that negative influences can reduce the positive outcome (Lesson 98 at 00:01:50 and 00:06:02). Your Jupiter's high Shadbala supports the \"well-placed\" side of that rule.\n- **Amala Yoga** is taught in Lesson 97 (00:01:48) \u2014 the toolkit detects it as met in your chart; it's traditionally tied to lasting reputation and a clean professional image.\n- **Mars in the 6th** gives \"courage, valor, and the ability to overcome obstacles; Mars is comfortable in the sixth\" \u2014 with the exception to avoid litigation and violent situations if Mars is afflicted (Lesson 60 at 00:00:54).\n- **Venus in the 7th:** a well-placed, unafflicted Venus \"yields positive results in marriage and business partnerships\" (Lesson 70 at 00:04:16) \u2014 relevant if your work involves partnerships or client-facing roles.\n- **Moon in the 5th** relates to ambition and emotional investment in creative/intellectual pursuits; if afflicted it \"may lead to mental disturbances and workplace politics\" (Lesson 54 at 00:02:31). Your Moon sits with Saturn and Rahu, so that exception is worth keeping in mind.\n\n**Honest gaps:** the lecture knowledge base does **not** establish principles for several key career factors in your chart \u2014 the 10th lord Mercury in the 8th, the lagna lord in the 8th, Saturn in the 5th, and Rahu in the 5th. I can report those placements as facts, but the lectures don't tell us how to weigh them, and no D10 interpretation was returned either.\n\n## Your current dasha\n\nYou are **36.6 years old**, running **Jupiter Mahadasha (ages 23\u201339, ends 27 May 2029)** \u2014 and the dasha lord is the very planet in your 10th house. That's a notable alignment: a 16-year period whose lord occupies the career house.\n\n- **Now: Jupiter\u2013Mars antardasha (26 Jan 2026 \u2192 2 Jan 2027)**, currently in the Moon pratyantardasha (4 Dec 2026 \u2192 2 Jan 2027). Mars is your 6th-house planet \u2014 the lectures' Mars-in-6th teaching (courage, overcoming obstacles) applies to this sub-period.\n- **Next: Jupiter\u2013Rahu (2 Jan 2027 \u2192 27 May 2029)**, closing out the Jupiter era.\n- **Then: Saturn Mahadasha (ages 39\u201358, 2029\u20132048)** \u2014 Saturn is your strongest planet by Shadbala (1.57\u00d7) and highest Vimsopaka score, in its own sign. The lectures don't cover Saturn in the 5th, so I can't interpret its dasha from them; I can only note the strength figures.\n\n## Synthesis (my reading, clearly separated from the data)\n\nThe chart data and the lectures point the same direction: a career-oriented period. Jupiter \u2014 your dasha lord, 10th-house occupant, and strongest classical benefic by Shadbala \u2014 has been running since age 23 and ends in 2029, with the remaining Jupiter\u2013Rahu stretch (2027\u20132029) as the final chapter. The Mars sub-period now favors effortful, competitive work; the lectures' one caution is to steer clear of disputes and litigation. The Saturn mahadasha from 2029 (ages 39\u201358) looks like a long, structurally supported phase given Saturn's scores, though the lectures give no rule for it in your chart.\n\n**Caveats:** this is a traditional interpretive system, not an established predictive science \u2014 treat these as tendencies, not certainties. Your birth time is marked exact, so the ascendant and houses are reliable; but since the lectures don't cover your 10th-lord-in-8th placement or the D10, any weight given to those factors would be my inference, not sourced teaching.",
+  "selection": 1.0,
+  "scores": {
+   "factual_accuracy": 1.0,
+   "personalization": 1.0,
+   "synthesis": 0.7142857142857143,
+   "temporal": 1.0,
+   "contradiction_handling": null,
+   "gap_compliance": null,
+   "traceability": 1.0,
+   "hallucination_rate": 0.0,
+   "tokens": 36462,
+   "mismatches": 0
+  },
+  "claim_issues": []
+ },
+ {
+  "case": "career-job-change",
+  "chart": "bengaluru1990",
+  "variant": "old",
+  "seconds": 114,
+  "tools": [
+   "calculate_kundli",
+   "get_vimshottari_dasha",
+   "get_transits",
+   "find_chart_knowledge",
+   "get_vimshottari_dasha",
+   "search_knowledge",
+   "get_planetary_strengths",
+   "search_knowledge"
+  ],
+  "error": null,
+  "answer": "## Short answer\n\nThe dasha clock does change hands in early 2027 \u2014 but a dasha change is a change of period-energy, not a guaranteed event. Here's what your chart and the lecture material actually support.\n\n## Your dasha timeline for 2027 (calculated)\n\n- **Jupiter mahadasha:** 2013-05-27 \u2192 2029-05-27 (ages 23\u201339). You are currently at age 36.6, near its end.\n- **Jupiter\u2013Mars antardasha** runs until **2027-01-02** (age 35.7\u201336.6).\n- **Jupiter\u2013Rahu antardasha** begins **2027-01-02** and runs to **2029-05-27** (ages 36.6\u201339.0).\n\nSo essentially all of 2027 after January 2 falls in **Jupiter\u2013Rahu**, a new antardasha that starts right at the beginning of the year.\n\n## What the chart says about career (calculated)\n\n- Jupiter, the mahadasha lord, sits in your **10th house** (Gemini) \u2014 the career house \u2014 for the whole period in question. It is your strongest-or-near-strongest planet by Shadbala (592 virupas vs 390 required, ratio 1.52). Note the toolkit also classifies Jupiter as a *functional malefic* for this Virgo ascendant, so its results are mixed in nature.\n- Your **10th lord is Mercury**, which also rules your ascendant, and it sits in the **8th house**.\n- The toolkit detects **Amala yoga** and **Maalavya (mahapurusha) yoga** (exalted Venus in the 7th) \u2014 baseline indicators of reputation and a strong period framework, not timing indicators.\n\n## What the lectures teach (with citations)\n\n- **Lesson 98 (00:01:50):** Jupiter in the 10th house influences professional success and respect; negative influences can reduce this.\n- **Lesson 148 (00:04:26)** \u2014 the key timing teaching: results often arrive *when the antardasha changes* \u2014 \"you may be trying to get a job for the last one year but getting no results, and then suddenly your Antardasha changes and you get a call and within days you get a new job.\" It also grades periods by where the antardasha lord sits **from the mahadasha lord**: kendra = best/effortless, trine = productive, 12th from = stressful.\n- **Lesson 146 (00:13:07):** the relationship between mahadasha lord and antardasha lord is crucial for prediction.\n\n## Where the taught rules fall short for your 2027\n\nBeing upfront about gaps:\n\n- Your new antardasha lord **Rahu sits in the 5th house** (Capricorn, with Saturn and Moon). The lectures **do not establish a principle for Rahu in the 5th house** \u2014 this is an explicit gap in the source material.\n- Rahu in the 5th is **8 places from Jupiter** (in the 10th). The retrieved lessons only grade kendra, trine, and 12th-from relationships \u2014 an 8th-from placement is **not covered**, so the lectures give no verdict on how smooth this sub-period is.\n- The lectures also don't cover \"lord of the 10th in the 8th,\" so I can't quote a teaching on your career lord's placement either.\n- I could not compute exact **2027 transit positions** \u2014 the transit tool requires an offset matching your profile's birth timezone, which isn't available to me. Current transits (Dec 2026): Saturn in your natal 7th, Jupiter transiting your natal 12th while aspecting natal Mercury (your 10th lord), Rahu crossing your natal 5th-house cluster. I won't extrapolate these into 2027.\n\n## Synthesis and honest bottom line\n\nWhat the tools support: a **major sub-period handover on 2 January 2027** (Mars \u2192 Rahu) inside a career-flavored Jupiter mahadasha, and a lecture teaching that antardasha changes are precisely when stalled job efforts can suddenly resolve. That makes **early-to-mid 2027 a plausible window for a job shift** in traditional terms \u2014 Rahu periods are generally read as periods of ambition and change.\n\nWhat it does *not* support: certainty. The specific combinations needed to grade your Rahu antardasha (Rahu in the 5th; its 8th-from relationship to Jupiter) are not covered in the lecture material, and no astrological system can guarantee an event. If you are actively looking, the taught technique would say: the period change at the start of 2027 is the kind of juncture where effort meets opportunity \u2014 but the change itself depends on your choices and actions, not on the chart alone.",
+  "selection": 1.0,
+  "scores": {
+   "factual_accuracy": 1.0,
+   "personalization": 0.8,
+   "synthesis": 0.5714285714285714,
+   "temporal": 1.0,
+   "contradiction_handling": null,
+   "gap_compliance": null,
+   "traceability": 1.0,
+   "hallucination_rate": 0.0,
+   "tokens": 74400,
+   "mismatches": 0
+  },
+  "claim_issues": []
+ },
+ {
+  "case": "marriage",
+  "chart": "bengaluru1990",
+  "variant": "old",
+  "seconds": 48,
+  "tools": [
+   "calculate_kundli",
+   "get_divisional_chart",
+   "find_chart_knowledge",
+   "search_knowledge",
+   "get_kuja_dosha"
+  ],
+  "error": null,
+  "answer": "## Your birth chart (D1) \u2014 the marriage houses first\n\n- **Venus, the marriage karaka, is exalted in Pisces in your 7th house** (21\u00b014', Revati pada 2), not retrograde and not combust. The toolkit also flags **Malavya Yoga** (a Mahapurusha yoga, Venus as participant) from this exalted Venus in a kendra.\n- **Your 7th lord is Jupiter** (Jupiter rules your 4th and 7th houses), and it sits in the **10th house** in Gemini \u2014 so the lord of marriage is tied to the house of career and public life. Note the toolkit classes Jupiter as a *functional malefic* for your Virgo ascendant, which tempers the usual \"benefic 7th lord\" reading.\n- **No Kuja (Mangal) Dosha**: the check returned 0 units, so Mars (in your 6th) raises no Manglik concern by this scheme.\n- Venus rules your 2nd and 9th houses and sits in the 7th \u2014 family and fortune lords meeting the marriage house.\n\n## Your navamsa (D9)\n\n- **Navamsa ascendant: Aquarius.**\n- **Jupiter \u2014 your 7th lord \u2014 occupies the navamsa lagna itself** (Aquarius). The planet ruling marriage in the birth chart strengthens the very foundation of the divisional chart read for marriage.\n- **Mercury sits in the 7th house of the navamsa** (Leo). Mercury is your ascendant lord and a functional benefic.\n- **Venus moves to Capricorn in navamsa \u2014 the 12th from the D9 ascendant**, conjunct Sun and Saturn there.\n- Moon lands in the D9 8th (Virgo), Mars in the D9 4th (Taurus).\n\n## What the lectures teach\n\n- The 7th house (Kalat Bhava) is \"the house primarily associated with marriage\" \u2014 Lesson 21 (00:00:22).\n- **\"A well-placed Venus in the seventh house yields positive results in marriage and business partnerships,\"** with the condition that Venus must not be afflicted \u2014 Lesson 70 (00:04:16). Your Venus is exalted, unafflicted by combustion or retrogression, and carries Malavya Yoga, so this rule applies directly to your chart.\n- A separate teaching on **Mercury in the 8th** (your ascendant lord's position) says such individuals \"may struggle with marital\u2026\" matters \u2014 Lesson 77 (00:00:56) \u2014 though this is flagged as only partial agreement with the transcript.\n- On Mangal Dosha, the lecture base defines it via Mars in the 8th (Lesson 76, 00:01:11), but with weak grounding; in any case your Mars is in the 6th and the dosha check is zero.\n\n## Gaps to be honest about\n\nThe lecture knowledge base returned **no navamsa-specific interpretation rules** \u2014 my search for navamsa marriage teachings surfaced only birth-chart 7th-house material. So I can state your D9 placements as calculated facts, but the lectures don't provide rules for reading, say, Venus in the D9 12th or Jupiter in the D9 lagna. I won't invent meanings for them.\n\n## Synthesis\n\nOn the evidence available: your strongest marriage indicator is the **exalted, yoga-forming Venus in the 7th**, which the lecture rule explicitly links to a fulfilling married life. The 7th lord Jupiter sitting in the 10th suggests marriage themes intertwine with career/public standing, and its current mahadasha (2013\u20132029) is the 7th lord's own period. The navamsa reinforces the marriage axis structurally (7th lord in D9 lagna, benefic Mercury in D9 7th), while Venus's shift to the D9 12th is a placement the lecture material simply doesn't cover.\n\nOne caveat: astrology is a traditional interpretive system, not a predictive science \u2014 these are tendencies to reflect on, not certainties. And if you'd like, I can run a kuta compatibility check against a partner profile, or look at dasha timing for marriage windows in more depth.",
+  "selection": 1.0,
+  "scores": {
+   "factual_accuracy": 1.0,
+   "personalization": 0.8,
+   "synthesis": 0.7142857142857143,
+   "temporal": null,
+   "contradiction_handling": null,
+   "gap_compliance": null,
+   "traceability": 1.0,
+   "hallucination_rate": 0.0,
+   "tokens": 35845,
+   "mismatches": 0
+  },
+  "claim_issues": []
+ },
+ {
+  "case": "wealth",
+  "chart": "bengaluru1990",
+  "variant": "old",
+  "seconds": 23,
+  "tools": [
+   "calculate_kundli",
+   "find_chart_knowledge",
+   "detect_yogas"
+  ],
+  "error": null,
+  "answer": "## Your wealth picture (Virgo ascendant)\n\n**Calculated factors in your chart**\n\n- **2nd house (wealth) lord is Venus, and it's your strongest asset**: Venus sits **exalted in Pisces in the 7th house**, a kendra. It also rules the 9th (fortune). The toolkit detects **Malavya Yoga** (a Mahapurusha yoga: Venus in an angle in exaltation) and **Sunaphaa, Vesi/Vosi/Ubhayachara** yogas around the Sun\u2013Venus axis.\n- **11th house (income/gains) lord is the Moon**, placed in the **5th house in Capricorn**, together with **Saturn in its own sign (retrograde)** and **Rahu**. The 5th is traditionally *Sanchay Bhav* \u2014 accumulation/savings (Lesson 20 at 00:03:53).\n- **Jupiter sits in the 10th house (Gemini)** \u2014 a benefic in the career house, which triggers **Amala Yoga** (only benefics in the 10th).\n- **Mercury, lord of both the 1st and the 10th, sits in the 8th house (Aries)** \u2014 your career lord is placed in the house of shared/other people's resources.\n- **Sun (12th lord) is in the 9th**; **Mars (3rd and 8th lord) is in the 6th**.\n\n**What the lectures teach about these placements**\n\n- **Amala Yoga**: a benefic in the 10th is linked to lasting reputation and clean professional standing \u2014 Lesson 97 at 00:01:48 (strong agreement).\n- **Jupiter in the 10th** \"can significantly affect career outcomes\"; a well-placed Jupiter leads to professional success and respect, though negative influences can reduce this \u2014 Lesson 98 at 00:01:50 and 00:06:02.\n- **Well-placed Venus in the 7th** \"yields positive results in marriage and business partnerships\" \u2014 Lesson 70 at 00:04:16. Since your Venus is exalted and unafflicted (not combust, per the chart), this is the lecture's textbook case, and it ties income to partnerships.\n- **Mercury in the 8th**: \"individuals may inherit wealth\" \u2014 Lesson 77 at 00:00:56. With Mercury as your 10th lord here, the lectures don't give a rule for that combination specifically.\n- **Moon in the 5th**: emotional investment in children and ambitions fulfilled through them; if afflicted, workplace politics and mental disturbance are possible \u2014 Lesson 54 at 00:02:31.\n\n**Gaps to be honest about**: the lecture base has no teaching for Rahu or Saturn in the 5th, for the 2nd lord in the 7th, the 11th lord in the 5th, or the 10th lord in the 8th. So the Saturn\u2013Rahu\u2013Moon cluster in your 5th, and Mercury's 8th-house placement as career lord, can't be interpreted from the lectures \u2014 only the traditional house meanings above.\n\n**Timing (Vimshottari, from the tool)**\n\n- You are in **Jupiter mahadasha (2013-05-27 \u2192 2029-05-27)** \u2014 and Jupiter is your 10th-house planet, which the lectures associate with professional success.\n- Currently running: **Mars antardasha (2026-01-26 \u2192 2027-01-02)** \u2014 Mars in the 6th is taught as courage and ability to overcome obstacles (Lesson 60 at 00:00:54), with a caution to avoid litigation if afflicted \u2014 and **Moon pratyantardasha until 2027-01-02**.\n\n**Synthesis (my reading, not a prediction)**\n\nThe structural picture favours earning through **partnerships, clients and one-to-one dealings** (exalted 2nd lord in the 7th), with **career reputation as the engine** (Amala + Jupiter in the 10th) and an **accumulation theme** in savings (11th lord in the 5th). The 8th-house Mercury hints at wealth through inheritance or others' resources, but the lectures don't cover that combination for you. The Jupiter dasha you're in until mid-2029 is the period most aligned with the career-side of income in the lecture framework.\n\nUsual caveats: this is a traditional interpretive system, not a proven predictive science \u2014 treat it as one lens, not financial advice. And since your birth time is exact, the ascendant and houses above are reliable.",
+  "selection": 1.0,
+  "scores": {
+   "factual_accuracy": 1.0,
+   "personalization": 1.0,
+   "synthesis": 0.5714285714285714,
+   "temporal": null,
+   "contradiction_handling": null,
+   "gap_compliance": null,
+   "traceability": 1.0,
+   "hallucination_rate": 0.0,
+   "tokens": 15099,
+   "mismatches": 0
+  },
+  "claim_issues": []
+ }
+]

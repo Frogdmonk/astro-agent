@@ -17,7 +17,7 @@ from app.agent.orchestrator import (
     verify_citations,
 )
 from app.agent.tools import ToolContext
-from app.astrology.adapter import ToolkitAdapter
+from app.astrology.adapter import CalculationError, ToolkitAdapter
 from app.config import PROJECT_ROOT
 from app.knowledge.retrieval import KnowledgeIndex
 from app.llm.provider import LLMError
@@ -157,7 +157,8 @@ def test_loop_is_bounded_and_the_last_round_offers_no_tools(knowledge):
 
 
 def system_text(model):
-    return "\n".join(m["content"] for m in model.calls[0][0] if m["role"] == "system")
+    joined = "\n".join(m["content"] for m in model.calls[0][0] if m["role"] == "system")
+    return " ".join(joined.split())  # the prompt wraps lines; compare phrases, not line breaks
 
 
 def test_with_a_profile_selected_the_model_is_told_the_questions_are_about_that_chart(knowledge):
@@ -165,7 +166,7 @@ def test_with_a_profile_selected_the_model_is_told_the_questions_are_about_that_
     list(run(make_ctx(knowledge, EXAMPLE_118), model, GENERAL))
     text = system_text(model)
     assert "refer to the selected profile" in text
-    assert "calculate_kundli" in text  # chart facts come from the tools, called for that profile
+    assert "analyze_chart_topic" in text  # chart facts come from the tools, called for that profile
 
 
 def test_without_a_profile_the_model_is_not_told_to_expect_a_chart(knowledge):
@@ -179,6 +180,36 @@ def test_lecture_worked_examples_are_never_presented_as_the_users_own_chart(know
     model = ScriptedModel(reply("ok"))
     list(run(make_ctx(knowledge), model, GENERAL))
     assert "other people's charts" in system_text(model)
+
+
+def test_the_model_is_told_to_read_ages_from_the_dasha_result_not_to_subtract_dates(knowledge):
+    model = ScriptedModel(reply("ok"))
+    list(run(make_ctx(knowledge), model, GENERAL))
+    text = system_text(model)
+    assert "age_at_start" in text and "never work out ages" in text
+    assert "before birth" in text  # a dasha that began before birth is the balance at birth, not an error
+
+
+def test_the_model_is_told_that_where_a_planet_sits_is_not_which_houses_it_rules(knowledge):
+    model = ScriptedModel(reply("ok"))
+    list(run(make_ctx(knowledge), model, GENERAL))
+    text = system_text(model)
+    assert "rules_houses" in text and "not the houses it rules" in text
+
+
+def test_a_follow_up_reaches_the_model_with_the_earlier_turns_and_a_rule_to_use_them(knowledge):
+    history = [
+        {"role": "user", "content": "Analyse my career"},
+        {"role": "assistant", "content": "Mercury rules your 2nd and 11th houses."},
+        {"role": "user", "content": "i mean when will i be wealthy"},
+    ]
+    model = ScriptedModel(reply("ok"))
+    list(run(make_ctx(knowledge, EXAMPLE_118), model, history))
+    sent, _tools = model.calls[0]
+    assert [m["role"] for m in sent] == ["system", "system", "user", "assistant", "user"]
+    assert sent[3]["content"] == "Mercury rules your 2nd and 11th houses."
+    text = system_text(model)
+    assert "continues the earlier" in text and "instead of" in text and "repeating it" in text
 
 
 def test_the_prompt_does_not_point_to_a_sidebar_that_no_longer_exists(knowledge):
@@ -262,3 +293,65 @@ def test_compaction_keeps_citable_values_and_says_what_was_omitted():
 )
 def test_verify_citations(answer, seen, expected):
     assert verify_citations(answer, seen) == expected
+
+
+def test_the_model_is_told_to_route_personal_topic_questions_to_one_topic_analysis(knowledge):
+    model = ScriptedModel(reply("ok"))
+    list(run(make_ctx(knowledge), model, GENERAL))
+    text = system_text(model)
+    assert "analyze_chart_topic once" in text and "do not also call the separate" in text
+
+
+def test_the_model_is_told_how_to_treat_graded_teachings_gaps_and_conventions(knowledge):
+    model = ScriptedModel(reply("ok"))
+    list(run(make_ctx(knowledge), model, GENERAL))
+    text = system_text(model)
+    assert "weak_only one is never a basis" in text
+    assert "do not fill the gap with general astrology" in text
+    assert 'basis "convention"' in text and "contradictions" in text
+    assert "not an answer: do not give one" in text  # generic, placement-only statements are refused
+
+
+def _answer_after_chart(knowledge, text):
+    model = ScriptedModel(reply(None, ("calculate_kundli", {})), reply(text))
+    events = list(run(make_ctx(knowledge, EXAMPLE_118), model, [{"role": "user", "content": "Where is Saturn?"}]))
+    return by_type(events, "answer")[0], events
+
+
+def test_a_chart_statement_that_contradicts_the_calculation_is_flagged_on_the_answer(knowledge):
+    answer, events = _answer_after_chart(knowledge, "Saturn is in the 3rd house of your chart.")
+    (issue,) = answer["claims"]["mismatches"]
+    assert issue["kind"] == "placement" and "house 8" in issue["expected"]
+    assert any(e["type"] == "stage" and e["status"] == "error" and "chart fact" in e["label"] for e in events)
+
+
+def test_a_chart_statement_that_agrees_with_the_calculation_passes(knowledge):
+    answer, _ = _answer_after_chart(knowledge, "Saturn is in the 8th house of your chart.")
+    assert answer["claims"]["mismatches"] == []
+
+
+def test_without_a_chart_there_are_no_chart_claims_to_check(knowledge):
+    model = ScriptedModel(reply("Saturn is in the 3rd house."))
+    answer = by_type(list(run(make_ctx(knowledge), model, GENERAL)), "answer")[0]
+    assert answer["claims"]["mismatches"] == []
+
+
+def test_a_chart_claim_is_checked_even_when_the_model_only_searched_the_lectures(knowledge):
+    model = ScriptedModel(
+        reply(None, ("search_knowledge", {"query": "Saturn"})), reply("Your Saturn is in the 3rd house.")
+    )
+    ctx = make_ctx(knowledge, EXAMPLE_118)
+    answer = by_type(list(run(ctx, model, [{"role": "user", "content": "Where is Saturn?"}])), "answer")[0]
+    (issue,) = answer["claims"]["mismatches"]
+    assert issue["kind"] == "placement"
+
+
+def test_a_failing_calculation_does_not_lose_the_answer(knowledge):
+    class Failing(ToolkitAdapter):
+        def facts(self, birth):
+            raise CalculationError("boom")
+
+    model = ScriptedModel(reply(None, ("calculate_kundli", {})), reply("I could not calculate your chart."))
+    ctx = replace(make_ctx(knowledge, EXAMPLE_118), adapter=Failing())
+    answer = by_type(list(run(ctx, model, [{"role": "user", "content": "Chart?"}])), "answer")[0]
+    assert answer["text"] == "I could not calculate your chart." and answer["claims"]["mismatches"] == []

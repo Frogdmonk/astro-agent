@@ -36,18 +36,36 @@ log = logging.getLogger("jyotish.api")
 STATIC_DIR = Path(__file__).resolve().parents[1] / "static"
 PUBLIC_ONLY_TOOLS = ["search_knowledge"]  # their output is lecture text, never personal data
 MAX_MESSAGE_CHARS = 4000
+MAX_EARLIER_ANSWER_CHARS = 3000  # an earlier reading is context, not input: keep its start and its conclusion
 MAX_HISTORY = 30
 RATE_WINDOW_S = 60.0
 
 
+def clip_earlier_answer(text: str) -> str:
+    """Shorten a long earlier answer to its opening and closing parts (a full reading runs to ~10k characters)."""
+    if len(text) <= MAX_EARLIER_ANSWER_CHARS:
+        return text
+    head = MAX_EARLIER_ANSWER_CHARS * 6 // 10
+    tail = MAX_EARLIER_ANSWER_CHARS - head - 5
+    return f"{text[:head]}\n[…]\n{text[-tail:]}"
+
+
 class Message(BaseModel):
     role: Literal["user", "assistant"]
-    content: str = Field(min_length=1, max_length=MAX_MESSAGE_CHARS)
+    content: str = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def _bound_length(self) -> Message:
+        if self.role == "assistant":
+            return self.model_copy(update={"content": clip_earlier_answer(self.content)})
+        if len(self.content) > MAX_MESSAGE_CHARS:
+            raise ValueError(f"String should have at most {MAX_MESSAGE_CHARS} characters")
+        return self
 
 
 class ChatRequest(BaseModel):
     messages: list[Message] = Field(min_length=1, max_length=MAX_HISTORY)
-    provider: Literal["groq", "gemini"] = "groq"
+    provider: Literal["groq", "gemini", "glm", "huggingface"] = "groq"
     birth: BirthDetails | None = None
     partner: BirthDetails | None = None
     user_role: Literal["groom", "bride"] | None = None
@@ -115,6 +133,9 @@ class UsageMeter:
             return {k: dict(v) for k, v in self._data.items()}
 
 
+ENV_PREFIX = {"gemini": "GEMINI", "glm": "GLM", "huggingface": "HF"}
+
+
 def build_models(settings: Settings) -> dict[str, ChatModel]:
     models: dict[str, ChatModel] = {}
     if settings.groq_api_key:
@@ -123,24 +144,35 @@ def build_models(settings: Settings) -> dict[str, ChatModel]:
     if settings.gemini_api_key:
         models["gemini"] = ChatProvider(ProviderConfig("gemini", settings.gemini_base_url, settings.gemini_api_key,
                                                        settings.gemini_models, settings.llm_timeout_s))  # fmt: skip
+    if settings.glm_api_key:
+        models["glm"] = ChatProvider(ProviderConfig("glm", settings.glm_base_url, settings.glm_api_key,
+                                                    settings.glm_models, settings.llm_timeout_s))  # fmt: skip
+    if settings.hf_token:
+        models["huggingface"] = ChatProvider(ProviderConfig("huggingface", settings.hf_base_url, settings.hf_token,
+                                                            settings.hf_models, settings.llm_timeout_s))  # fmt: skip
     return models
 
 
 def create_app(settings: Settings | None = None, models: dict[str, ChatModel] | None = None) -> FastAPI:
     settings = settings or get_settings()
     models = models if models is not None else build_models(settings)
-    knowledge = KnowledgeIndex.load(settings.knowledge_dir)
+    knowledge = KnowledgeIndex.load(settings.knowledge_dir, settings.embedding_model)
     adapter = ToolkitAdapter()
     limiter = RateLimiter(settings.chat_requests_per_minute)
     meter = UsageMeter()
     zones = TimezoneLookup()
-    budgets = {"groq": settings.groq_tokens_per_answer, "gemini": settings.gemini_tokens_per_answer}
+    budgets = {"groq": settings.groq_tokens_per_answer, "gemini": settings.gemini_tokens_per_answer,
+               "glm": settings.glm_tokens_per_answer, "huggingface": settings.hf_tokens_per_answer}  # fmt: skip
+    personal_ok = {"groq": True, "gemini": settings.gemini_receives_personal_data,
+                   "glm": settings.glm_receives_personal_data,
+                   "huggingface": settings.hf_receives_personal_data}  # fmt: skip
     app = FastAPI(title="Jyotish agent (local test)", docs_url=None, redoc_url=None)
 
     def is_public_only(provider: str) -> bool:
-        """Gemini's free tier may use prompts to improve Google's products. Unless the user opted in, it is kept to
-        general questions and the one tool whose output is lecture text."""
-        return provider == "gemini" and not settings.gemini_receives_personal_data
+        """Gemini's free tier may use prompts to improve Google's products, and Hugging Face forwards to third-party
+        providers. Unless the user opted in, such a provider is kept to general questions and the one tool whose
+        output is lecture text."""
+        return not personal_ok[provider]
 
     @app.get("/")
     def index() -> FileResponse:
@@ -148,7 +180,12 @@ def create_app(settings: Settings | None = None, models: dict[str, ChatModel] | 
 
     @app.get("/api/health")
     def health() -> dict[str, Any]:
-        model_names = {"groq": settings.groq_models, "gemini": settings.gemini_models}
+        model_names = {
+            "groq": settings.groq_models,
+            "gemini": settings.gemini_models,
+            "glm": settings.glm_models,
+            "huggingface": settings.hf_models,
+        }
         return {"ok": True, "knowledge_items": len(knowledge.entries), "tools": sorted(REGISTRY),
                 "providers": {p: {"models": list(model_names[p]), "personal_data": not is_public_only(p)}
                               for p in models},
@@ -162,8 +199,9 @@ def create_app(settings: Settings | None = None, models: dict[str, ChatModel] | 
             raise HTTPException(400, f"{req.provider} is not configured: add its key to backend/.env")
         public_only = is_public_only(req.provider)
         if public_only and (req.birth or req.partner):
-            raise HTTPException(400, "Gemini is limited to general questions here: birth details are never sent to it. "
-                                     "Switch to Groq, or set GEMINI_RECEIVES_PERSONAL_DATA=true in backend/.env "
+            flag = f"{ENV_PREFIX[req.provider]}_RECEIVES_PERSONAL_DATA"
+            raise HTTPException(400, f"{req.provider} is limited to general questions here: birth details are never "
+                                     f"sent to it. Switch to Groq, or set {flag}=true in backend/.env "
                                      "and restart the server.")  # fmt: skip
         ctx = ToolContext(adapter, knowledge, req.birth, partner=req.partner, user_role=req.user_role)
         allowed = PUBLIC_ONLY_TOOLS if public_only else None

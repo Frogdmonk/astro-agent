@@ -130,3 +130,11 @@ def test_provider_error_text_never_carries_account_identifiers(status):
     with pytest.raises(LLMError) as exc:
         chat.complete([], [])
     assert "org_01abcDEF" not in str(exc.value)
+
+
+def test_exhausted_huggingface_credits_are_a_rate_limit_without_a_wait_or_a_retry():
+    chat, seen = make(lambda _r, _n: httpx.Response(402, json={"error": "credits depleted"}))
+    with pytest.raises(LLMError) as exc:
+        chat.complete([], [])
+    assert exc.value.kind == "rate_limit" and exc.value.retry_after_s is None
+    assert len(seen) == 1
