@@ -14,7 +14,7 @@ const SUGGEST = {
   chart: ["What is my ascendant?", "What does my current Mahadasha indicate?", "Analyse my career", "Do I have Mangal Dosh?"],
   partner: ["How compatible are we?"],
 };
-const state = { provider: "groq", personal: { groq: true, gemini: false }, configured: ["groq"], lastKey: null, evButton: null };
+const state = { provider: "groq", personal: { groq: true, gemini: false, glm: false, huggingface: false }, configured: ["groq"], lastKey: null, evButton: null };
 
 const mayGetBirth = () => Boolean(state.personal[state.provider]);
 
@@ -23,7 +23,7 @@ const mayGetBirth = () => Boolean(state.personal[state.provider]);
 function getContext() {
   const p = store.active(), partner = store.partner();
   if (!p || !mayGetBirth()) {
-    return { provider: state.provider, about: p ? "General question (no birth details sent to Gemini)" : "" };
+    return { provider: state.provider, about: p ? `General question (no birth details sent to ${PROVIDER_LABEL[state.provider]})` : "" };
   }
   const ctx = { provider: state.provider, birth: store.toBirthDetails(p), precision: p.precision, about: `About ${p.name}` };
   if (partner) {
@@ -37,7 +37,7 @@ function getContext() {
 function renderContext() {
   const box = $("context"), p = store.active(), partner = store.partner();
   if (p && !mayGetBirth()) {
-    box.innerHTML = `<span class="warn">Gemini answers general questions only here: ${esc(p.name)}'s birth details are not sent. Switch to Groq in Settings for chart questions.</span>`;
+    box.innerHTML = `<span class="warn">${PROVIDER_LABEL[state.provider]} answers general questions only here: ${esc(p.name)}'s birth details are not sent. Switch to Groq in Settings for chart questions.</span>`;
   } else if (p) {
     box.innerHTML = `Asking about <b>${esc(p.name)}</b>${partner ? ` and <b>${esc(partner.name)}</b>` : ""} · ${esc(store.whenText(p))} · ${esc(store.placeShort(p))}`;
   } else {
@@ -184,18 +184,28 @@ function useExample() {
 
 // ---------- settings and health ----------
 
-const PROVIDER_NOTES = {
-  groq: "Groq answers every question. Birth details go to Groq only with chart questions.",
-  geminiPersonal: "Gemini can use the selected birth details. Google's free tier may use prompts to improve its products.",
-  geminiPublic: "Gemini answers general questions only here: birth details are never sent to it. To allow it, set GEMINI_RECEIVES_PERSONAL_DATA=true in backend/.env and restart the server.",
+const PROVIDER_LABEL = { groq: "Groq", gemini: "Gemini", glm: "GLM", huggingface: "Hugging Face" };
+const PERSONAL_FLAG = { gemini: "GEMINI_RECEIVES_PERSONAL_DATA", glm: "GLM_RECEIVES_PERSONAL_DATA", huggingface: "HF_RECEIVES_PERSONAL_DATA" };
+const PERSONAL_RISK = {
+  gemini: "Google's free tier may use prompts to improve its products.",
+  glm: "This provider's data policy is not known to this project.",
+  huggingface: "Hugging Face forwards requests to third-party providers whose data policies differ.",
 };
 
+function providerNote(provider) {
+  if (provider === "groq") return "Groq answers every question. Birth details go to Groq only with chart questions.";
+  const name = PROVIDER_LABEL[provider];
+  if (state.personal[provider]) return `${name} can use the selected birth details. ${PERSONAL_RISK[provider]}`;
+  return `${name} answers general questions only here: birth details are never sent to it. To allow it, set ${PERSONAL_FLAG[provider]}=true in backend/.env and restart the server.`;
+}
+
 function renderSettings() {
-  const key = state.provider === "groq" ? "groq" : state.personal.gemini ? "geminiPersonal" : "geminiPublic";
-  $("providerNote").textContent = PROVIDER_NOTES[key];
-  const gemini = document.querySelector('input[name="provider"][value="gemini"]');
-  gemini.disabled = !state.configured.includes("gemini");
-  $("geminiSmall").textContent = gemini.disabled ? "Not configured on the server" : state.personal.gemini ? "Every question, including your chart" : "General questions only";
+  $("providerNote").textContent = providerNote(state.provider);
+  for (const provider of ["gemini", "glm", "huggingface"]) {
+    const radio = document.querySelector(`input[name="provider"][value="${provider}"]`);
+    radio.disabled = !state.configured.includes(provider);
+    $(`${provider}Small`).textContent = radio.disabled ? "Not configured on the server" : state.personal[provider] ? "Every question, including your chart" : "General questions only";
+  }
   $("setRemember").checked = store.remembering();
 }
 
@@ -296,11 +306,15 @@ function wireChrome() {
     if (!$("profileMenu").hidden) closeMenu(true); else closeEvidence();
   });
   $("drawerClose").addEventListener("click", closeEvidence);
-  $("settingsBtn").addEventListener("click", () => { renderSettings(); $("forgetStatus").textContent = ""; $("settings").showModal(); });
+  $("settingsBtn").addEventListener("click", () => { refreshHealth(); renderSettings(); $("forgetStatus").textContent = ""; $("settings").showModal(); });
   $("settingsDone").addEventListener("click", () => $("settings").close());
   for (const radio of document.querySelectorAll('input[name="provider"]')) {
-    radio.addEventListener("change", () => { state.provider = radio.value; renderAll(); });
+    radio.addEventListener("change", () => { state.provider = radio.value; renderAll(); refreshHealth(); });
   }
+  // The server's provider settings are read once at its start. A tab opened before a restart would otherwise keep
+  // withholding the birth details until the next answer finished.
+  window.addEventListener("focus", refreshHealth);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) refreshHealth(); });
   $("setRemember").addEventListener("change", ev => store.setRemember(ev.target.checked));
   $("forgetAll").addEventListener("click", forgetEverything);
   $("clearChat").addEventListener("click", () => { chat.clear(); closeEvidence(); $("settings").close(); });

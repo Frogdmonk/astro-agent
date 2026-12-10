@@ -2,10 +2,21 @@
 // question (a one-line progress summary, the answer, lesson chips, an Evidence button and follow-up suggestions).
 import { esc, markdown } from "./markdown.js";
 import { collectLessons, lessonLink } from "./evidence.js";
+import { topicResult } from "./reading-model.js";
+import { readingHtml } from "./reading.js";
 
+const MAX_EARLIER_ANSWER = 3000;  // the server keeps no more of an earlier answer than this
 const MAX_HISTORY = 30;            // the server accepts at most 30 messages
 const MAX_FOLLOWUPS = 3;
 const NEAR_BOTTOM_PX = 120;
+
+// Keep the opening and the closing of a long earlier answer (same rule as the server), so a follow-up stays small.
+function clipEarlier(text) {
+  if (text.length <= MAX_EARLIER_ANSWER) return text;
+  const head = Math.floor(MAX_EARLIER_ANSWER * 0.6), tail = MAX_EARLIER_ANSWER - head - 5;
+  return `${text.slice(0, head)}\n[…]\n${text.slice(-tail)}`;
+}
+
 const FOLLOWUPS = {
   calculate_kundli: ["Which planets are strongest in my chart?", "What yogas are in my chart?"],
   get_vimshottari_dasha: ["What does my next Mahadasha bring?", "What does the current Antardasha add?"],
@@ -16,6 +27,7 @@ const FOLLOWUPS = {
   get_kuja_dosha: ["What does the lecture say about cancelling Mangal Dosh?"],
   get_planetary_strengths: ["How do these strengths affect my career?"],
   search_knowledge: ["Which lessons explain this in more depth?", "Are there exceptions to this rule?"],
+  analyze_chart_topic: ["What does my current dasha period mean for this?", "How strong are the planets involved?"],
   find_chart_knowledge: ["Are there exceptions to these rules for my chart?"],
 };
 
@@ -89,9 +101,9 @@ export function createChat({ log, welcome, getContext, openEvidence, onFinished 
       : "Stopped";
   }
 
-  function renderCitations(view, citations) {
+  function renderCitations(view, citations, claims, showChips = true) {
     const lessons = collectLessons(view.turn.tools);
-    if (citations.verified.length) {
+    if (showChips && citations.verified.length) {
       const chips = citations.verified.map(n => {
         const src = lessons.get(n), href = src ? lessonLink(src) : null;
         const text = `Lesson ${esc(n)}${src && src.timestamp ? ` · ${esc(src.timestamp)}` : ""}`;
@@ -101,8 +113,13 @@ export function createChat({ log, welcome, getContext, openEvidence, onFinished 
       view.cites.innerHTML = `<span class="lbl">Sources</span>${chips.join("")}`;
       view.cites.hidden = false;
     }
+    const notes = [];
     if (citations.unverified.length) {
-      view.warn.textContent = `Lesson ${citations.unverified.join(", ")} ${citations.unverified.length === 1 ? "was" : "were"} cited but not found in the retrieved lessons: treat ${citations.unverified.length === 1 ? "that reference" : "those references"} with caution.`;
+      notes.push(`Lesson ${citations.unverified.join(", ")} ${citations.unverified.length === 1 ? "was" : "were"} cited but not found in the retrieved lessons: treat ${citations.unverified.length === 1 ? "that reference" : "those references"} with caution.`);
+    }
+    for (const m of claims.mismatches) notes.push(`"${m.claim}" contradicts the calculation (${m.expected}).`);
+    if (notes.length) {
+      view.warn.textContent = notes.join(" ");
       view.warn.hidden = false;
     }
   }
@@ -124,14 +141,16 @@ export function createChat({ log, welcome, getContext, openEvidence, onFinished 
   function onAnswer(view, e, ctx, asked) {
     view.turn.usage = e.usage || null;
     view.turn.model = e.model || null;
-    view.answer.innerHTML = markdown(e.text);
-    renderCitations(view, e.citations || { verified: [], unverified: [] });
+    const reading = topicResult(view.turn.tools); // a life-area analysis gets the structured reading; its sources sit beside it
+    if (reading) { view.root.classList.add("wide"); view.root.previousElementSibling?.classList.add("wide"); } // the question lines up with the wide reading
+    view.answer.innerHTML = reading ? readingHtml(reading, e.text, e.claims) : markdown(e.text);
+    renderCitations(view, e.citations || { verified: [], unverified: [] }, e.claims || { mismatches: [] }, !reading);
     const meta = [ctx.birth ? `Birth time: ${ctx.precision}` : "", e.model ? `Model: ${e.model}` : ""].filter(Boolean);
     view.meta.textContent = meta.join(" · ");
     view.foot.hidden = false;
     settleProgress(view, true);
     renderFollowups(view, asked);
-    history.push({ role: "assistant", content: e.text });
+    history.push({ role: "assistant", content: clipEarlier(e.text) });
   }
 
   function showError(view, message, retryText) {

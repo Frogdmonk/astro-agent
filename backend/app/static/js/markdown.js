@@ -14,8 +14,12 @@ function inline(s) {
     .replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>');
 }
 
-/** @param {string} src @returns {string} HTML built only from escaped text */
-export function markdown(src) {
+/**
+ * @param {string} src
+ * @param {number} shift how many levels headings move down: 1 puts "#" at h2 under the page's own h1; a reading uses 3
+ * @returns {string} HTML built only from escaped text
+ */
+export function markdown(src, shift = 1) {
   const lines = esc(src).split(/\r?\n/), out = [];
   let list = null, inTable = false;
   const closeList = () => { if (list) { out.push(`</${list}>`); list = null; } };
@@ -32,7 +36,7 @@ export function markdown(src) {
     }
     closeTable();
     let m;
-    if ((m = line.match(/^(#{1,4})\s+(.*)$/))) { closeList(); const h = m[1].length + 1; out.push(`<h${h}>${inline(m[2])}</h${h}>`); }
+    if ((m = line.match(/^(#{1,4})\s+(.*)$/))) { closeList(); const h = Math.min(6, m[1].length + shift); out.push(`<h${h}>${inline(m[2])}</h${h}>`); }
     else if ((m = line.match(/^\s*[-*•]\s+(.*)$/))) { if (list !== "ul") { closeList(); out.push("<ul>"); list = "ul"; } out.push(`<li>${inline(m[1])}</li>`); }
     else if ((m = line.match(/^\s*\d+[.)]\s+(.*)$/))) { if (list !== "ol") { closeList(); out.push("<ol>"); list = "ol"; } out.push(`<li>${inline(m[1])}</li>`); }
     else if (!line.trim()) closeList();

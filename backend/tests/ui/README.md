@@ -29,6 +29,8 @@ lookup (`POST /api/timezone`) is the real local endpoint, except where a script 
 
 | Script | What it checks |
 |---|---|
+| `reading_flow.mjs` | The topic reading (Phase 2), 44 checks at desktop, tablet and phone, on a recorded real stream (`fixtures/career_book118.ndjson`): selected profile sent, summary before the full text, conflicts visible, keyboard toggling, timestamped source links, no sideways overflow, open sections stay inside their column, nothing trapped behind the composer, XSS-safe, general answers keep the classic layout. |
+| `reading_model.test.mjs` | Pure-logic tests (`node --test tests/ui/reading_model.test.mjs`, no browser): the reading model, date text without timezone shifts, summary/full split that loses no text. |
 | `map_picker.mjs` | The main flow, 47 checks. Nothing is requested from OSM before the dialog opens; tiles come only from `tile.openstreetmap.org`; click, drag, search, keyboard and Escape; fields, the status note and the changed-zone warning; a hostile place label is shown as text and runs no script; results drop down without resizing the dialog; focus lands on "Use this location" after a search pick; failure paths (zone lookup 500, search 429, empty, unreachable); the partner form; a clean console. |
 | `map_picker_phone.mjs` | At 375×667, 320×568 and 667×375: the dialog fits, nothing scrolls sideways, "Cancel" and "Use this location" stay on screen in every state. |
 | `map_picker_touch.mjs` | On a coarse pointer (emulated) the dialog opens on its heading so no keyboard covers the map; the search box is still tappable. |

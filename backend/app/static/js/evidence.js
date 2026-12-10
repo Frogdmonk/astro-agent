@@ -2,6 +2,7 @@
 import { esc } from "./markdown.js";
 
 const TOOL_NAMES = {
+  analyze_chart_topic: "Topic analysis of this chart",
   calculate_kundli: "Birth chart (kundli)",
   detect_yogas: "Yoga detection",
   find_chart_knowledge: "Lessons matching this chart",
@@ -34,8 +35,9 @@ export function collectLessons(tools) {
   const walk = value => {
     if (Array.isArray(value)) { value.forEach(walk); return; }
     if (!value || typeof value !== "object") return;
-    if (Number.isInteger(value.lesson_seq) && typeof value.url === "string" && !found.has(value.lesson_seq)) {
-      found.set(value.lesson_seq, { url: value.url, timestamp: value.timestamp || "" });
+    const url = value.url || value.link;
+    if (Number.isInteger(value.lesson_seq) && typeof url === "string" && !found.has(value.lesson_seq)) {
+      found.set(value.lesson_seq, { url, timestamp: value.timestamp || value.at || "" });
     }
     Object.values(value).forEach(walk);
   };
@@ -52,10 +54,28 @@ function evidenceItem(item) {
     ${item.reasons && item.reasons.length ? `<div class="r">${esc(item.reasons.join("; "))}</div>` : ""}</div>`;
 }
 
+/** The distinct lecture teachings inside a topic analysis, shaped like evidence items, with how each factor was graded. */
+function topicItems(r) {
+  const seen = new Map();
+  const rows = [...(r.houses || []).map(h => [`lord of house ${h.house}`, h.knowledge]), ...(r.planets || []).map(p => [p.planet, p.knowledge])];
+  for (const [factor, k] of rows) {
+    for (const t of (k && k.teachings) || []) {
+      if (t.repeat_of_above || seen.has(t.id)) continue;
+      seen.set(t.id, {
+        title: `${t.id}: ${t.says || ""}`, doc_type: t.kind, grounding: t.alignment,
+        sources: [{ lesson_seq: t.lesson_seq, timestamp: t.at, url: t.link }],
+        reasons: [`${factor}: ${k.quality} (${k.basis})${t.exceptions ? ` · exceptions: ${t.exceptions.join("; ")}` : ""}`],
+      });
+    }
+  }
+  return [...seen.values()];
+}
+
 function toolCard(t) {
   const r = t.result || {};
-  const items = [...(r.evidence || []), ...(r.lecture_teachings || [])];
-  const gaps = r.gaps && r.gaps.length ? `<div class="gaps"><b>Not covered by the lessons:</b> ${r.gaps.map(esc).join("; ")}</div>` : "";
+  const items = [...(r.evidence || []), ...(r.lecture_teachings || []), ...topicItems(r)];
+  const gapList = [...(r.gaps || []), ...(r.knowledge_gaps || [])];
+  const gaps = gapList.length ? `<div class="gaps"><b>Not covered by the lessons:</b> ${gapList.map(esc).join("; ")}</div>` : "";
   const needed = t.needed ? ` Needs: ${esc([].concat(t.needed).join(", "))}.` : "";
   return `<section class="tool${t.ok ? "" : " fail"}">
     <h3><span class="ok" aria-hidden="true">${t.ok ? "✓" : "✗"}</span>${esc(toolName(t.name))}
